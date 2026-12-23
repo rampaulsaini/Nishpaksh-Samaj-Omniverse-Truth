@@ -545,3 +545,17 @@ Drive connector/authorized folder access उपलब्ध होने पर 
 यह repository एक और अलग audio collection प्रमाणित नहीं करती। यह पहले से सूचीबद्ध Drive folders के repeated links, चार file-level external references, एक illustrative audio-player index और एक mislabeled local asset दिखाती है। 100 audiobooks का संकेत code placeholder/labels है, complete file inventory नहीं।
 
 **स्थिति:** audio index LOCATED; four folder links RECONFIRMED (not new); four Drive file links LOCATED but contents NOT INSPECTED; assets/audio.mp3 content-extension mismatch FOUND; playable audio NOT VERIFIED; ownership/authorship/rights NOT VERIFIED.
+## 23 दिसम्बर 2026 — चार Google Drive file-level references की सटीक पहचान
+
+my-omniverse-store के audio. html (blob SHA bc789726ff1336477e2ba1cc7f72409e502ce088) के anchor labels और URL IDs को फिर से पढ़कर exact references दर्ज किए गए। HTML में ये चार file references दोहराए गए हैं; प्रत्येक एक ही file ID के duplicate anchor है।
+
+1. Declaration (PDF): 1DKoKEjHz7Uxz2uQlOiGO4BU2QW22mXQj
+2. Vision Video: 1yGqO0ks5_3iNNIxiEJhIKPd3XIPJTG8G
+3. Meditation Audio: 1HCe8RizT1lrP6mmnGbiVVTTOJgQ5Tenc
+4. Gallery: 1zMUBQiJdxyG6gT8__a1CnLsqxzImsREQ
+
+इसी HTML में MP3 folder link 1lV-8sFU0vLOQVX3HyXznHbHpcRF9Kojc भी है; यह पहले से पहचाने गए 10-folder index में शामिल है। अतः यह पाँचवाँ नया folder नहीं।
+
+HTML के embedded JavaScript में dynamic Google Drive download URL template भी है (book.id पर निर्भर), लेकिन उसमें पूरा book.id dataset/100 items की सूची उपलब्ध नहीं; code placeholder से वास्तविक file inventory सिद्ध नहीं होती।
+
+**सीमा:** चारों file IDs को URL/label स्तर पर ही दर्ज किया गया है। File contents, MIME type, file size, modified date, owner, sharing permissions, downloadability, duplicate relation और rights अभी NOT INSPECTED / NOT VERIFIED हैं। Label (PDF/video/audio/gallery) वास्तविक file format का प्रमाण नहीं है। कोई file डाउनलोड या खोली नहीं गई।
