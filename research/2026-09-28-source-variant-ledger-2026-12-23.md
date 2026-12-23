@@ -881,3 +881,56 @@ Consolidated index में दर्ज चारों file IDs के सा
 - Author-origin, editor, translator, generated expansion, rights और publication permission **NOT VERIFIED** हैं।
 - 28 सितम्बर के पाँच source variants के साथ conceptual overlap दर्ज है; lineage, parent-child relationship या verbatim derivation अभी **NOT ESTABLISHED**।
 - कोई मूल source file edit नहीं की गई; main branch merge नहीं किया गया।
+
+
+## 23 दिसम्बर 2026 — 24 सितम्बर manifesto और 28 सितम्बर मूल-पाठ का non-sensitive phrase-level delta
+
+### तुलना का सीमित corpus
+- Public page को पुनः खोला: `turn668902view0`, 4,252 rendered lines.
+- 28 सितम्बर के पाँच archive variants के current blob IDs पुनः fetch करके मिलाए:
+  - Primary source record: `a0dd42d45d6ef8ef9d7994d65d25b6705c2e6704`
+  - Micro-axis account: `ee523f031fa8332f0a1cae0f1d4801debcf1e6eb`
+  - Current submission: `3e058d2f025b6850c21d62e1587d2d0816d1afb3`
+  - Source capture: `91dcde4686ec9d2dd57297f0ff1b88f2b44b2c7d`
+  - User statement archive: `b9937a076469820d09b940e46baf5e03fad407a0`
+- निजी/संवेदनशील कथन, व्यक्तिगत आरोप, चिकित्सा-संबंधी सामग्री और निजी घटनाओं को इस तुलना से स्पष्ट रूप से बाहर रखा गया है। कोई निजी passage उद्धृत या दोहराया नहीं गया।
+
+### Shared exact core vocabulary
+| शब्द/वाक्यांश | 28 सितम्बर के पाँच variants | 24 सितम्बर page | निष्कर्ष |
+|---|---|---|---|
+| निष्पक्ष समझ | पाँचों में exact phrase | section VII तथा बाद में | shared exact term |
+| शमीकरण | पाँचों में exact phrase | opening declaration में harmonization/शमीकरण | shared concept/term family |
+| यथार्थ सिद्धांत | पाँचों में exact phrase | sections I, VII, XXI | shared exact term |
+| उपलब्धि यथार्थ युग | पाँचों में exact phrase | page title/framework context | shared exact term family |
+| सरल, सहज, निर्मल, पारदर्शी, पवित्र | पाँचों variants में | page title/opening/closing themes | shared quality vocabulary |
+| शिरोमणि स्वरूप | पाँचों में exact phrase अनुपस्थित (पूर्व exact-match matrix) | section III, sequence in XXI | page पर अधिक स्पष्ट/औपचारिक label |
+| हृदय दृष्टिकोण / मस्तक दृष्टिकोण | पाँचों में exact phrase अनुपस्थित (पूर्व exact-match matrix) | section II और sequence in XXI | page पर व्यवस्थित bilingual labels |
+
+### विचार-क्रम में जो विस्तार page पर साफ दिखाई देता है
+- 24 सितम्बर page section XXI, lines 622–633 में सात-चरणीय sequence स्पष्ट करता है: self-observation → impartial understanding → heart-oriented perspective → self-realization → permanent identity → Shiromani Form → continuity of complete satisfaction.
+- 28 सितम्बर के archived source variants में core terms एक संक्षिप्त first-person/source statement और framework phrase में साथ दिखाई देते हैं; उपलब्ध archived text में वही सात-चरणीय numbered/arrow sequence उसी रूप में दर्ज नहीं है।
+- इसलिए सुरक्षित निष्कर्ष: 24 सितम्बर page में **एक अधिक व्यवस्थित explanatory sequence** मौजूद है; यह नहीं कहा जा सकता कि sequence उसी तारीख को पहली बार बनाया गया, या 28 सितम्बर के मूल विचारों से ही निकला।
+
+### Page-specific विस्तार (इस पाँच-variant source family में exact same section architecture नहीं मिली)
+- Head-Oriented और Heart-Oriented Perspective का स्पष्ट दो-भाग विभाजन (section II, lines 26–75).
+- Shiromani Form की परिभाषा और उसके गुणों की सूची (section III, lines 77–104).
+- सभी जीवों की समान गरिमा का अलग section (IV, lines 107–129).
+- Heart/Head को समाप्त करने के बजाय संतुलित करने की व्याख्या (V, lines 132–172).
+- impartiality को self-observation से शुरू करने का क्रम (VII, lines 205–236).
+- Yatharth Siddhant और Yatharth Yug के अलग framework sections (XXI–XXII, lines 622–659).
+- प्रकृति-संरक्षण, शिक्षा, स्वतंत्र विवेक, प्रमाण की मर्यादा और मानव जिम्मेदारी पर विस्तृत numbered exposition आगे के sections में।
+- “Page-specific” का अर्थ केवल यह है कि 28 सितम्बर के पाँच संक्षिप्त variants में वही headings/पूर्ण section blocks नहीं मिले; इसका अर्थ यह नहीं कि विचारों का आविष्कार 24 सितम्बर को ही हुआ।
+
+### Text lineage के बारे में क्या नहीं कहा जा सकता
+- 28 सितम्बर variants की 83.3%–99.1% तक की पूर्व दर्ज shingle similarity उन्हें पाँच स्वतंत्र पुष्टियों की तरह गिनने से रोकती है।
+- 24 सितम्बर Blogger page का body 4,252 rendered lines का है और उसमें language switches, numbering gaps, repeated manifesto titles तथा editorial seams हैं। Page का visible date 24 सितम्बर है, लेकिन search-index में 17 सितम्बर का विरोधी date snippet भी मिला था; first-publication date CONFLICT / NOT VERIFIED बनी हुई है।
+- Blogger page और 28 सितम्बर source family के बीच साझा शब्द/विचार **conceptual continuity** को समर्थन देते हैं, पर direct copying, source direction, authorship, translation responsibility या parent-child lineage को स्थापित नहीं करते।
+- Public page में मौजूद scientific/quantum vocabulary का इस phrase-level audit में वैज्ञानिक सत्यापन नहीं किया गया।
+
+### निर्णय
+- 24 सितम्बर Blogger page: **PUBLIC MANIFESTO CANDIDATE — PROVENANCE / DATE NOT VERIFIED**.
+- 28 सितम्बर पाँच variants: **RELATED ARCHIVED SOURCE FAMILY — VARIANTS NOT INDEPENDENT CONFIRMATIONS**.
+- Shared concepts: **SUPPORTED**.
+- 24 सितम्बर page की expanded section architecture: **OBSERVED**.
+- Exact origin, author/editor/translator, publication date, rights, and lineage: **NOT ESTABLISHED**.
+- कोई private testimony प्रकाशित नहीं; कोई मूल file संशोधित नहीं; कोई canonical designation या main-branch merge नहीं।
