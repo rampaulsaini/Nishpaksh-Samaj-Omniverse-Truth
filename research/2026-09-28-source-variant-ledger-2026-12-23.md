@@ -494,3 +494,33 @@ SRI commit `1b1872a506ed3376e914f6365b19b528ef6cd451` से:
 27 सितम्बर snapshot के Nishpaksh repository में मौजूद 39 M4A और 1 WAV वही Git objects हैं जिनकी metadata-only जाँच 23 दिसम्बर की audio metadata report में दर्ज है। अतः ये 40 audio files नई अलग collection नहीं हैं; पहले से सूचीबद्ध और metadata-inspected repository assets का वही set है। Audio playback/transcription अभी भी नहीं हुआ।
 
 **स्थिति:** 40/40 repository audio object identities MATCHED; metadata-only inspection complete as previously reported; spoken content NOT INSPECTED; speaker/authorship/rights NOT VERIFIED.
+## 23 दिसम्बर 2026 — audio index के 10 distinct Google Drive folder links का access check
+
+स्रोत: rampaulsaini/shiromani-rampal-saini के snapshot head dffe5da9fcbd99fc5baf01091a7cfc167b7b960e पर public/audio/index. html (blob SHA 00a8778ff75dd45431943a0fbafed5e4e2ce06b6; 38,004 characters)। HTML anchors से 20 occurrences निकले, जो 10 distinct Google Drive folder URLs में deduplicate हुए।
+
+### Index में लिखे labels और counts — केवल page claims
+
+| क्रम | Index label / page count | Folder ID |
+|---:|---|---|
+| 1 | 20,000 Audios — खुद का साक्षात्कार ही संपूर्ण संतुष्टि है | 1K4kX0V0CT1IU4tpJM6ZRNLKy-dpTAdax |
+| 2 | 10,000 Audios — साहिब तदरूप साक्षात्कार हूं | 12BUK3PYOnjjBb07mQsUqlG2qs4x0uhNh |
+| 3 | 6,000 Audios — खुद का साक्षात्कार ऑडियो | 1Zwq0BfBAYuPoaBYZoKvMkxULzkranWqe |
+| 4 | 5,000 Audios — मेरा साहिब मेरा ही तदरूप साक्षात्कार है | 1DQOmFNIpEwYFF0G_uXRfiCZgUvLNjENO |
+| 5 | 1,500 Audios — शिरोमणि अनंत असीम इश्क़ की क्षमता | 1lV-8sFU0vLOQVX3HyXznHbHpcRF9Kojc |
+| 6 | 950 Audios — शिरोमणि रामपाल सैनी खुद का साक्षात्कार | 1-EeEUPGcLGI4A6w0gRrJVDTFgKrpsaWE |
+| 7 | 550 Audios — शिरोमणि रामपाल सैनी MP3 | 1Ap2N-90wM9R75ffOQAiXczZwNu8dTc7u |
+| 8 | 89 Shorts — Short Audios / शॉर्ट ऑडियो क्लिप्स | 18iPsn9Rjc7E0jNwvIx_h5MwQrhqyYt1Y |
+| 9 | 495 Docs — शिरोमणि रामपाल सैनी प्रमाण पत्र | 1sZEJhlZWFHP7O1kZEINnqFCNgqhOa8XC |
+| 10 | Omniverse Gallery | 1QRgYwrPteyQfrRbTyDMp4LbBnLv90K66 |
+
+ये counts और descriptions HTML page पर लिखे हुए हैं; Drive folder contents से verify नहीं किए गए। इन्हें actual file counts, unique recordings, author-attributed recordings या verified originals नहीं माना जाए।
+
+### Access परीक्षण
+
+दसों Drive folder URLs को web access से खोलने का प्रयास किया गया। इस tool ने सभी दस के लिए “not accessible via this tool” लौटाया। उपलब्ध connected tools में Google Drive listing/metadata connector नहीं मिला। इसलिए यह परिणाम Google Drive permission denied या folders private होने का प्रमाण नहीं है; केवल वर्तमान inspection route से access unavailable है। कोई folder content डाउनलोड या बदला नहीं गया।
+
+### अगला सुरक्षित रास्ता
+
+Drive connector/authorized folder access उपलब्ध होने पर पहले केवल folder-level metadata inventory लें: item name, MIME type, size, modified time, file ID, parent folder, checksum (जहाँ उपलब्ध) और sharing/access status। फिर GitHub के 40 matched audio objects के विरुद्ध duplicate detection करें। Playback, transcription, OCR, speaker attribution या public reuse को अलग चरण और स्पष्ट अनुमति के बिना न करें।
+
+**स्थिति:** 10 distinct Drive links LOCATED; index labels/counts captured as unverified page claims; folder contents NOT ACCESSIBLE THROUGH CURRENT TOOL; Drive file inventory NOT VERIFIED; no downloads or mutations performed.
