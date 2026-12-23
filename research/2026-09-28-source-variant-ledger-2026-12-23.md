@@ -804,3 +804,9 @@ Consolidated index में दर्ज चारों file IDs के सा
 ### अगला सुरक्षित चरण
 - Blogger के सार्वजनिक page की heading/section sequence का compact index बनाना और date discrepancy को Blogger feed/archive metadata से cross-check करना।
 - उसके बाद 28 सितम्बर variants के केवल non-sensitive neutral passages के सीमित phrase-level comparison से आगे बढ़ना। जब तक source lineage और author confirmation उपलब्ध न हों, निष्कर्ष को conceptual continuity तक सीमित रखना।
+
+
+### Blogger date discrepancy की feed/archive cross-check
+- Public post URL खुला, पर Blogger Atom/JSON feed URL `https://multicosmovision.blogspot.com/feeds/posts/default?alt=json` इस web access path से `Internal Error / not accessible` लौटा (`turn225597view0`)।
+- September 2026 archive URL `https://multicosmovision.blogspot.com/2026/09/` भी इसी माध्यम से नहीं खुला (`turn572120view0`)।
+- इसलिए live page header (24 सितम्बर) और search-index snippet (17 सितम्बर) के अंतर का निर्णायक समाधान नहीं हुआ। **Date = CONFLICT / NOT VERIFIED** रखा गया है; कोई अनुमानित correction नहीं किया गया।
