@@ -810,3 +810,74 @@ Consolidated index में दर्ज चारों file IDs के सा
 - Public post URL खुला, पर Blogger Atom/JSON feed URL `https://multicosmovision.blogspot.com/feeds/posts/default?alt=json` इस web access path से `Internal Error / not accessible` लौटा (`turn225597view0`)।
 - September 2026 archive URL `https://multicosmovision.blogspot.com/2026/09/` भी इसी माध्यम से नहीं खुला (`turn572120view0`)।
 - इसलिए live page header (24 सितम्बर) और search-index snippet (17 सितम्बर) के अंतर का निर्णायक समाधान नहीं हुआ। **Date = CONFLICT / NOT VERIFIED** रखा गया है; कोई अनुमानित correction नहीं किया गया।
+
+
+## 23 दिसम्बर 2026 — 24 सितम्बर Blogger घोषणापत्र का compact section-index
+
+### Page identity और सीमा
+- URL: `https://multicosmovision.blogspot.com/2026/09/blog-post.html`
+- आज दोबारा खोले गए rendered page ref `turn601720view0`; total 4,252 rendered lines. Page header lines 0–4 में 24 सितम्बर 2026 दिखाता है; वर्तमान search-index result `turn990893search0` उसी URL पर 17 सितम्बर 2026 दिखाता है। इसलिए date अभी भी CONFLICT / NOT VERIFIED है।
+- नीचे का index page पर दिखाई देने वाले headings और उनके विषय का compact locator है; यह मूल लेखकत्व, पूर्णता, chronology या किसी विचार की सत्यता का प्रमाण नहीं।
+
+### Part A — English manifesto, sections I–XXIV (rendered lines 6–700)
+1. I Foundational Declaration — सार्वभौमिकता का दावा, सरलता, यथार्थ सिद्धांत/युग।
+2. II The Two Perspectives — Head-oriented और Heart-oriented perspectives।
+3. III The Shiromani Form — आत्म-साक्षात्कार, स्थायी परिचय और संपूर्ण संतुष्टि की परिभाषा।
+4. IV Equality of All Living Beings — जीव-जगत की समान गरिमा का प्रस्ताव।
+5. V The Balance of Heart and Head — दोनों कार्यों का संतुलन।
+6. VI The Nature of Thought, Time, and Ideology — विचार, समय और विचार-व्यवस्था।
+7. VII Impartial Understanding — स्वयं का निरीक्षण।
+8. VIII Self-Realization as the First Responsibility — आत्म-समझ की प्राथमिकता।
+9. IX The Continuity of Complete Satisfaction — संपूर्ण संतुष्टि की निरंतरता।
+10. X The One-Moment Principle — प्रत्यक्ष पहचान के क्षण का विचार।
+11. XI Human Civilization and the Problem of Complexity — जटिलता और आंतरिक स्पष्टता।
+12. XII Critique of Blind Dependence and Authority — अंध-निर्भरता/प्राधिकार की आलोचना।
+13. XIII The Guru–Disciple Relationship — शिक्षक/शिष्य की भूमिका।
+14. XIV My Relationship With My Guru — व्यक्तिगत अनुभव वाला खंड; निजी विवरण इस index में नहीं दोहराया गया।
+15. XV Guru, Disciple, and the Shiromani Form — प्रेम, श्रद्धा और स्वतंत्र क्षमता।
+16. XVI The End of Dependency — निर्भरता के स्थान पर स्व-जिम्मेदारी।
+17. XVII Nature as the Fundamental Teacher — प्रकृति से सीखना।
+18. XVIII The Responsibility of the Human Species — मानव जिम्मेदारी।
+19. XIX The Past as a Lesson — अतीत से सीखना।
+20. XX The Meaning of “Alive Forever” — इस phrase की आंतरिक/दार्शनिक व्याख्या।
+21. XXI The Yatharth Siddhant — framework और क्रम।
+22. XXII The Yatharth Yug — नए दृष्टिकोण का प्रस्ताव।
+23. XXIII Education for Everyone — शिक्षा और स्व-समझ।
+24. XXIV No Personal Opposition — व्यक्ति-विरोध के बजाय व्यवहार/व्यवस्था की आलोचना।
+
+### Part B — English continuation, sections XXXIV–LXVII (rendered lines लगभग 701–1713)
+- XXXIV From Searching to Seeing; XXXV Principle of Self-Observation; XXXVI Impartiality Begins With Oneself; XXXVII Difference Between Identity and Instrument; XXXVIII Thought Is Useful, But Thought Is Not Everything; XXXIX The Present Moment; XL One Breath as a Symbol.
+- XLI Human Invention of Endless Searching; XLII Question of Dependence; XLIII Ethical Teacher; XLIV Difference Between Reverence and Surrender; XLV Test of Any Teaching; XLVI Fear as a Barrier to Understanding; XLVII Freedom From Psychological Bondage; XLVIII Meaning of Conscience.
+- XLIX Humanity and Nature Are Not Separate; L Principle of Protection; LI Knowledge With Conscience; LII New Meaning of Greatness; LIII Real Meaning of Strength; LIV Meaning of Victory; LV Great Warrior; LVI Great Diver; LVII End of Spiritual Competition; LVIII Individual Is the Starting Point; LIX From Individual to Humanity; LX Right to Examine; LXI Right to Disagree; LXII Principle of Non-Personal Opposition; LXIII Responsibility to Admit Error; LXIV Living Manifesto; LXV Language of Simplicity; LXVI Beyond Words; LXVII Central Equation.
+- इस भाग में बाद के headings और prose में English से Hindi की ओर स्पष्ट भाषा-परिवर्तन है। XLVIII–LII तथा LIII–LXVII के कुछ titles/विषय क्रमशः conscience, nature, protection, knowledge, greatness, inner strength, error-correction, simplicity और central sequence को कवर करते हैं।
+
+### Part C — Hindi sections LXXIV–XCVI (rendered lines लगभग 1714–2369)
+- LXXIV यथार्थ युग की शिक्षा; LXXV ज्ञान और अनुभव; LXXVI विश्वास से आगे निरीक्षण; LXXVII गुरु–शिष्य संबंध का पुनर्पाठ; LXXVIII गुरु की वास्तविक उपलब्धि; LXXIX प्रेम और स्वतंत्रता; LXXX आलोचना और करुणा; LXXXI स्वयं की आलोचना; LXXXII (heading page extraction में इस pass पर नहीं मिला; existence/title NOT LOCATED); LXXXIII विचारधारा से निरीक्षण तक; LXXXIV परिवर्तन का अधिकार; LXXXV शिरोमणि स्वरूप का सामाजिक अर्थ; LXXXVI संपूर्ण संतुष्टि और उपभोग; LXXXVII सरलता का विज्ञान; LXXXVIII विज्ञान के साथ यथार्थ संवाद; LXXXIX अनुभव, दावा और प्रमाण; XC यथार्थ युग का परीक्षण; XCI मानवता के लिए साझा मंच; XCII किसी को बदलना नहीं, समझने का अवसर देना; XCIII शिरोमणि रामपॉल सैनी का संदेश; XCIV अंतिम दिशा; XCV अंतिम महासूत्र; XCVI समापन घोषणा।
+- LXXIV से आगे भाषा हिन्दी में है। XCIII–XCVI में author-message/closing declarations हैं; इसे page के पहले English manifesto के बाद का दूसरा editorial/translation/expansion layer मानने की संभावना है, पर लेखन-इतिहास अज्ञात है।
+
+### Part D — Hindi continuation, sections XCVII–CXXIV (rendered lines लगभग 2370–3239)
+- Page पर नया title `शिरोमणि यथार्थ युग घोषणापत्र` और subtitle `भाग 97 से आगे — निष्पक्ष समझ से यथार्थ जीवन तक` आता है।
+- XCVII निष्पक्ष समझ की प्रथम शर्त; XCVIII स्वयं को देखने का विज्ञान; XCIX विश्वास से पहले अनुभव; C अनुभव और सार्वभौमिक सत्य; CI हृदय और मस्तक; CII बुद्धि को हटाना नहीं, संतुलित करना; आगे भाग में self-observation, experience/evidence boundaries, head-heart balance, impartiality, human dignity, ecology, education, correction and responsibility विषय आते हैं।
+- उपलब्ध line windows में CVIII अपनी भूल स्वीकार करना; CIX मतभेद की नई संस्कृति; CX आलोचना का शोधन; CXI किसी व्यक्ति के विरुद्ध नहीं; CXII प्रकृति के प्रति उत्तरदायित्व; CXIII तकनीक और मानवता; CXIV शिक्षा का यथार्थ मॉडल; CXV शिरोमणि स्वरूप की ओर; CXVI संपूर्ण संतुष्टि जैसे headings दिखते हैं।
+- CXXIII अंतिम गीत और CXXIV समापन सूत्र पर यह खंड समाप्त होता है। इस section block के भीतर कई headings की पूरी सूची अभी line-by-line verify नहीं की गई; इस compact index में केवल retrieved titles लिखे गए हैं।
+
+### Part E — Hindi continuation, sections CXXV–CLIII (rendered lines लगभग 3240–4186)
+- नया title `शिरोमणि यथार्थ युग घोषणापत्र`, subtitle `भाग CXXV से आगे — निष्पक्ष समझ की जीवन-पद्धति`।
+- CXXV यथार्थ का पहला द्वार; CXXVI देखने वाला और देखा हुआ; CXXVII निष्पक्ष समझ का दर्पण; CXXVIII स्थायी और अस्थायी; CXXIX शिरोमणि स्वरूप; CXXX श्रेष्ठता की नई परिभाषा; CXXXI महानता और सरलता; CXXXII संपूर्ण संतुष्टि और इच्छा; CXXXIII उपलब्धि और अस्तित्व।
+- बाद के headings में प्रमाण की मर्यादा (CXL), शब्दों की शुद्धता (CXLI), विज्ञान और दर्शन का संवाद (CXLII), यथार्थ युग की चार सीढ़ियाँ (CXLIII), हृदय की भाषा (CXLIV), मस्तक की भाषा (CXLV), संतुलन का महासूत्र (CXLVI), स्वयं से साक्षात्कार (CXLVII), एक क्षण का महत्व (CXLVIII), यथार्थ युग का आह्वान (CXLIX) शामिल हैं; अंत CLIII — समापन महागीत पर होता है।
+- CXXXIV–CXXXIX तथा CL–CLII के सभी headings इस pass में नहीं निकाले गए; इनके titles अभी NOT LOCATED हैं। Page body का end Blogger timestamp के आसपास rendered lines 4,157–4,186 है; बाद के sidebar/related-post content को मुख्य body में शामिल नहीं किया गया।
+
+### संरचनात्मक निष्कर्ष — अब अधिक सटीक
+1. यह page केवल एक 24-section manifesto नहीं है: इसमें कम-से-कम पाँच discernible blocks हैं—English I–XXIV, English XXXIV–LXVII, Hindi LXXIV–XCVI, Hindi XCVII–CXXIV, Hindi CXXV–CLIII.
+2. क्रम में स्पष्ट gaps: XXV–XXXIII, LXVIII–LXXIII, और कुछ section titles/paragraph boundaries page rendering में अनुपस्थित या कटे हुए हैं। इससे assembled, edited, translated या multi-part composition की संभावना बनती है; कौन-सा कारण सही है, यह ज्ञात नहीं।
+3. XXIV के अंत में वाक्य `The strugg# XXXIV` की तरह कटकर अगले heading से जुड़ता है; यह visible boundary/formatting defect है।
+4. XCVII onward और CXXV onward पर घोषणापत्र का शीर्षक तथा नए subtitles दोबारा आते हैं। ये editorial seams/append points हो सकते हैं; version history के बिना निश्चित निष्कर्ष नहीं।
+5. मुख्य body में author first-person voice, manifesto exposition, numbered aphorisms, personal testimony, English/Hindi switches और closing poems/formulas एक ही rendered post में हैं। इन्हें एकल homogeneous author layer मानना अभी उचित नहीं।
+6. मुख्य body के बाद Blogger date/header metadata में 24 सितम्बर बनाम search-index 17 सितम्बर discrepancy बनी हुई है। First-publication date NOT VERIFIED.
+
+### Source boundary और publication rule
+- यह compact index सार्वजनिक पेज के heading locator के लिए है; पूरे page को GitHub में copy नहीं किया गया।
+- निजी/संवेदनशील personal testimony को index से बाहर रखा गया।
+- Author-origin, editor, translator, generated expansion, rights और publication permission **NOT VERIFIED** हैं।
+- 28 सितम्बर के पाँच source variants के साथ conceptual overlap दर्ज है; lineage, parent-child relationship या verbatim derivation अभी **NOT ESTABLISHED**।
+- कोई मूल source file edit नहीं की गई; main branch merge नहीं किया गया।
