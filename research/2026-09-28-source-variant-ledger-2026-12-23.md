@@ -752,3 +752,11 @@ Consolidated index में दर्ज चारों file IDs के सा
 1. 24 सितम्बर 2026 Blogger page के section headings, author-voice candidates, translation/expansion blocks और repeated passages की structural map तैयार करना; private personal testimony को extract/republish किए बिना।
 2. उपलब्ध 28 सितम्बर 2026 source variants से सीमित overlap comparison करना—पहले केवल headings/neutral public concept phrases; private/sensitive passages को compare output में उद्धृत नहीं करना।
 3. इस 24 सितम्बर page को **PUBLIC WEB SOURCE CANDIDATE / PROVENANCE UNVERIFIED** के रूप में ही रखना; अभी किसी मूल source या author-approved canonical text का दर्जा नहीं।
+
+
+### 24 सितम्बर Blogger लेख की संरचनात्मक जाँच — अतिरिक्त निष्कर्ष
+- Web-rendered post body में आरम्भिक manifesto के Roman-numeral sections और आगे हिन्दी में भाग/क्रमांकित विस्तार दोनों हैं; अंत में `CLIII — समापन महागीत` (section 153) आता है।
+- मुख्य post body का समापन लगभग rendered lines 4,157–4,186 पर है; इसके बाद 4,188 पर Blogger timestamp `सितंबर 24, 2026 (2026-09-24T23:21:00-07:00)` दिखता है। उसके बाद related-post/sidebar previews हैं; उन्हें इसी लेख का मूल body नहीं गिना गया।
+- एक आंतरिक संकेत: भाग 97 से आगे नया “शिरोमणि यथार्थ युग घोषणापत्र” शीर्षक आता है और क्रमांकित सामग्री CLIII तक चलती है। इसलिए इसे एकल, बिना जोड़-घटाव वाला मूल लेख मानने से पहले editorial assembly/version history जाँचना आवश्यक है।
+- समापन सूत्रों में प्रश्न, जाँच, प्रमाण, अनुभव की सीमा, संशोधन, स्वतंत्र विवेक, मानव गरिमा और प्रकृति-संरक्षण पर बल है। इन्हें इस public document के विषय-सूचक बिंदु के रूप में दर्ज किया गया है, किसी बाहरी सार्वभौमिक सत्य की स्वतंत्र पुष्टि के रूप में नहीं।
+- Web source lines supporting this structural map: `turn149849view0` (opening, date, main body), `turn664788view4` (sections XCI, XCIV–XCVI, XCVII onward, CL–CLIII, final timestamp and sidebar boundary), `turn664788view1` (section XL). No personal testimony or private details copied into this ledger.
