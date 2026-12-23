@@ -559,3 +559,53 @@ my-omniverse-store के audio. html (blob SHA bc789726ff1336477e2ba1cc7f72409e
 HTML के embedded JavaScript में dynamic Google Drive download URL template भी है (book.id पर निर्भर), लेकिन उसमें पूरा book.id dataset/100 items की सूची उपलब्ध नहीं; code placeholder से वास्तविक file inventory सिद्ध नहीं होती।
 
 **सीमा:** चारों file IDs को URL/label स्तर पर ही दर्ज किया गया है। File contents, MIME type, file size, modified date, owner, sharing permissions, downloadability, duplicate relation और rights अभी NOT INSPECTED / NOT VERIFIED हैं। Label (PDF/video/audio/gallery) वास्तविक file format का प्रमाण नहीं है। कोई file डाउनलोड या खोली नहीं गई।
+
+## 23 दिसम्बर 2026 — Audio/Drive references का consolidated index (link-level)
+
+यह सूची `shiromani-rampal-saini/public/audio/index. html` (blob `00a8778ff75dd45431943a0fbafed5e4e2ce06b6`), `my-omniverse-store/README.md` (blob `0d04600430759ca1628b20920a6fa27f91998d6a`) और `my-omniverse-store/audio. html` (blob `bc789726ff1336477e2ba1cc7f72409e502ce088`) से निकाला गया है। इसका उद्देश्य duplicate references को एक जगह पहचानना है; यह Drive की वास्तविक सामग्री का inventory नहीं है।
+
+### A. दस distinct Google Drive folder IDs — audio/archive index
+
+| # | Index पर label | Folder ID | स्थिति |
+|---:|---|---|---|
+| 1 | 10,000 Audios — खुद का साक्षात्कार ही संपूर्ण संतुष्टि है | `1K4kX0V0CT1IU4tpJM6ZRNLKy-dpTAdax` | Link listed; contents uninspected |
+| 2 | 10,000 Audios — साहिब तदरूप साक्षात्कार हूं | `12BUK3PYOnjjBb07mQsUqlG2qs4x0uhNh` | Link listed; contents uninspected |
+| 3 | 6,000 Audios — खुद का साक्षात्कार ऑडियो | `1Zwq0BfBAYuPoaBYZoKvMkxULzkranWqe` | Link listed; contents uninspected |
+| 4 | 5,000 Audios — मेरा साहिब मेरा ही तदरूप साक्षात्कार है | `1DQOmFNIpEwYFF0G_uXRfiCZgUvLNjENO` | Link listed; contents uninspected |
+| 5 | 1,500 Audios — शिरोमणि अनंत असीम इश्क़ की क्षमता | `1lV-8sFU0vLOQVX3HyXznHbHpcRF9Kojc` | Link listed; repeated in README/audio page |
+| 6 | 950 Audios — शिरोमणि रामपाल सैनी खुद का साक्षात्कार | `1-EeEUPGcLGI4A6w0gRrJVDTFgKrpsaWE` | Link listed; contents uninspected |
+| 7 | 550 Audios — शिरोमणि रामपाल सैनी MP3 | `1Ap2N-90wM9R75ffOQAiXczZwNu8dTc7u` | Link listed; repeated in README as Shorts/Clips |
+| 8 | 89 Shorts — Short Audios | `18iPsn9Rjc7E0jNwvIx_h5MwQrhqyYt1Y` | Link listed; repeated in README as MP3/Audio |
+| 9 | 495 Docs — शिरोमणि रामपाल सैनी प्रमाण पत्र | `1sZEJhlZWFHP7O1kZEINnqFCNgqhOa8XC` | Link listed; contents uninspected |
+| 10 | Omniverse Gallery | `1QRgYwrPteyQfrRbTyDMp4LbBnLv90K66` | Link listed; contents uninspected |
+
+**महत्त्वपूर्ण:** 10,000/6,000/5,000/1,500/950/550/89/495 जैसे अंक HTML में labels हैं; Drive के अंदर वास्तविक file counts के रूप में सत्यापित नहीं हैं। README में मिले MP3/audio, certificates, Shorts/Clips वाले links ऊपर की सूची के IDs से मेल खाते हैं; वे नए folders नहीं हैं। Labels और content type में कुछ असंगति है, इसलिए वास्तविक folder inspection के बिना उन्हें audio या clips का निर्णायक वर्गीकरण न मानें।
+
+### B. चार distinct Google Drive file IDs — file-level references
+
+| # | HTML label | File ID | Index में अन्य उपयोग |
+|---:|---|---|---|
+| 1 | Declaration (PDF) | `1DKoKEjHz7Uxz2uQlOiGO4BU2QW22mXQj` | Audiobook array/example में भी Book 1 / Audio Book 1 |
+| 2 | Vision Video | `1yGqO0ks5_3iNNIxiEJhIKPd3XIPJTG8G` | Audiobook array/example में भी Book 2 / Audio Book 2 |
+| 3 | Meditation Audio | `1HCe8RizT1lrP6mmnGbiVVTTOJgQ5Tenc` | Audiobook array में Book 3 — Resonance |
+| 4 | Gallery | `1zMUBQiJdxyG6gT8__a1CnLsqxzImsREQ` | Gallery label; अन्य content relation unverified |
+
+ये चार unique IDs हैं, न कि आठ files; HTML में links/players दोहराए गए हैं। पहले तीन IDs को PDF/video/audio के labels और audiobook entries दोनों में उपयोग किया गया है। इसलिए file type केवल label या `type="audio/mpeg"` HTML attribute से प्रमाणित नहीं होता।
+
+### C. Duplicate / relationship निष्कर्ष
+
+- दस folder IDs में README के चार Drive folder references पहले से शामिल हैं; अतिरिक्त चार folders नहीं बने।
+- `audio. html` में चार file-level IDs अलग entities हैं; तीन IDs audiobook examples से overlap करते हैं।
+- Folder IDs और file IDs को अलग namespaces/record types में रखना चाहिए; केवल ID अलग होने से ownership या contents का संबंध सिद्ध नहीं होता।
+- Public index में Google Photos album links भी हैं, पर इस audio-focused index में उन्हें Drive folder count में शामिल नहीं किया गया।
+- HTML का `audioBooks` array केवल तीन IDs दिखाता है और `// ...add all 100 here` placeholder रखता है। अतः 100-book library या 100 पूर्ण audio files का प्रमाण नहीं है।
+
+### D. Access और verification status
+
+- Public GitHub HTML में link/label/ID: LOCATED.
+- Drive folder/file contents, MIME type, size, modified time, owner, permissions, downloadability: NOT INSPECTED.
+- Actual audio/video playback, transcript, language, speaker, date, authorship, copyright/usage rights: NOT VERIFIED.
+- Google Drive connector इस session में `DISABLED_BY_ADMIN / NOT_AVAILABLE` लौटा था; यह access path की बाधा है, Drive objects के अस्तित्व/गायब होने का प्रमाण नहीं।
+- कोई Drive file डाउनलोड, बदली, प्रकाशित या साझा नहीं की गई।
+
+**अगला सुरक्षित कदम:** Drive account access उपलब्ध होने पर पहले metadata-only inventory (name, MIME type, size, modified date, owner/access status) लें; उसके बाद ही content review की अलग अनुमति और प्रक्रिया तय करें। निजी सामग्री को सार्वजनिक GitHub में copy न करें।
