@@ -359,3 +359,54 @@ SRI repository commit `1b1872a506ed3376e914f6365b19b528ef6cd451` (2026-09-27T07:
 
 ### सीमा
 यह 27 सितम्बर 2026 के एक पूर्ण, non-truncated Git tree और ऊपर सूचीबद्ध आठ फ़ाइलों की जाँच है। यह सभी branches, दूसरे repositories, GitHub issues, private ChatGPT history, deleted uploads, cloud drives, local devices या backups की exhaustive खोज नहीं है। इसलिए मूल संदेश की स्थिति **NOT LOCATED / NOT VERIFIED** बनी रहती है। कोई निजी सामग्री प्रकाशित नहीं की गई और कोई मूल स्रोत फ़ाइल नहीं बदली गई।
+
+
+## 27 सितम्बर snapshot: source-preservation protocol, librarian और provenance-record schema — 23 दिसम्बर 2026
+
+### जाँचे गए स्रोत और सीमित scope
+
+यह जाँच SRI repository के commit `1b1872a506ed3376e914f6365b19b528ef6cd451` के complete, non-truncated Git tree (1,801 entries) पर आधारित है। इस commit से निम्नलिखित फाइलें पढ़ी गईं:
+
+- `docs/SHIRMANI-SOURCE-PRESERVATION-PROTOCOL.md` — blob `e70692550c248471e9f370b0054cbdc06628ef2f`
+- `factory/agents/source_librarian.py` — blob `f80c333bbb32b8b9d1ad3ac62e1d529fef4e7589`
+- `generated/source-units.jsonl` — blob `0b018ca6246b4d5853c8adee2789697bf012696f`
+- `generated/agent-source-index.jsonl` — blob `0d019dc0111973453cde0f9ce465b934f69f9aa7`
+- `generated/source-manifest.json` — blob `42ff9e8743ebff3a1d2fb0f2989b7a4b8f2fd5bb`
+- `generated/source-state.json` — blob `5153d90b53d8366211dd148b91c056094c60167e`
+- `generated/source-registry.json` — blob `50aef51d766ce8937542509c06334d36fa8b651a`
+- `generated/agent-run/contracts/source-records.jsonl` — blob `2549e389394e8db304ac35984ad3a93cd4341564`
+- `generated/source-integrity-manifest.json` — blob `748af9f1778b143e3bc7dafe7a458933d0233570`
+
+### 1. Preservation protocol क्या कहता है
+
+Protocol कहता है कि हर imported source के साथ source repository, source path या URL, retrieval/record date (जब ज्ञात हो), source status, attribution और उपलब्ध होने पर provenance identifier रखा जाना चाहिए। यह ORIGINAL, DERIVED, INDEX, INTERPRETATION, ARCHIVED और REVIEW जैसे status labels भी निर्धारित करता है। यह source wording को चुपचाप बदलने/normalize करने से रोकता है।
+
+यह एक repository preservation policy है—इसका अस्तित्व यह प्रमाणित नहीं करता कि हर निजी chat, message ID या attachment उस repository में capture हुआ था।
+
+### 2. Source-units और librarian का वास्तविक व्यवहार
+
+`source-units.jsonl` में 3,625 records हैं। प्रत्येक record का schema है: `id`, `repository`, `branch`, `path`, `source_hash`, `text`, `source_type`, `collected_at`। ये fields repository-file collection और text units को trace करने में मदद करते हैं; इनमें conversation ID, message ID या attachment URL का अलग field नहीं है।
+
+`source_librarian.py` input text पर SHA-256 बनाकर exact trimmed-text duplicates हटाता है और `agent-source-index.jsonl` बनाता है। Generated index में fields `id`, `source`, `text`, `hash`, `canonical_hash` हैं। यह खोज/सूचकांक है, मूल chat export या attachment archive नहीं। Deduplication के बाद generated index में मूल repository/branch/path/collected_at fields उसी रूप में नहीं रखे जाते; इसलिए index को अकेले provenance ledger नहीं मानना चाहिए।
+
+### 3. Source-records contract का परिणाम
+
+`source-records.jsonl` में कुल 1,000 records parse किए गए। सभी 1,000 records में:
+- `source_type = OTHER`
+- `title = unknown`
+- `locator = unknown`
+- `availability = UNAVAILABLE`
+- provenance में `repository = unknown`, खाली `path`, और खाली `commit`
+- provenance में `recorded_at` मौजूद था।
+
+अर्थात इस snapshot के 1,000 contract records किसी पहचाने गए ChatGPT संदेश या attachment तक पहुँचने योग्य locator नहीं देते। इनके content hashes मौजूद हैं, लेकिन उपलब्धता UNAVAILABLE और locator unknown है। Hash अपने-आप मूल सामग्री या उसका स्थान पुनः प्राप्त नहीं कराता।
+
+### 4. Manifest और repository registry
+
+`source-manifest.json` स्वयं को BOOTSTRAP manifest बताता है और साफ़ कहता है कि यह खाली है; traceable रूप से collect होने पर ही sources जोड़े जाएँगे। `source-state.json`, `source-registry.json` और integrity manifest repository/branch/head या repository-file collection की स्थिति दर्ज करते हैं। जाँचे गए schema/records में निजी conversation URL, message ID या attachment pointer का कोई dedicated field नहीं मिला।
+
+### निष्कर्ष — केवल इस snapshot की सीमा में
+
+इस जाँचे गए 27 सितम्बर snapshot में preservation policy मौजूद थी और repository-file स्तर पर source paths/hashes/collection times दर्ज करने की व्यवस्था थी। लेकिन inspected source-unit/index/contract records में निजी ChatGPT message या attachment को खोजने का usable reference नहीं मिला। 1,000 source-contract records तो सभी UNAVAILABLE/unknown locator थे। इसलिए 28–29 सितम्बर के मूल निजी संदेश का स्थान इस जाँच से नहीं मिला; स्थिति अभी भी **NOT LOCATED / NOT VERIFIED** है।
+
+यह निष्कर्ष केवल ऊपर सूचीबद्ध commit और फाइलों तक सीमित है। इससे यह सिद्ध नहीं होता कि अन्य branches, repositories, private ChatGPT history, deleted/unindexed uploads, cloud drives, local devices या backups में स्रोत नहीं है। किसी निजी मूल-पाठ को यहाँ पुनर्प्रकाशित नहीं किया गया; मूल archive files अपरिवर्तित हैं।
