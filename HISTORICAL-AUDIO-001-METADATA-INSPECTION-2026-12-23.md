@@ -87,3 +87,23 @@ The same in-memory retrieval, base64 decoding, and ISO-BMFF metadata parsing pro
 For all four candidates, the decoded byte count and Git blob SHA match the historical inventory. This is an object-identity/metadata consistency check only, not content or authorship verification.
 
 **Cumulative batch result:** 8 of 39 M4A candidates have had container metadata inspected. Spoken content remains NOT INSPECTED; transcript NOT CREATED.
+
+
+## Sequential metadata checks — first Filmix-labelled 3 October candidates
+
+The same in-memory retrieval, base64 decoding, and ISO-BMFF metadata parsing procedure was applied to the next eight inventory entries. No audio was played and no speech was transcribed.
+
+| Repository path | Git blob SHA | Decoded bytes | Duration | Codec identifier | Channels | Sample rate |
+|---|---|---:|---:|---|---:|---:|
+| `Video_20251003233145352_by_Filmix_04102025.m4a` | `388fdc860ce02da1ce070642a43428cfc98f5aec` | 2,120,779 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003233409485_by_Filmix_04102025.m4a` | `a03b3353b8d714539eb8af914d984a5b5d87f0c9` | 2,130,868 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003233647465_by_Filmix_04102025.m4a` | `9bc04f8360af2f0a585d83eda4d759dcd106fef2` | 2,108,488 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003233910425_by_Filmix_04102025.m4a` | `3ee2cdb21276d4ddb4ed6c393b8da8a41412ad7f` | 2,111,351 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003234129796_by_Filmix_04102025.m4a` | `ee3070fb2e5dafbe48bec22fdfb1606501c2d4c6` | 2,081,226 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003234351202_by_Filmix_04102025.m4a` | `be3284ce6ae65f2ae93d7a7b4981f14117b99bb9` | 2,038,069 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003234605934_by_Filmix_04102025.m4a` | `998ad88a75b2f9df29cd9d6c5a3fa6fc595cc52e` | 2,100,353 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251003234811329_by_Filmix_04102025.m4a` | `1b26948447dd8241d3e7c10af630c87fb8808db9` | 2,068,658 | 60.560 s | `mp4a` | 2 | 48,000 Hz |
+
+For all eight candidates, the decoded byte count and Git blob SHA match the historical inventory. This confirms object-identity/metadata consistency only; it does not verify spoken content, speaker, recording date, authorship or rights.
+
+**Cumulative batch result:** 16 of 39 M4A candidates have had container metadata inspected. Spoken content remains NOT INSPECTED; transcript NOT CREATED.
