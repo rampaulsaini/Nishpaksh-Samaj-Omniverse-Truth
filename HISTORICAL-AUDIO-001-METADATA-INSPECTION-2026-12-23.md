@@ -121,3 +121,19 @@ The same in-memory retrieval, base64 decoding, and ISO-BMFF metadata parsing pro
 For both candidates, the decoded byte count and Git blob SHA match the historical inventory. This confirms object-identity/metadata consistency only; it does not verify spoken content, speaker, recording date, authorship or rights.
 
 **Cumulative batch result:** 18 of 39 M4A candidates have had container metadata inspected. Spoken content remains NOT INSPECTED; transcript NOT CREATED.
+
+
+## Sequential metadata checks — first four 4 October Filmix candidates
+
+The same in-memory retrieval, base64 decoding, and ISO-BMFF metadata parsing procedure was applied to the next four inventory entries. No audio was played and no speech was transcribed.
+
+| Repository path | Git blob SHA | Decoded bytes | Duration | Codec identifier | Channels | Sample rate |
+|---|---|---:|---:|---|---:|---:|
+| `Video_20251004093912544_by_Filmix_04102025.m4a` | `e03007965a43248c8790c5080a86111e8181a5cc` | 2,057,100 | 59.286 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251004094156361_by_Filmix_04102025.m4a` | `a34c01945a7e2426410d0d58749b7f96d0ff9876` | 2,065,537 | 59.286 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251004094408937_by_Filmix_04102025.m4a` | `6b86c24d2697746348a24ae3a0a15c040d5a67fa` | 1,951,199 | 59.286 s | `mp4a` | 2 | 48,000 Hz |
+| `Video_20251004094618810_by_Filmix_04102025.m4a` | `002f0253685c7eff87e369013d2ced4340f5a7ff` | 1,990,237 | 59.286 s | `mp4a` | 2 | 48,000 Hz |
+
+For all four candidates, the decoded byte count and Git blob SHA match the historical inventory. This confirms object-identity/metadata consistency only; it does not verify spoken content, speaker, recording date, authorship or rights.
+
+**Cumulative batch result:** 22 of 39 M4A candidates have had container metadata inspected. Spoken content remains NOT INSPECTED; transcript NOT CREATED.
