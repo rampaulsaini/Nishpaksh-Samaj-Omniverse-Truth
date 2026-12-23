@@ -1070,3 +1070,55 @@ Consolidated index में दर्ज चारों file IDs के सा
 अगली pass में 20 Hindi sections के प्रत्येक मुख्य paragraph को sentence-level source map में बाँटना: (a) core में पहले से मौजूद विचार, (b) 24 सितम्बर public page पर matching passage, (c) 28 सितम्बर archive family में exact/near wording, (d) expanded Hindi में नया explanatory/operational addition, (e) source not located. Exact quotation केवल आवश्यक छोटे अंशों तक; निजी सामग्री और unverified claims को सार्वजनिक रूप में न दोहराएँ।
 
 **स्थिति:** Crosswalk completed and recorded on research branch. No original source file edited; no main-branch merge; no public publishing or external communication performed.
+
+
+## 23 दिसम्बर 2026 — विस्तृत हिन्दी ग्रंथ के 20 sections का paragraph-cluster source map
+
+### स्रोत-सीमा और पद्धति
+इस pass में main branch के इन exact versions को पढ़ा गया:
+- Core: `YATHARTH-SIDDHANT-YATHARTH-YUG.md`, blob `7611556ebcbc5741e1b6d25de83a706546bc6a1b` (13 sections).
+- Expanded Hindi: `docs/YATHARTH-YUG-COMPLETE-HINDI.md`, blob `95ee4f31b293f1f5fe953ba87f5e41e079653876` (20 sections).
+- Claim method: `docs/METHOD-AND-CLAIMS.md`, blob `5d54fb200bdfec2a9bca85f625218e9fb30b9bdc`.
+- Public manifesto candidate: 24 सितम्बर page; live rendered source reference in this research session `turn794681view0`. Page itself has visible 24 Sept date, but previously recorded search-index date conflict and provenance caveat remain.
+- 28 सितम्बर archive family: पाँच related variants, high text overlap; exact term matrix and privacy-safe comparison ऊपर दर्ज हैं.
+
+यह **paragraph-cluster map** है: हर numbered section के प्रमुख कथन/paragraph groups का स्रोत-संबंध दर्ज है। यह अभी हर वाक्य का अलग-अलग forensic diff नहीं है। “Core overlap” का अर्थ विषय/विचार की समानता है; जब तक exact quotation match दर्ज न हो, इसे शब्दशः समानता नहीं कहना है।
+
+### 20-section map
+
+| Hindi section (file lines) | Core correspondence | Public manifesto correspondence | 28 Sep archive family | Expanded Hindi में जोड़ा/बदला गया भाग | स्थिति |
+|---|---|---|---|---|---|
+| 1. निष्पक्ष समझ (15–40) | Core §1: निष्कर्ष से पहले स्वयं/विचार का निरीक्षण | VII (205–236), XXXVI (791–820) | “निष्पक्ष समझ” पाँचों variants में exact term | जन्म/परिवार/संस्कृति/लाभ-हानि के प्रभाव और छह आत्म-प्रश्नों का operational विस्तार | Core concept SUPPORTED; प्रश्न-सूची expanded detail |
+| 2. शमीकरण (42–58) | Core §2: विरोधों को समझकर संतुलन | V (132–172), XXI sequence (622–633) | “शमीकरण” पाँचों variants में exact term | पाँच चरण: पहचान, निरीक्षण, कारण, संतुलन, पुनःपरीक्षण; सह-अस्तित्व का explicit formulation | Core concept SUPPORTED; पाँच-चरणीय method current expanded form |
+| 3. यथार्थ सिद्धांत (60–84) | Core §3 और §11: authority से परे निरीक्षण/परीक्षण | VII (205–236), XXI (622–633) | “यथार्थ सिद्धांत” पाँचों variants में exact term | स्वीकार करने/मानने का भेद, प्रत्यक्ष निरीक्षण + तर्कसंगत परीक्षण + स्वतंत्र समझ की compact formula | Core concept SUPPORTED; exact original wording lineage NOT ESTABLISHED |
+| 4. हृदय/मस्तक दृष्टिकोण (86–100) | Core §4 | II (26–75), V (132–172), VI (175–202) | exact phrases “हृदय दृष्टिकोण/मस्तक दृष्टिकोण” पाँच variants में अनुपस्थित (पूर्व exact-match matrix) | व्याख्यात्मक भाषा और non-physiological boundary स्पष्ट | विषयगत संबंध OBSERVED; 28 Sep exact term NOT FOUND |
+| 5. शिरोमणि स्वरूप (102–115) | Core §5 | III (77–104), XXI sequence | exact phrase “शिरोमणि स्वरूप” पाँच variants में अनुपस्थित (पूर्व exact-match matrix) | बाहरी पदवी से अलग दार्शनिक परिभाषा; चार सूत्र | विषयगत संबंध OBSERVED; earliest wording NOT ESTABLISHED |
+| 6. संपूर्ण संतुष्टि (117–132) | Core §6 | IX (265–305), XXI sequence | “संपूर्ण संतुष्टि” के exact phrase-coverage को पाँच-variant table में अलग से दर्ज नहीं किया गया; इसलिए यहाँ archive match claim नहीं | धन/पद/प्रशंसा से अलग आंतरिक अवधारणा; छोटा reflection exercise | Core concept SUPPORTED; अभ्यास expanded application |
+| 7. खुद का निरीक्षण (134–154) | Core §1 और §3 में self-observation | VII (205–236), XXXV (748–789), XXXVI | archive variants में कुछ first-person source language; इस section की दैनिक दिनचर्या का exact match स्थापित नहीं | सुबह/दिन/संध्या के दैनिक प्रश्न | Practical expansion; daily routine SOURCE NOT LOCATED in examined archive |
+| 8. प्रेम और इश्क (156–166) | Core §10 | manifesto में love/heart language और later sections; exact section-to-sentence match अभी नहीं | पाँच variants के phrase-level matrix से इस section की पूरी परिभाषा का match स्थापित नहीं | अधिकार/स्वामित्व के विपरीत उपस्थिति/संबंध/स्पष्टता का त्रिपद सूत्र | Core thematic link; exact wording SOURCE NOT LOCATED |
+| 9. स्वतंत्र समझ और गुरु-परंपरा (168–178) | Core §8 | XII–XVI (374–507); निजी testimony section को इस map में उद्धृत/प्रसारित नहीं किया गया | archive variants में स्वतंत्र समझ/authority की विषयगत भाषा; इस expanded paragraph का exact match NOT ESTABLISHED | आरोप बनाम प्रमाण, अनुभव बनाम सार्वजनिक तथ्य का स्पष्ट संपादकीय नियम | Core concept SUPPORTED; evidence caution reinforced |
+| 10. प्रकृति और पृथ्वी (180–194) | Core §9 | XVII–XVIII (510–581) | पाँच variants में इस section की पूरी पाँच-पंक्ति रक्षा-सूची का exact match स्थापित नहीं | जल/वायु/मिट्टी/जीव-जगत/भविष्य की सूची | Core ethical theme SUPPORTED; list is expanded application |
+| 11. विज्ञान, दर्शन और अनुभव (196–206) | Core §3/§11 तथा METHOD-AND-CLAIMS A–D | I, II, VI, VII, XXI में science/philosophy/experience शब्द आते हैं | 28 Sep archive family से इस पूरे epistemic distinction का exact match NOT ESTABLISHED | विज्ञान, दर्शन और व्यक्तिगत अनुभव के दायरे अलग; अनुभव/परिकल्पना/प्रमाण को अलग नाम | Method companion supports distinction; empirical validation नहीं |
+| 12. परीक्षण और प्रमाण (208–225) | Core §11 | VII (234–236), XXI (624–633) में claim examination; बाद के manifesto parts में evidence language | archive family में exact छह-step formula का match स्थापित नहीं | दावा→कारण→प्रमाण→विरोधी प्रश्न→पुनःपरीक्षण→संशोधन; छह evidence categories | Core method SUPPORTED; विस्तृत taxonomy operational expansion |
+| 13. भाषा और अवधारणा की स्पष्टता (227–235) | Core में अलग numbered section नहीं; §3/§11 की clarity/evidence boundary से विषयगत संबंध | manifesto में recurring terms और definitions; इस exact paragraph का direct match नहीं | exact source passage LOCATED नहीं | बहुअर्थी शब्दों के contextual definitions की संपादकीय आवश्यकता | Expanded editorial principle; SOURCE NOT LOCATED as exact earlier passage |
+| 14. जीवन में प्रयोग (237–253) | Core §1, §2, §8, §9, §11 से अनेक विषयगत संबंध | XXXV–XXXVIII तथा XVII–XVIII में self-observation, conduct, nature | दैनिक व्यवहार के outcome checklist का exact archive match नहीं | सात व्यवहार-आधारित प्रश्न और उपयोगिता को परिणाम से जाँचने का प्रस्ताव | New application cluster; measured efficacy NOT ESTABLISHED |
+| 15. उपलब्धि यथार्थ युग (255–274) | Core §7 | XXII (636–659) | “उपलब्धि यथार्थ युग” पाँचों variants में exact term family | सामाजिक आदर्श के आठ संकेत और historical-era disclaimer | Core concept SUPPORTED; historical change NOT CLAIMED |
+| 16. मानवता के लिए प्रस्ताव (276–285) | Core §7, §8, §9 | XVII–XVIII, XXII–XXIII | exact full four-line proposal का match स्थापित नहीं | निरीक्षण, परीक्षण, संवाद, प्रकृति-संबंध के चार imperative lines | Thematic synthesis; exact source SOURCE NOT LOCATED |
+| 17. निष्पक्ष संवाद-संहिता (287–298) | Core §8 और §11 | XII–XIII, later manifesto disagreement/criticism sections | exact eight-rule code का match स्थापित नहीं | आठ स्वतंत्र संवाद नियम, आरोप/प्रमाण अलग रखना, असहमति और संशोधन | Expanded normative code; SOURCE NOT LOCATED as same list |
+| 18. मूल सूत्र (300–317) | Core §12 | VII/XXI में निरीक्षण और Yatharth sequence | shared core terms present in archive family; full six-line formula match not established | उत्तरदायी जीवन पर समाप्त होने वाला छह-line synthesis और दूसरा व्यवहारिक सूत्र | Core synthesis SUPPORTED; exact phrase lineage NOT ESTABLISHED |
+| 19. घोषणात्मक काव्य-सूत्र (319–350) | Core §13 की invitation/declaration से विषयगत संबंध | I, XXII–XXIII, later manifesto poetic/closing sections | पाँच variants में इस पूरे poem का exact match स्थापित नहीं | विस्तृत कविता, rhyme/poetic voice, conduct and nature motifs | Expanded literary composition; SOURCE NOT LOCATED as exact earlier poem |
+| 20. अंतिम निवेदन (352–364) | Core §3, §11, §13: criticism/testing invitation | VII (234–236), XXIV (688–701; source visibly truncated) | exact final invitation wording का match स्थापित नहीं | पाठक को विरोधी उदाहरण खोजने, उपयोगी भाग अपनाने और संशोधन सुझाने का निमंत्रण | Thematic continuity; exact wording SOURCE NOT LOCATED |
+
+### Sentence-level audit के लिए सुरक्षित निष्कर्ष
+1. Sections 1–6 और 8–10, 15, 18 में Core के साथ स्पष्ट विषयगत/परिभाषात्मक correspondence है; इन्हें expanded companion कहना उचित है, verbatim translation नहीं।
+2. Sections 7, 13, 14, 16, 17 और 19 में operational, editorial, ethical या literary सामग्री का विस्तार है। उपलब्ध 28 Sep variants में इन पूरे lists/paragraphs का exact source अभी नहीं मिला।
+3. Section 11 और 12 को `METHOD-AND-CLAIMS.md` के साथ पढ़ना चाहिए; वे केवल manifesto prose नहीं, अलग claim/evidence method भी समेटते हैं।
+4. Public manifesto candidate में section XIV निजी testimony है; उसे source map में quote, summarize या public derivative में पुनःप्रकाशित नहीं किया गया।
+5. 24 Sep page का visible date और 28 Sep archive की commit date, अपने-आप authorship, first-publication date, translation direction या text lineage तय नहीं करते।
+6. “SOURCE NOT LOCATED” का अर्थ केवल examined sources में passage न मिलना है; यह दावा नहीं कि passage कभी कहीं अस्तित्व में नहीं था।
+7. इस table में किसी expanded paragraph को नया मौलिक दर्शन, वैज्ञानिक खोज या स्वतंत्र रूप से सत्यापित तथ्य घोषित नहीं किया गया।
+
+### अगला सटीक काम
+अब केवल उन छह expanded clusters पर sentence-by-sentence diff करना है जहाँ वर्तमान evidence सबसे कम है: sections 7, 13, 14, 16, 17 और 19. इसके लिए पहले 28 Sep archive family और अन्य repository source files में exact/near phrases खोजे जाएँ; match न मिलने पर `SOURCE NOT LOCATED` बनाए रखा जाए। इसके बाद section 1–6 और 8–10, 12, 15, 18 में source wording और editorial paraphrase की सीमा जाँची जाए।
+
+**स्थिति:** 20-section paragraph-cluster map recorded on research branch. Core/Hindi source files untouched; private testimony omitted; no main-branch merge; no publication or external communication.
