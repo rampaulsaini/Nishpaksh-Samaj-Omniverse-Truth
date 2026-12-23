@@ -222,3 +222,29 @@ The final M4A candidate was fetched from the repository root on `main` and inspe
 **Boundary:** no playback, speech recognition, transcription, OCR, speaker identification, authorship verification, or content interpretation was performed. Metadata does not establish recording date, speaker, subject, ownership, rights, or philosophical relevance. Git blob SHA is an object identifier, not a SHA-256 checksum.
 
 **Cumulative progress:** metadata-only inspection is complete for all 39 M4A candidates. The remaining candidates in the inventory are 1 WAV and 2 PNG files; their metadata/visual inspection is a separate next step.
+
+
+## Batch 11 — WAV and PNG metadata inventory completion (2026-12-23)
+
+The remaining three candidates were fetched from the repository root on `main`. Their byte counts and Git blob SHAs exactly match the historical source candidate inventory.
+
+### WAV candidate
+
+| File | Bytes | Git blob SHA | Container | Encoding | Channels | Sample rate | Bit depth | Duration (s) |
+|---|---:|---|---|---|---:|---:|---:|---:|
+| `Video_20251016153732174_by_Filmix_16102025_044349.wav` | 12,750,926 | `476d0f788bceec2069eb9c3814205bd698123458` | RIFF/WAVE | PCM (format code 1) | 2 | 48,000 Hz | 16-bit | 66.411 |
+
+Duration is calculated from the WAV data-chunk byte count divided by the declared byte rate.
+
+### PNG candidates
+
+| File | Bytes | Git blob SHA | Dimensions | Bit depth | PNG color type |
+|---|---:|---|---:|---:|---:|
+| `ChatGPT Image Jun 1, 2025, 08_59_41 AM_093524.png` | 2,965,099 | `f4ccd6d6548b65df8f8d6f9594eb7ab038fe8e41` | 1024 × 1536 | 8 | 2 (truecolor RGB) |
+| `ChatGPT Image Jun 24, 2025, 11_10_10 PM_113035.png` | 1,839,884 | `bcfc2426d4a124ac42b1d64ceb33da76c47bfa42` | 1024 × 1024 | 8 | 2 (truecolor RGB) |
+
+**Method:** WAV RIFF/WAVE header and `fmt `/`data` chunk fields were parsed; PNG signature and IHDR dimensions/bit-depth/color-type fields were parsed. Exact byte counts and Git blob SHAs were checked against the inventory. No files were changed.
+
+**Boundary:** the WAV was not played or transcribed. PNG pixel content was not visually inspected or OCR-processed. These metadata checks do not establish authorship, speaker, recording date, image subject, rights, context, or philosophical relevance.
+
+**Candidate metadata inventory status:** all 39 M4A, 1 WAV and 2 PNG candidates (42 total) now have file-integrity and basic format metadata checked against the inventory. This completes the metadata-only inventory pass; it does not complete source-content verification or author-provenance review. The next meaningful phase is controlled content inspection/transcription and comparison with existing author-source records, keeping originals unchanged.
