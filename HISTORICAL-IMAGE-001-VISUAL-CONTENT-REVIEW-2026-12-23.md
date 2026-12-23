@@ -55,3 +55,26 @@ The remaining small stylized line below it is not confidently legible at this di
 - Basic text and composition notes recorded: preliminary.
 - OCR, pixel-level examination, author confirmation, and rights review: not completed.
 - Audio candidate transcription: not completed; this report makes no audio-content claim.
+
+
+## Cross-check against existing repository texts (2026-12-23)
+
+The two image readings were compared with the current `main` branch copies of `README.md`, `YATHARTH-SIDDHANT-YATHARTH-YUG.md`, and `docs/GLOSSARY-HINDI.md`, plus targeted GitHub code searches for the image phrases.
+
+### Confirmed overlaps
+
+- The repository README contains a separate Hindi author-voice stanza beginning “मैं शिरोमणि रामपॉल सैनी” and continuing “शाश्वत सत्य की आवाज़ हूं।” This overlaps in first-person framing and name, but it is not the same wording as the 1 June graphic.
+- The main philosophy document's section 5 defines “शिरोमणि स्वरूप” as a philosophical expression for recognizing one's enduring identity, not as an external title or social rank.
+- The glossary similarly defines “शिरोमणि स्वरूप” as a philosophical expression about recognizing one's enduring identity.
+- The main philosophy document frames the overall work as philosophical/self-observation-based, not as an established scientific, religious, or historical fact.
+
+### Differences and unresolved points
+
+- The image wording “निष्पक्ष समझ का सर्वोच्च प्रतीक” was not found verbatim in the targeted code searches. The README's separate stanza uses “शाश्वत सत्य की आवाज़ हूं”; do not silently normalize one into the other.
+- The image phrase “ज्ञानी से तुलनातीत श्रेष्ठता” was not found verbatim in the targeted code searches. It remains an image-only visible phrase in this review.
+- The 24 June image's partially clipped heading cannot be reconstructed from the current visible pixels alone.
+- These search results are scoped to the repository's indexed default-branch content and the exact queries used; they do not establish that the wording never appeared in private chats, local files, older commits, or unindexed material.
+
+### Editorial decision
+
+Do not merge the image wording into the canonical philosophy text as if it were already part of the established source. Preserve it as a dated image-text candidate, retain the distinction between image statement and repository prose, and request author confirmation before any canonical adoption. No existing source text was modified in this cross-check.
