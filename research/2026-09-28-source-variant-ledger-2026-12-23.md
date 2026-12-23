@@ -667,3 +667,34 @@ Consolidated index में दर्ज चारों file IDs के सा
 - किसी private source content को पुनर्प्रकाशित नहीं किया गया; किसी मूल source file या production listing को बदला नहीं गया।
 
 - Registry में दर्ज अलग owner वाले 25वें repository `NVIDIA-Omniverse/kit-app-template` पर भी `drive.google.com`, `photos.app.goo.gl`, `youtube.com`, `mp3`, `m4a`, `mp4` queries चलाई गईं; कोई matching file-search result नहीं मिला। यह केवल default-branch text-search का negative result है, binary या historical content का नहीं।
+
+
+## 23 दिसम्बर 2026 — सार्वजनिक social, creator और external-publication pointers की सूची-जाँच
+
+### स्रोत फाइलें
+- Nishpaksh repo `README.md`, blob `25eea6340c79a2c487c509b009d5ccc60d0f335b`: YouTube, WhatsApp Channel, Facebook profile, Instagram, LinkedIn, X और Blogger की public links.
+- Nishpaksh repo `index . html`, blob `6bece48777f4960813040b453ec466a8724e813c`: YouTube channel और एक Facebook video share URL.
+- SRI repo `config/social-accounts.json`, blob `3713d7e4c8ff4e838252f6c0c55a0b1ab87bb7d7`: 20 account/store/blog/publishing references सहित platform labels और API status.
+- SRI repo `config/social-publishing-manifest.json`, blob `e8924dd098cffebeccf0e8f99d5efd34c43566fd`: वही publishing destinations; ownership/connection/permission fields स्पष्ट रूप से pending.
+- SRI repo `archive/social-hub-16.json`, blob `10405a269e4d879039c11fc0136fed1d67392130`: 16 generic platform destinations; archive स्वयं ownership और publishing permission को unverified बताता है.
+
+### Specific public references (link located; account ownership/content not independently verified)
+- YouTube: `@rampaulsaini-yk4gn` (पहले से सूचीबद्ध), अतिरिक्त `@motivationalquotes-m7p`, `@humanity-sl1jd`, `@user-ud1kg2sx6v`.
+- WhatsApp: Channel `https://whatsapp.com/channel/0029VaAtyvg77qVR2J82Qn04`; Group invite `https://chat.whatsapp.com/EZRptFT1OWQ8zFyq4WyWzf`.
+- Facebook: Profile `https://www.facebook.com/profile.php?id=100075288011123`; share/post link `https://www.facebook.com/share/19wzFT2qry/`; separate video share `https://www.facebook.com/share/v/1DoEnaoEYT/`.
+- Instagram: `https://instagram.com/globleprefect`.
+- LinkedIn: `https://www.linkedin.com/in/rampaul-saini-12120592`.
+- X/Twitter: `https://twitter.com/rampaulsaini`; a separate post pointer is listed in SRI config as `https://twitter.com/rampaulsaini/status/308238386760663041`.
+- Pinterest: two pin short links `https://pin.it/69LggZr` and `https://pin.it/5a3y4ZZ`.
+- Short-video/social creator references: Hipi `https://www.hipi.co.in/@rampaulsaini`; Explurger `https://app.explurger.com/dl/4CANVNw28Gymh46x6`.
+- Blog/publication references: `http://multicosmovision.blogspot.com/2025/01/proved-by-quantum-multi-languages.html`, `http://beyondscienseandspirtu.blogspot.com/2023/07/startgy-of-self-discover.html`, `http://beyondscienseandspirtu.blogspot.com/2023/07/a-world-where-words-come-alive.html`, and `http://multicosmovision.blogspot.com/2023/07/blog-post_86.html`.
+- External store pointer in SRI config: `https://take.app/httpsgithubcomrampaulsainishirmaniresearchinstituteshirmaniresearchinstitute`; its listing, checkout and fulfillment status are not established by the URL alone.
+
+### Generic platform destinations को अलग रखा गया
+`archive/social-hub-16.json` में Facebook, YouTube, LinkedIn, X, WhatsApp Web, Telegram, Threads, Pinterest, Snapchat, TikTok, Reddit, Medium, Quora, Messenger और GitHub के generic homepage URLs हैं। इन्हें user-owned accounts या content assets नहीं गिना गया। उसी archive में account ownership और publishing permission `false` दर्ज हैं।
+
+### सत्यापन-सीमा
+- SRI config स्वयं कहता है कि URLs listing का अर्थ authenticated account/API connection नहीं है; कई records `NOT_CONNECTED`, `LINK_ONLY`, `PENDING_VERIFICATION` हैं।
+- इस चरण में कोई login, post, follow, subscribe, publish, message, download या account change नहीं किया गया।
+- URLs और उनके labels **LOCATED** हैं; account control/ownership, current availability, actual posts/videos, media metadata, copyright/usage rights, reach/monetization और connected API permissions **NOT VERIFIED** हैं।
+- Social platform homepages और specific owner-submitted links को अलग record classes में रखना होगा; generic 16-platform directory को 16 verified accounts नहीं माना जाएगा।
