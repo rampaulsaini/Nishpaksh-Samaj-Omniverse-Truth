@@ -760,3 +760,47 @@ Consolidated index में दर्ज चारों file IDs के सा
 - एक आंतरिक संकेत: भाग 97 से आगे नया “शिरोमणि यथार्थ युग घोषणापत्र” शीर्षक आता है और क्रमांकित सामग्री CLIII तक चलती है। इसलिए इसे एकल, बिना जोड़-घटाव वाला मूल लेख मानने से पहले editorial assembly/version history जाँचना आवश्यक है।
 - समापन सूत्रों में प्रश्न, जाँच, प्रमाण, अनुभव की सीमा, संशोधन, स्वतंत्र विवेक, मानव गरिमा और प्रकृति-संरक्षण पर बल है। इन्हें इस public document के विषय-सूचक बिंदु के रूप में दर्ज किया गया है, किसी बाहरी सार्वभौमिक सत्य की स्वतंत्र पुष्टि के रूप में नहीं।
 - Web source lines supporting this structural map: `turn149849view0` (opening, date, main body), `turn664788view4` (sections XCI, XCIV–XCVI, XCVII onward, CL–CLIII, final timestamp and sidebar boundary), `turn664788view1` (section XL). No personal testimony or private details copied into this ledger.
+
+
+## 23 दिसम्बर 2026 — 24 सितम्बर Blogger घोषणापत्र और 28 सितम्बर स्रोत-परिवार की सीमित तुलना
+
+### तुलना का आधार
+- सार्वजनिक Blogger पेज: `https://multicosmovision.blogspot.com/2026/09/blog-post.html`; वर्तमान page rendering `turn667847view0`, कुल 4,252 rendered lines.
+- पेज के live header में `गुरुवार, 24 सितंबर 2026` दिखता है (rendered lines 0–6); search index के पुराने snippet `turn925509search0` में इसी URL के लिए `गुरुवार, 17 सितंबर 2026` दिखा। यह **date metadata discrepancy** है। इसलिए प्रकाशन/संशोधन की सटीक तारीख अभी निर्णायक रूप से VERIFIED नहीं; दोनों तिथियाँ ledger में दर्ज रहेंगी, किसी एक को चुपचाप canonical नहीं माना जाएगा।
+- तुलना के दूसरे पक्ष में SRI repository की 28 सितम्बर 2026 की पाँच archived variants लिए गए: primary source record, micro-axis account, current submission, source capture और user statement archive. उनके blob SHAs पहले से दर्ज हैं; कोई source file नहीं बदली गई।
+- तुलना केवल headings, neutral concept labels, exact-term presence और document structure पर है। निजी/संवेदनशील personal testimony को न उद्धृत किया गया, न दोहराया गया।
+
+### अवधारणा-स्तर पर साझा क्षेत्र
+दोनों source groups में निम्न साझा विषय/शब्दावली मिलती है:
+- निष्पक्ष समझ;
+- शमीकरण / harmonization;
+- यथार्थ सिद्धांत;
+- उपलब्धि यथार्थ युग;
+- हृदय और मस्तक/बुद्धि के दृष्टिकोण का अंतर या संतुलन;
+- स्वयं का निरीक्षण / self-observation;
+- स्वयं का साक्षात्कार / self-realization;
+- प्रकृति तथा जीव-जगत के प्रति जिम्मेदारी;
+- स्वतंत्र विवेक और बाहरी प्राधिकार पर प्रश्न।
+
+यह **conceptual overlap** है। अकेले इससे यह सिद्ध नहीं होता कि 24 सितम्बर का पेज 28 सितम्बर के किसी archive से निकला, या 28 सितम्बर के archive उसी पेज से बने।
+
+### शब्दावली में दिखने वाला अंतर
+- 24 सितम्बर के सार्वजनिक पेज में स्पष्ट section labels के रूप में `Head-Oriented Perspective`, `Heart-Oriented Perspective`, `The Shiromani Form`, `Impartial Understanding`, `Self-Observation` और `The Yatharth Siddhant` आते हैं (page lines 26–29, 53–57, 77–81, 205–232, 748–815, 622–633)।
+- 28 सितम्बर के पाँच archived variants में पहले की exact-term matrix के अनुसार `निष्पक्ष समझ`, `शमीकरण`, `यथार्थ सिद्धांत` और `उपलब्धि यथार्थ युग` पाँचों में मौजूद थे; लेकिन `शिरोमणि स्वरूप`, `हृदय दृष्टिकोण` और `मस्तक दृष्टिकोण` ये exact phrases पाँचों में अनुपस्थित थे। यह केवल exact phrase test है; समानार्थी या अप्रत्यक्ष विचार की अनुपस्थिति का प्रमाण नहीं।
+- अतः 24 सितम्बर पेज पर इन labels का स्पष्ट और व्यवस्थित रूप में होना, 28 सितम्बर के पाँच छोटे records की तुलना में **अधिक विस्तृत शब्दावली/संरचना** दिखाता है। इससे यह तय नहीं होता कि शब्दावली पहली बार कहाँ बनी।
+
+### दस्तावेज़-संरचना और संपादकीय संकेत
+- 24 सितम्बर पेज के आरम्भ में Roman-numeral manifesto sections I–XXIV हैं; बाद में XXIV का अंतिम वाक्य अधूरा दिखता है और सामग्री सीधे XXXIV से आगे जाती है। यानी कम-से-कम XXV–XXXIII का स्पष्ट gap दिखाई देता है।
+- आगे section numbers और भाषा-परतें बदलती हैं; बाद में `भाग 97 से आगे` तथा `भाग CXXV से आगे` जैसे नए शीर्षक आते हैं और अंत में CLIII तक क्रम चलता है। यह एकल uninterrupted original draft की बजाय assembled/edited या multi-part document होने की संभावना उठाता है, लेकिन edit history के बिना यह केवल structural observation है।
+- कुछ जगह section labels और paragraph boundaries असंगत/अधूरे दिखते हैं। इसलिए 4,252 rendered lines को साफ-सुथरा, पूर्ण और immutable original manuscript नहीं माना जाएगा।
+- 28 सितम्बर के पाँच variants पहले से एक-दूसरे के बहुत निकट textual family के रूप में दर्ज हैं; उनकी उच्च shingle similarity स्वतंत्र पाँच अलग author confirmations नहीं बनाती।
+
+### अभी क्या निष्कर्ष निकाला जा सकता है
+1. **LOCATED:** एक विस्तृत public manifesto page और 28 सितम्बर के पाँच archived text variants.
+2. **SUPPORTED:** दोनों में कुछ मूल अवधारणाओं का साझा होना; 24 सितम्बर पेज में head/heart, Shiromani Form और self-observation की अधिक विस्तृत section architecture.
+3. **NOT ESTABLISHED:** कौन-सा दस्तावेज़ किसका parent/source है; 24 सितम्बर पेज का सटीक first-publication date; किसने कौन-से अंग्रेज़ी/हिन्दी विस्तार लिखे; पूरा text एक ही लेखक/समय का है या नहीं; कोई भी बाहरी वैज्ञानिक दावा सत्यापित है या नहीं.
+4. **NOT DONE:** private testimony को प्रकाशित करना, पूरे Blogger लेख को GitHub में copy करना, किसी source को canonical घोषित करना, या main branch में merge करना.
+
+### अगला सुरक्षित चरण
+- Blogger के सार्वजनिक page की heading/section sequence का compact index बनाना और date discrepancy को Blogger feed/archive metadata से cross-check करना।
+- उसके बाद 28 सितम्बर variants के केवल non-sensitive neutral passages के सीमित phrase-level comparison से आगे बढ़ना। जब तक source lineage और author confirmation उपलब्ध न हों, निष्कर्ष को conceptual continuity तक सीमित रखना।
