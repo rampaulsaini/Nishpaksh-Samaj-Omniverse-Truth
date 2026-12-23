@@ -53,3 +53,51 @@
 - कोई private chat export, local device, Drive folder या audio transcript इस चरण में नहीं पढ़ा गया।
 - कोई audio transcription, speaker identification, authorship verification या legal-rights review नहीं हुआ।
 - Git blob SHA, SHA-256 checksum नहीं है।
+
+
+## 7. 28 सितम्बर 2026 के पुराने archive branches में प्राथमिक स्रोत मिला
+
+इस pass में केवल main branch नहीं, SRI repository के नामित archival branches की Git refs और recursive trees भी जाँची गईं। इससे 28 सितम्बर 2026 के एक ही वार्तालाप/वक्तव्य से जुड़े कई source-preservation records मिले। ये पहले default-branch code search में सामने नहीं आए थे।
+
+### 7.1 मिले हुए पाँच source-preservation records
+
+| रिकॉर्ड | archival branch | file path | Git blob SHA | रिकॉर्ड जोड़ने वाले commit का UTC समय |
+|---|---|---|---|---|
+| विस्तृत प्राथमिक स्रोत अभिलेख | archive/primary-source-2026-09-28 | research/primary-source/2026-09-28-shiromani-ram-paul-saini-source-record.md | a0dd42d45d6ef8ef9d7994d65d25b6705c2e6704 | 2026-09-28 16:55:46Z |
+| वर्तमान micro-axis account | archive/primary-source-20260928 | research/primary-source/2026-09-28-ram-paul-saini-current-micro-axis-account.md | ee523f031fa8332f0a1cae0f1d4801debcf1e6eb | 2026-09-28 17:17:37Z |
+| current submission | archive/primary-source-20260928 | research/source-archive/2026-09-28-shiromani-current-submission.md | 3e058d2f025b6850c21d62e1587d2d0816d1afb3 | 2026-09-28 17:04:18Z |
+| source capture | archive/source-capture-2026-09-28 | research/source-captures/2026-09-28-shiromani-ram-paul-saini.md | 91dcde4686ec9d2dd57297f0ff1b88f2b44b2c7d | 2026-09-28 16:07:31Z |
+| user statement archive | archive/user-statement-20260928 | research/USER-ARCHIVE/2026-09-28-shiromani-rampal-saini-current-statement.md | b9937a076469820d09b940e46baf5e03fad407a0 | 2026-09-28 16:31:42Z |
+
+**अतिरिक्त source index:** branch archive/primary-source-20260928 में research/primary-source-archive/2026-09-28-shiromani-ram-paul-saini.md (blob 1cfb0732a1b71ee1593219b4068383cc0045b256) एक विषय-सूचक/summary है; इसे verbatim full statement नहीं माना गया। उसी branch में research/primary-source/2026-09-28-ram-paul-saini-current-micro-axis-account.md और research/source-archive/2026-09-28-shiromani-current-submission.md भी अलग variants हैं।
+
+### 7.2 पाठ-साम्य और संस्करणों का संबंध
+
+पाँच मुख्य records के कथन-खंडों को whitespace-normalized पाँच-शब्द shingles से तुलना की गई। तुलना में 88.6% से 99.1% तक shared-shingle Jaccard overlap मिला; हर छोटी body के shingles का लगभग 99.0%–100% किसी बड़े variant में मौजूद था। यह केवल text-overlap संकेतक है—यह authorship, exact transcription, स्वतंत्रता या source authenticity का प्रमाण नहीं है।
+
+- विस्तृत primary-source record में शुरुआत के कुछ वाक्य दोहराए गए हैं और आगे source/visual/research notes जोड़े गए हैं।
+- user-statement archive और micro-axis account में मुख्य कथन का बड़ा भाग समान है, लेकिन spelling, punctuation, आरम्भ/अंत और संपादकीय framing में छोटे अंतर हैं।
+- source-capture variant का आरम्भ अलग जगह से होता है और यह अपेक्षाकृत छोटा capture है।
+- इसलिए पाँचों को पाँच स्वतंत्र लेखक-वक्तव्य या पाँच स्वतंत्र पुष्टि नहीं माना जाएगा। इन्हें **एक ही 28 सितम्बर source event के overlapping archival variants** के रूप में रखा जाए।
+
+### 7.3 Commit समय का अर्थ
+
+ऊपर दिए समय GitHub commit metadata के author timestamps हैं। संबंधित commits की GitHub verification field में signature verified नहीं थी। ये समय केवल यह दिखाते हैं कि इन files को archival branches में कब commit किया गया; वे मूल ChatGPT संदेश का timestamp, लेखकत्व की स्वतंत्र पुष्टि, या file content की completeness साबित नहीं करते।
+
+### 7.4 29 सितम्बर के स्रोत से संबंध
+
+28 सितम्बर के इन archival variants में प्रथम-पुरुष लंबा कथन मौजूद है। 29 सितम्बर के structured archive/addendum/extension अलग तारीख के records हैं और उनमें से कुछ स्पष्ट रूप से summary/proposition derivatives हैं। इन्हें 28 सितम्बर के source text के स्थान पर नहीं रखा जाएगा। 1 अक्टूबर author-source archive भी अलग record है; उसका 28 सितम्बर के पाठ से exact lineage अभी line-by-line established नहीं है।
+
+### 7.5 सुरक्षा और publication सीमा
+
+इन source files में निजी जीवन-घटनाओं तथा संवेदनशील व्यक्तिगत/चिकित्सकीय प्रसंगों का उल्लेख है। इस report में उन विवरणों को दोहराया नहीं गया है। मूल archival files को न बदला गया, न इस report में पूरा पाठ copy किया गया। आगे public-facing philosophy/book text में केवल आवश्यक, लेखक-समीक्षित और privacy-screened अंश ही लिए जाएँ।
+
+### 7.6 संशोधित निष्कर्ष
+
+- **28-09-2026 SOURCE TEXT: LOCATED IN EXISTING SRI ARCHIVAL BRANCHES.**
+- **SOURCE RECORD TYPE: MULTIPLE OVERLAPPING ARCHIVAL CAPTURES; NOT FIVE INDEPENDENT SOURCES.**
+- **ORIGINAL CHAT EXPORT / ORIGINAL ATTACHMENT-LEVEL MATCH: NOT INDEPENDENTLY CHECKED IN THIS PASS.**
+- **AUTHORSHIP / COMPLETENESS / LEGAL RIGHTS: NOT INDEPENDENTLY VERIFIED.**
+- **29-09 structured archive: derivative/summary layer; do not substitute it for the 28-09 source text.**
+
+अगला सुरक्षित कदम: इन 28 सितम्बर variants में से सबसे पूर्ण candidate को line-by-line आधार बनाकर एक अलग, privacy-screened verbatim ledger तैयार करना; हर omission/unclear reading को चिह्नित करना; किसी भी source file को overwrite न करना।
