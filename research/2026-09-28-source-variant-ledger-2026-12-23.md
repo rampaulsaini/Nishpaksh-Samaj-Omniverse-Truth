@@ -1163,3 +1163,71 @@ Consolidated index में दर्ज चारों file IDs के सा
 अब छह clusters पर और व्यापक phrase search दोहराने के बजाय पहले प्रत्येक के भीतर वाक्यों को छोटे claim units में बाँटना चाहिए। फिर Core, Volume 01/02/06, METHOD-AND-CLAIMS, पाँच 28 Sep variants और 24 Sep public manifesto के साथ **exact / near / thematic / no match** labels देना है। केवल exact/near matches को quotation-level source link से जोड़ें; thematic matches को पूर्व स्रोत न कहें। उसके बाद sections 1–6 और 8–12, 15, 18, 20 के wording-level audit की ओर बढ़ें।
 
 **स्थिति:** छह-section targeted audit दर्ज; branch file re-fetched और SHA से सत्यापित किया जाना है। कोई मूल source edit नहीं; कोई private testimony प्रकाशित नहीं; कोई main-branch merge नहीं।
+
+
+## 23 दिसम्बर 2026 — छह विस्तारित sections का sentence/claim-unit audit और शेष sections की wording स्थिति
+
+### इस pass में exact text दोबारा पढ़ा गया
+मुख्य Hindi document `docs/YATHARTH-YUG-COMPLETE-HINDI.md`, blob `95ee4f31b293f1f5fe953ba87f5e41e079653876`, lines 125–370; साथ में Core, METHOD-AND-CLAIMS, Volume 01, 02 और 06 के ऊपर दर्ज exact blob versions। Default-branch phrase search में नीचे दिए गए key phrases भी जाँचे। Search result में वही Hindi document बार-बार लौटना अपने-आप स्वतंत्र source नहीं माना गया।
+
+### छह sections: claim-unit स्तर का निष्कर्ष
+
+| Section | claim units / मुख्य कथन | exact/near evidence | label |
+|---|---|---|---|
+| §7 दैनिक निरीक्षण | (a) निरीक्षण विचार दबाना नहीं; (b) सुबह की मान्यता पूछना; (c) दिन के व्यवहार को मूल्यों से मिलाना; (d) शाम को भय/क्रोध/इच्छा/अहंकार के प्रभाव की समीक्षा; (e) अगले दिन का सुधार | Volume 02 §8 में रोज़ के पाँच आत्म-निरीक्षण प्रश्न; Volume 06 में दैनिक निरीक्षण सूत्र “देखो→नाम दो→कारण मानने से पहले जाँचो→विकल्प→परिणाम→संशोधन”; Volume 01 में दैनिक प्रयोग और पाँच आत्म-परीक्षण प्रश्न। वही तीन समय-खंड और वही prompts नहीं मिले | (a) THEMATIC; (b–e) NO EXACT/NEAR MATCH in checked companions; broader daily practice RELATED |
+| §13 भाषा | (a) शब्दों के अलग परंपरागत अर्थ; (b) संदर्भ सहित परिभाषा; (c) शब्द छोटा/अर्थ-क्षेत्र बड़ा aphorism | Volume 01 अध्याय 19 और Volume 02 §11 भाषा, अर्थ, संदर्भ और शब्द-अनुभव का अंतर रखते हैं। exact aphorism दूसरे checked files में नहीं मिला | (a–b) NEAR/CONCEPTUAL MATCH; (c) NO MATCH |
+| §14 जीवन में प्रयोग | (a) उपयोगिता सुंदर कथन नहीं, व्यवहार से जाँचना; (b) सुनना/रुकना/संशोधन; (c) स्वतंत्रता/प्रकृति/भय-इच्छा/आलोचना; (d) कम हानि/बेहतर समझ से उपयोगिता; (e) metaphysical proof से अलग | Volume 06 में छोटे व्यवहारिक प्रयोग, परिणाम-लेखन और विरोधी व्याख्याएँ; Volume 01/02 में संबंधित practices। वही seven-bullet sequence नहीं मिला | (a–c) NEAR/THEMATIC; (d–e) current expanded document में स्पष्ट सीमांकन; exact prior wording NOT LOCATED |
+| §16 मानवता प्रस्ताव | चार imperative: व्यक्ति को निरीक्षण, विचार को परीक्षण, असहमति को संवाद, प्रकृति को जीवन-संबंध | Core §9 में मनुष्य-प्रकृति की परस्पर निर्भरता; Volume 01/02 में स्वतंत्र निरीक्षण/असहमति/प्रकृति। exact four-line block checked companion files में नहीं मिला | THEMATIC MATCH; exact block NO MATCH |
+| §17 संवाद-संहिता | आठ नियम: विचार पर प्रश्न, आरोप/प्रमाण अलग, अनुभव का सही label, असहमति, संशोधन, दबाव पहचानना, स्वतंत्रता, लोकप्रियता को प्रमाण न मानना | Volume 01/02 में असहमति, स्वतंत्र जाँच, अनुभव/प्रमाण की सीमाएँ; METHOD-AND-CLAIMS में सार्वजनिक लेखन/claim-labeling rules। वही आठ numbered rules नहीं मिले | Components NEAR MATCH; exact list NO MATCH |
+| §19 काव्य | (a) first-person invitation; (b) अंध-अनुकरण बनाम विरोध; (c) हृदय/मस्तक; (d) प्रकृति उत्तरदायित्व; (e) शमीकरण; (f) यथार्थ सिद्धांत; (g) उपलब्धि यथार्थ युग | Volume 01 में अलग काव्य-सूत्र; Volume 02 §19 में छोटा poem। motif overlap है, पर पूरा poem या वही stanza order नहीं मिला। Volume 02 में “मस्तक में प्रश्न जगे” है, जबकि Hindi §19 में “मस्तक में विवेक रहे”—यह exact match नहीं | MOTIF/NEAR THEMATIC MATCH; exact poem/source order NOT ESTABLISHED |
+
+### छह-section audit से अधिक सटीक निष्कर्ष
+- §7: practice family पुरानी repository corpus में है; exact morning/day/evening sequence का पूर्व स्रोत नहीं मिला।
+- §13: भाषा और संदर्भ की अवधारणा पहले से मौजूद; aphorism का पूर्व exact source नहीं मिला।
+- §14: छोटे व्यवहारिक प्रयोग का ढाँचा Volume 06 में मौजूद; सात-बिंदु सूची exact नहीं।
+- §16: चारों विषयगत घटक अलग-अलग मौजूद; चार पंक्तियों का एकीकृत प्रस्ताव exact नहीं।
+- §17: अधिकांश नियमों के घटक पहले से मौजूद; आठ-नियम सूची का exact prior source नहीं।
+- §19: related poetry और motifs पहले से मौजूद; पूरी कविता की रचना-तिथि/लेखकत्व/स्रोत दिशा तय नहीं।
+
+### बाकी sections 1–6, 8–12, 15, 18 और 20: wording-level triage
+यह pass शेष sections के प्रत्येक वाक्य का exhaustive diff नहीं है; नीचे केवल अभी उपलब्ध स्पष्ट match/near-match हैं।
+
+| Hindi section | जाँचा गया संबंध | वर्तमान label |
+|---|---|---|
+| §1 निष्पक्ष समझ | Core §1; Volume 01 का “पहले मैं क्या मानता हूँ”; Volume 02 का प्रत्यक्ष बनाम व्याख्या | CORE + NEAR MATCH |
+| §2 शमीकरण | Core §2; Volume 01 पाँच चरण; Volume 02 का अनुभव/निरीक्षण/प्रश्न/प्रमाण सूत्र | CORE + NEAR MATCH |
+| §3 यथार्थ सिद्धांत | Core §3/§11; METHOD-AND-CLAIMS में अनुभव/दर्शन/तथ्य/वैज्ञानिक दावा अलग | CORE + METHOD MATCH |
+| §4 हृदय/मस्तक | Core §4; Volume 01 अध्याय 04–06; Volume 02 §§4–6 | CORE + NEAR MATCH; symbolic boundary repeated |
+| §5 शिरोमणि स्वरूप | Core §5; 24 Sep manifesto section III | THEMATIC/STRUCTURAL MATCH; exact wording provenance unresolved |
+| §6 संपूर्ण संतुष्टि | Core §6; Volume 01 अध्याय 08; Volume 02 §15 | CORE + NEAR MATCH |
+| §8 प्रेम/इश्क | Core §10; Volume 01 अध्याय 11 और Volume 02 §16 दोनों प्रेम/संबंध/करुणा/उपस्थिति का अर्थ देते हैं | NEAR MATCH; Hindi three-part aphorism exact prior source not located |
+| §9 स्वतंत्र समझ/गुरु | Core §8; Volume 01 अध्याय 09/15; Volume 02 §12; METHOD-AND-CLAIMS | CORE + NEAR MATCH |
+| §10 प्रकृति/पृथ्वी | Core §9; Volume 01 अध्याय 10; Volume 02 §14 | CORE + NEAR MATCH; five-item protection list exact prior source not located |
+| §11 विज्ञान/दर्शन/अनुभव | METHOD-AND-CLAIMS A–D; Volume 02 §§1–3; Core testing boundary | METHOD + NEAR MATCH |
+| §12 परीक्षण/प्रमाण | Core §11; Volume 01 अध्याय 03/13; Volume 02 §§17–18 | CORE + NEAR MATCH; six evidence categories need independent source chronology |
+| §15 उपलब्धि यथार्थ युग | Core §7; Volume 01 अध्याय 20; 24 Sep manifesto XXII | CORE + STRUCTURAL MATCH; eight indicators are expanded list |
+| §18 मूल सूत्र | Core §12 contains same six-stage sequence; Volume 01 final formula repeats it | **EXACT MATCH LOCATED** for six-stage formula; second “देखो/समझो/परखो/बदलो/जीओ” block not yet independently located |
+| §20 अंतिम निवेदन | Core §11/§13 and manifesto VII/XXIV invite examination/criticism; 24 Sep XXIV page ending visibly truncated | THEMATIC MATCH; exact expanded invitation paragraph NOT LOCATED |
+
+### Important distinction for §18
+Six-line “निष्पक्ष समझ से निरीक्षण…” formula is not merely similar: the same sequence appears in the Core §12 and Volume 01 final formula. This establishes an exact textual match across those repository documents, but does not alone prove which file was written first or who authored the first version.
+
+### Scope and confidence
+- Exact match = same wording/sequence found in a separate checked repository file.
+- Near match = similar wording but not verbatim.
+- Thematic match = related concept only.
+- No match = not located in the checked files/search; not proof of non-existence.
+- Main branch files were read-only in this audit. Only this ledger research branch is updated.
+- The public manifesto remains a provenance/date candidate; its date discrepancy and section assembly gaps remain open.
+- No private testimony quoted or republished; no claims of scientific validation, unique authorship, historical priority, or universal proof.
+
+### Next bounded task
+The highest-value remaining source task is not to re-search the same phrases. It is to inspect commit history and file-creation chronology for:
+1. `docs/YATHARTH-YUG-COMPLETE-HINDI.md`;
+2. `book/VOLUME-01-FOUNDATIONS.md`, `VOLUME-02`, `VOLUME-06`;
+3. Core `YATHARTH-SIDDHANT-YATHARTH-YUG.md`;
+4. the relevant PRs/commits that introduced the exact §18 formula and six expanded lists.
+
+Chronology may show when each repository copy appeared; it still cannot by itself establish original authorship or off-platform source origin.
+
+**स्थिति:** Sentence/claim-unit audit and remaining-section wording triage recorded. Research branch only; original files untouched; no merge; no external publication.
