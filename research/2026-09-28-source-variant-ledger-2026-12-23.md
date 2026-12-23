@@ -1728,3 +1728,70 @@ Commit search में `Add VOLUME-08`, `Add VOLUME-09`, `Add VOLUME-10` और
 5. GitHub commit account metadata दस्तावेज़ की repository history दिखाता है, न कि off-platform drafts या कानूनी authorship की स्वतंत्र पुष्टि।
 
 **स्थिति:** Volume 07 का historical snapshot audit पूरा। कोई मूल source file नहीं बदली; केवल research ledger branch में जोड़ा; merge नहीं।
+
+
+## 23 दिसम्बर 2026 — Repository tree inventory और Volume 08–100 की स्थिति
+
+### Inventory method और scope
+GitHub Git Trees API के recursive tree snapshot को repository default branch `main` पर पढ़ा गया। Response में `truncated=false`; कुल 122 tree entries और 112 blob/file entries मिले। यह उपलब्ध `main` branch का inventory है, पूरे Git history या अन्य branches का नहीं।
+
+### Book directory में उपलब्ध files
+| Path | वर्तमान blob SHA |
+|---|---|
+| `book/README.md` | `75c161687b5c0f3aad170e835f738bbf615bb2c2` |
+| `book/100000-PAGE-MASTER-PLAN.md` | `d2d3fdaf75278a1b41fe8dcd349f95c7359786ff` |
+| `book/VOLUME-01-FOUNDATIONS.md` | `b9f5d85cc499de764dd54c88d55a8fe2db3f1bbf` |
+| `book/VOLUME-02-EXPERIENCE-AND-CONSCIOUSNESS.md` | `5bdf2ac55f3eb05b05cccc1f0f58fb04735cad44` |
+| `book/VOLUME-03-KNOWLEDGE-AND-EVIDENCE.md` | `eb17ccf24decf78b1319d687e40cf70891fbdcb2` |
+| `book/VOLUME-04-SOCIETY-AND-FREEDOM.md` | `1a6f6e97ee0755a78a951f1f7dcbdc38cbf49f99` |
+| `book/VOLUME-05-NATURE-AND-EARTH.md` | `907b41eb85e99ccba91c9c14707824e35dcee33d` |
+| `book/VOLUME-06-LIFE-AND-PRACTICE.md` | `cf44870b8ceb7edb37269fc810051ede4a3a92e3` |
+| `book/VOLUME-07-LANGUAGE-ART-CULTURE.md` | `d24590e48e5a57e7e55aaeb5c22c183ab580937a` |
+
+इस recursive tree snapshot में `book/` directory में Volume 01–07 की सात ही volume files हैं। Volume 08–100 की कोई volume-named file नहीं मिली। Tree पूरा था (`truncated=false`), इसलिए यह निष्कर्ष `main` branch की वर्तमान tree स्थिति के लिए ठोस है; अन्य branches, tags या पूर्व commits के बारे में दावा नहीं।
+
+### Index/README cross-check
+`book/README.md`:
+- स्पष्ट रूप से कहता है कि उपलब्ध ग्रंथ-फाइलें 01–07 हैं।
+- 100-खंडीय योजना को दीर्घकालिक श्रृंखला बताता है।
+- 100-खंडीय योजना की पूर्णता का दावा नहीं करता।
+
+`book/100000-PAGE-MASTER-PLAN.md`:
+- लक्ष्य को 100 खंड × 1,000 पृष्ठ की वास्तुकला के रूप में रखता है।
+- 100 खंडों के विषयों का मानचित्र देता है।
+- हर अध्याय की प्रस्तावित 17-भाग संरचना बताता है।
+- अनुभव, दर्शन, तथ्य और परिकल्पना अलग रखने का संपादकीय अनुशासन बताता है।
+- स्वयं इसे विकसित होती सार्वजनिक विचार-परियोजना कहता है، पूर्णता का दावा नहीं।
+
+### 100-खंडीय योजना और उपलब्ध फाइलों का अंतर
+| माप | स्थिति |
+|---|---:|
+| Master Plan में नियोजित खंड | 100 |
+| वर्तमान `book/` tree में उपलब्ध Volume files | 7 |
+| Volume 08–100 की वर्तमान `main` tree files | 0 |
+| योजना में सूचीबद्ध, पर वर्तमान book files से अनुपस्थित | 93 |
+
+ध्यान दें: सात उपलब्ध files में से Volume 05, 06 और 07 संक्षिप्त outlines हैं; Volume 01–04 भी अपनी-अपनी वास्तविक लंबाई और संपादकीय स्थिति के अनुसार ही आँके जाएँ। “फाइल उपलब्ध” का अर्थ “1,000 पृष्ठ पूर्ण” नहीं है। वर्तमान उपलब्ध सात files में से कोई भी 100,000 पृष्ठ लक्ष्य की पूर्ति का प्रमाण नहीं।
+
+### योजनाबद्ध विषयों का आगे का क्रम
+Master Plan के अनुसार:
+- 08–10: संपूर्ण संतुष्टि, शिरोमणि स्वरूप, स्वतंत्र समझ।
+- 11–20: अनुभव, अर्थ, विचार, पहचान, भय/इच्छा, समय/स्मृति, भाषा/मौन, उपस्थिति, संबंध, करुणा, इश्क।
+- 21–30: प्रमाण, तर्क, प्रश्न, विरोधी प्रमाण, अनिश्चितता, वैज्ञानिक पद्धति, दर्शन/विज्ञान, व्यक्तिगत अनुभव, दावे/व्याख्याएँ, आत्म-संशोधन।
+- 31–40: समाज।
+- 41–50: प्रकृति और पृथ्वी।
+- 51–60: जीवन-व्यवहार।
+- 61–70: भाषा, कला और संस्कृति।
+- 71–80: यथार्थ युग।
+- 81–90: गहन आत्म-परीक्षण।
+- 91–100: विश्वकोश और परिशिष्ट।
+
+ये master plan में दर्ज विषय हैं; इन्हें मौजूद अध्यायों या तैयार पुस्तकों की सूची न माना जाए।
+
+### निष्कर्ष और अगला काम
+1. Volume 08–10 की अनुपस्थिति अब केवल commit-search का अनुमान नहीं: वर्तमान `main` recursive tree में Volume 01–07 ही उपलब्ध हैं।
+2. 100-volume map और seven existing files के बीच 93-volume implementation gap है।
+3. अगला लेखन-कार्य स्वतः Volume 08 शुरू करना नहीं होना चाहिए। पहले 01–07 के लिए प्रत्येक का status (पूर्ण पाठ/outline/प्रस्ताव), source/citation coverage, chapter count, unresolved claims और review state का एक editorial readiness matrix बनाना चाहिए।
+4. उसके बाद Master Plan के 08–10 विषयों के लिए स्रोत-आधारित chapter requirements तय हों; कोई भी नया volume तभी “पूर्ण” कहलाए जब उसके वास्तविक अध्याय, संदर्भ, आलोचनात्मक परीक्षण और संस्करण-स्थिति मौजूद हों।
+
+**स्थिति:** Current main branch recursive tree inventory पूरा; Master Plan और Book README cross-check पूरा। कोई source file या index बदला नहीं; केवल research ledger branch में यह inventory जोड़ा।
