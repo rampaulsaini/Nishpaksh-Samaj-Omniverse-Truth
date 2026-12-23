@@ -457,3 +457,25 @@ SRI commit `1b1872a506ed3376e914f6365b19b528ef6cd451` से:
 जाँचे गए source-collection design में GitHub repository files का import path स्पष्ट है; निजी ChatGPT messages और attachments के लिए कोई collector/import pathway नहीं मिला। External drives/social links केवल link-level पर रखे जाने थे जब तक अलग integration न जुड़ता। अतः इस snapshot के आधार पर 28–29 सितम्बर के मूल निजी संदेश या attachments को इस factory ने import किया था—ऐसा कहना समर्थित नहीं है।
 
 स्थिति: **NOT LOCATED / NOT VERIFIED**। यह केवल निर्दिष्ट 27 सितम्बर Git tree, 22 सितम्बर generated outputs और ऊपर सूचीबद्ध code/workflow तक सीमित है। इससे यह सिद्ध नहीं होता कि अन्य services, private exports, local devices, backups या unexamined repositories में सामग्री नहीं है। कोई निजी मूल-पाठ प्रकाशित नहीं किया गया और कोई मूल स्रोत फाइल बदली नहीं गई।
+
+## 23 दिसम्बर 2026 — configured repositories में audio/media और external-link archive route की अगली जाँच
+
+यह जाँच 27 सितम्बर 2026 के hub snapshot commit 1b1872a506ed3376e914f6365b19b528ef6cd451 के factory/source-registry.json, factory/repos.json और generated/manifest.json से निकले repository roles और head SHAs पर की गई। यह वर्तमान सभी repositories का exhaustive audit नहीं है।
+
+### Registry से चुने गए repositories और परिणाम
+
+1. rampaulsaini/omniverse--ai-scripts-, snapshot head 9ff5d7b3d52429ad834a82fabc22c1af2f5d5025: recursive tree में 36 entries; नाम/path के आधार पर audio, media, archive, source, chat, transcript या attachment फ़ाइल नहीं मिली। यह repository registry में media-index, audio-index, external-links roles के लिए दर्ज था। इसका अर्थ केवल इतना है कि इस snapshot tree में नाम से पहचाना जाने वाला ऐसा संग्रह नहीं मिला।
+2. rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth, snapshot head af92741d49f5ef4cd8975775adff3acc1b19e8c3: recursive tree में 118 entries; 39 M4A, 1 WAV, 13 PNG, 6 JPG, 2 MP4 और अन्य text/code files। WAV blob SHA 476d0f788bceec2069eb9c3814205bd698123458 पहले दर्ज metadata-inspection candidate के WAV SHA से मेल खाता है। M4A समूह की सभी 39 फ़ाइलों की SHA-by-SHA तुलना पुराने metadata report से इस चरण में नहीं की गई; इसलिए उन्हें duplicate/same-set घोषित नहीं किया जा रहा। दो MP4 entries प्रत्येक 1 byte की हैं, अतः इन्हें playable video evidence नहीं माना जा सकता। Audio content play/transcribe नहीं किया गया।
+3. rampaulsaini/shiromani-rampal-saini, snapshot head dffe5da9fcbd99fc5baf01091a7cfc167b7b960e: public/audio/index. html नाम का 38,004-character HTML index मिला (blob SHA 00a8778ff75dd45431943a0fbafed5e4e2ce06b6) । इसमें 20 Google Drive folder-link occurrences हैं, जो 10 distinct URLs में deduplicate होते हैं। पृष्ठ पर audio collections के साथ photo/project/album links भी हैं; दिखाए गए counts/labels केवल page claims हैं, Drive contents की verified inventory नहीं। public/audio subtree में केवल यही index file है; Drive folders का content इस repository tree में मौजूद नहीं।
+4. rampaulsaini/Shirmani-Research-Paper, snapshot head 4fff000afa6d83036267c98fdc7906312ee47fc9: recursive tree में 9 entries; path-name scan में अलग audio/media/archive/transcript assets नहीं मिले।
+5. rampaulsaini/yatharth-music-ai, snapshot head 4141beba4c8d2b2d7226864d6827a10348d8b4c1: recursive tree में 53 entries; path-name scan में audio/media/archive/transcript फ़ाइलनाम नहीं मिले। यह नाम-आधारित scan है, content-level absence proof नहीं।
+
+### Provenance और recovery निष्कर्ष
+
+- अब एक अतिरिक्त public repository में actual audio binaries (Nishpaksh repo) और एक अलग public HTML audio index में external Google Drive folder links (shiromani-rampal-saini repo) का प्रमाण मिला है।
+- ये दोनों अलग प्रकार के स्रोत हैं: repository में मौजूद binary assets बनाम external folders के links। Drive folder IDs/links मिलना उनके अंदर की files, access permissions, ownership, completeness या original conversation provenance को सिद्ध नहीं करता।
+- source-registry.json में external drive/social links की policy अब भी link-only-until-connected है। इसलिए factory द्वारा Drive contents स्वतः import किए जाने का प्रमाण नहीं मिला।
+- किसी audio को सुना, transcribe या speaker-identify नहीं किया गया। किसी व्यक्ति की पहचान, लेखकीयता, तारीख, विषय या अधिकार केवल filename/index label से स्थापित नहीं होते।
+- अगला सुरक्षित चरण: 39 M4A और WAV के blob SHAs को पहले से दर्ज metadata report की पूरी सूची से मिलाना; उसके बाद, यदि अलग external Drive access/connector उपलब्ध और अधिकृत हो, केवल folder-level metadata/access inventory करना। किसी private audio का playback/transcription या पुनर्प्रकाशन अलग स्पष्ट अनुमति के बिना नहीं होगा।
+
+**स्थिति:** repository-resident audio assets LOCATED; external audio folder links LOCATED; linked Drive contents NOT INSPECTED; authorship/content/rights NOT VERIFIED; ChatGPT conversation/attachment import route अभी भी NOT LOCATED।
