@@ -609,3 +609,15 @@ HTML के embedded JavaScript में dynamic Google Drive download URL temp
 - कोई Drive file डाउनलोड, बदली, प्रकाशित या साझा नहीं की गई।
 
 **अगला सुरक्षित कदम:** Drive account access उपलब्ध होने पर पहले metadata-only inventory (name, MIME type, size, modified date, owner/access status) लें; उसके बाद ही content review की अलग अनुमति और प्रक्रिया तय करें। निजी सामग्री को सार्वजनिक GitHub में copy न करें।
+
+
+## 23 दिसम्बर 2026 — चार file-level Drive URLs का पुनः access परीक्षण
+
+Consolidated index में दर्ज चारों file IDs के सार्वजनिक `/file/d/<ID>/view` URLs को अलग-अलग direct-open करके देखा गया। चारों पर web access layer ने `not accessible via this tool / Internal Error` लौटाया।
+
+- Declaration (PDF): ACCESS BLOCKED in this inspection path.
+- Vision Video: ACCESS BLOCKED in this inspection path.
+- Meditation Audio: ACCESS BLOCKED in this inspection path.
+- Gallery: ACCESS BLOCKED in this inspection path.
+
+**इसका अर्थ:** इस tool-path से metadata या content प्राप्त नहीं हुआ। इससे यह निष्कर्ष नहीं निकलता कि files deleted हैं, private हैं, या permissions गलत हैं। File existence, MIME type, size, owner, modified date और share settings अब भी NOT VERIFIED हैं। कोई download या content inspection नहीं हुआ। अगला प्रयास केवल अधिकृत Google Drive account connection उपलब्ध होने पर metadata-only inspection होना चाहिए।
