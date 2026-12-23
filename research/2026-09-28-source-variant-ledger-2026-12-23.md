@@ -333,3 +333,29 @@ SRI repository के branch `archive/yatharth-source-2026-09-29` में य�
 4. इसलिए 29 सितम्बर के मूल संदेश/पूर्ण शब्दशः transcript की स्थिति अभी भी **NOT LOCATED / NOT VERIFIED** है। संरचित archive को मूल पाठ का विकल्प या verbatim source नहीं कहा जाएगा।
 5. आगे का सुरक्षित मार्ग: यदि मूल chat export या attachment किसी निजी स्रोत में उपलब्ध हो, तो उसी से source ID/date/attachment metadata मिलाकर provenance जाँचना; अन्यथा मूल पाठ को “अभी नहीं मिला” ही दर्ज रखना। कोई नया दार्शनिक अध्याय नहीं बनाया गया।
 
+
+
+## 27 सितम्बर के पूर्ववर्ती SRI source registries की जाँच — 23 दिसम्बर 2026
+
+### जाँचा गया snapshot
+SRI repository commit `1b1872a506ed3376e914f6365b19b528ef6cd451` (2026-09-27T07:26:11Z; PR #408 merge) के recursive tree में 1,801 entries थीं; GitHub response में tree truncated नहीं था। इसमें source registry और generated source-index परिवार मौजूद था।
+
+### जाँची गई फ़ाइलें और Git blob SHA
+- `factory/source-registry.json` — `e3eb82550300a954623d45f422d08d7923da1d88`
+- `generated/source-registry.json` — `50aef51d766ce8937542509c06334d36fa8b651a`
+- `generated/source-manifest.json` — `42ff9e8743ebff3a1d2fb0f2989b7a4b8f2fd5bb`
+- `generated/source-state.json` — `5153d90b53d8366211dd148b91c056094c60167e`
+- `generated/agent-source-index.jsonl` — `0d019dc0111973453cde0f9ce465b934f69f9aa7` (3,070 lines)
+- `generated/source-units.jsonl` — `0b018ca6246b4d5853c8adee2789697bf012696f` (3,626 lines)
+- `generated/agent-run/contracts/source-records.jsonl` — `2549e389394e8db304ac35984ad3a93cd4341564` (1,001 lines)
+- `generated/source-integrity-manifest.json` — `748af9f1778b143e3bc7dafe7a458933d0233570`
+
+### परिणाम
+1. इन registry/index files में exact date patterns `2026-09-28`, `2026-09-29`, `20260928`, `20260929` या `2026/09/28–29` का कोई match नहीं मिला।
+2. Generated agent-source index और source-units में लेखक/यथार्थ-संबंधित सामग्री के अनेक repository document chunks मौजूद हैं; लेकिन यह repository content indexing है, private chat export, message-ID ledger या attachment inventory नहीं।
+3. `generated/source-registry.json` repository-level repository/branch/source configuration रखता है; उसमें 29 सितम्बर मूल ChatGPT message का URL, message ID या attachment pointer नहीं मिला।
+4. `generated/source-records.jsonl` के उपलब्ध 1,001 records में exact 28–29 सितम्बर date pattern नहीं मिला; इस file का स्वरूप भी generated run/contracts source records है, user chat transcript archive नहीं।
+5. Snapshot tree में source-preservation protocol, source-agent/librarian scripts और कई generated registries हैं, पर इस targeted path/date search से 29 सितम्बर का raw message या उसका attachment नहीं मिला।
+
+### सीमा
+यह 27 सितम्बर 2026 के एक पूर्ण, non-truncated Git tree और ऊपर सूचीबद्ध आठ फ़ाइलों की जाँच है। यह सभी branches, दूसरे repositories, GitHub issues, private ChatGPT history, deleted uploads, cloud drives, local devices या backups की exhaustive खोज नहीं है। इसलिए मूल संदेश की स्थिति **NOT LOCATED / NOT VERIFIED** बनी रहती है। कोई निजी सामग्री प्रकाशित नहीं की गई और कोई मूल स्रोत फ़ाइल नहीं बदली गई।
