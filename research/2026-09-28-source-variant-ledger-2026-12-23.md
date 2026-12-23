@@ -1122,3 +1122,44 @@ Consolidated index में दर्ज चारों file IDs के सा
 अब केवल उन छह expanded clusters पर sentence-by-sentence diff करना है जहाँ वर्तमान evidence सबसे कम है: sections 7, 13, 14, 16, 17 और 19. इसके लिए पहले 28 Sep archive family और अन्य repository source files में exact/near phrases खोजे जाएँ; match न मिलने पर `SOURCE NOT LOCATED` बनाए रखा जाए। इसके बाद section 1–6 और 8–10, 12, 15, 18 में source wording और editorial paraphrase की सीमा जाँची जाए।
 
 **स्थिति:** 20-section paragraph-cluster map recorded on research branch. Core/Hindi source files untouched; private testimony omitted; no main-branch merge; no publication or external communication.
+
+
+## 23 दिसम्बर 2026 — छह expanded Hindi sections का targeted phrase/source audit
+
+### अतिरिक्त repository sources जिन्हें इस pass में खोजा और पढ़ा गया
+- `book/VOLUME-01-FOUNDATIONS.md`, blob `b9f5d85cc499de764dd54c88d55a8fe2db3f1bbf`.
+- `book/VOLUME-02-EXPERIENCE-AND-CONSCIOUSNESS.md`, blob `5bdf2ac55f3eb05b05cccc1f0f58fb04735cad44`.
+- `book/VOLUME-06-LIFE-AND-PRACTICE.md`, blob `cf44870b8ceb7edb37269fc810051ede4a3a92e3`.
+- इनके अतिरिक्त 28 Sep archive family के पाँच source variants को फिर से fetch किया गया; सभी पाँच blob SHAs पूर्व ledger से मेल खाते हैं।
+- GitHub default-branch code search में पाँच phrase families खोजीं: दैनिक निरीक्षण, संवाद-संहिता, शब्द/अर्थ सीमा, मानवता प्रस्ताव, और काव्य-सूत्र। Search केवल indexed/default-branch सामग्री का संकेत है; यह संपूर्ण repository history, सभी branches या बाहरी/private sources का exhaustive proof नहीं है।
+
+### छह-section targeted findings
+
+| Hindi section | अतिरिक्त स्रोतों में मिला संबंध | exact phrase / sequence परिणाम | सुरक्षित वर्गीकरण |
+|---|---|---|---|
+| §7 खुद का निरीक्षण (Hindi lines 134–154) | Volume 02 §8 में रोज़ के पाँच self-observation questions; Volume 06 में दैनिक निरीक्षण सूत्र और जीवन-व्यवहार का अध्याय-मानचित्र; Volume 01 में दैनिक प्रयोग और आत्म-परीक्षण के पाँच प्रश्न | सुबह/दिन/संध्या वाला वही तीन-समय क्रम इन पढ़े गए sources में नहीं मिला | **RELATED PRACTICE LOCATED; exact daily schedule SOURCE NOT LOCATED** |
+| §13 भाषा और अवधारणा की स्पष्टता (lines 227–235) | Volume 01 chapter 19 “भाषा”; Volume 02 §11 “भाषा की सीमा”; दोनों में शब्द, संदर्भ और अर्थ का अंतर | “शब्द छोटा हो सकता है…” वाला exact aphorism अन्य पढ़े गए files में नहीं मिला | **CONCEPTUAL PRECURSOR LOCATED; exact aphorism SOURCE NOT LOCATED** |
+| §14 जीवन में प्रयोग (lines 237–253) | Volume 06 का पूरा उद्देश्य छोटे निरीक्षण योग्य व्यवहार; प्रतिक्रिया से पहले ठहराव, संबंध, असहमति, परिणाम-लेखन, विरोधी व्याख्या; Volume 01 दैनिक प्रयोग | Hindi §14 की सात-बिंदु व्यवहार सूची और “बेहतर समझ/कम हानि” वाला exact paragraph अन्य पढ़े गए sources में नहीं मिला | **PRACTICE FRAMEWORK LOCATED; exact seven-item checklist SOURCE NOT LOCATED** |
+| §16 मानवता के लिए प्रस्ताव (lines 276–285) | Volume 01 में निरीक्षण, स्वतंत्र समझ, प्रकृति-उत्तरदायित्व; Volume 02 में असहमति, प्रकृति और स्वतंत्र परीक्षण; Core §§7–9 | चार imperative lines का exact block अन्य पढ़े गए sources में नहीं मिला | **THEMATIC PRECURSORS LOCATED; exact four-line proposal SOURCE NOT LOCATED** |
+| §17 निष्पक्ष संवाद-संहिता (lines 287–298) | Volume 01 में असहमति, गुरु/परंपरा, आरोप और प्रमाण की सीमा; Volume 02 §§12–13 में प्राधिकार और असहमति; METHOD-AND-CLAIMS में आरोप, अनुभव, असहमति और संशोधन के public-writing rules | आठ नियमों की वही numbered list अन्य पढ़े गए files में नहीं मिली | **RULE COMPONENTS LOCATED; exact eight-rule code SOURCE NOT LOCATED** |
+| §19 घोषणात्मक काव्य-सूत्र (lines 319–350) | Volume 01 में अलग काव्य-सूत्र; Volume 02 §19 में छोटा काव्य-सूत्र; दोनों में हृदय/मस्तक, प्रश्न/प्रमाण, निष्पक्षता जैसे overlapping motifs | Hindi §19 का पूरा poem या exact stanza sequence इन पढ़े गए sources में नहीं मिला; Volume 02 की पंक्ति “हृदय में एहसास रहे” के बाद “मस्तक में प्रश्न जगे” कहती है, जबकि Hindi §19 में “मस्तक में विवेक रहे” है—यह motif-level similarity है, verbatim match नहीं | **RELATED POETIC MATERIAL LOCATED; exact poem source/authoring order NOT ESTABLISHED** |
+
+### Source interpretation की सीमाएँ
+1. इन अतिरिक्त Volume files का repository में होना केवल यह सिद्ध करता है कि संबंधित विचार/अभ्यास वर्तमान repository corpus में अन्य रूपों में भी दर्ज हैं। इनके commit/creation chronology और upstream authorship की अलग जाँच के बिना इन्हें 20-section Hindi text का पूर्ववर्ती स्रोत नहीं कहा जा सकता।
+2. 28 Sep archive family के exact source statements में निजी और संवेदनशील सामग्री मौजूद है। इस audit ने उन्हें दोहराया या सार्वजनिक derivative में नहीं डाला। छह expanded clusters की exact phrase-level उत्पत्ति वहाँ से स्थापित नहीं हुई।
+3. “SOURCE NOT LOCATED” का अर्थ इस pass में पढ़े गए exact files और default-branch search में नहीं मिला; यह किसी अज्ञात conversation, external drive, earlier branch, या अन्य source के कभी अस्तित्व में न होने का प्रमाण नहीं।
+4. Phrase search exact/near wording के लिए उपयोगी है, लेकिन विचार की समानता, paraphrase, translation या chronology अपने-आप सिद्ध नहीं करती।
+5. किसी भी छह cluster को नया मूल दर्शन, स्वतंत्र लेखकत्व, वैज्ञानिक परिणाम या पहले से मौजूद न होने वाला विचार घोषित नहीं किया गया।
+
+### Updated disposition
+- §7: दैनिक self-observation की व्यापक पद्धति repository में अनेक जगह LOCATED; exact morning/day/evening prompt sequence NOT LOCATED.
+- §13: भाषा/अर्थ/संदर्भ का concept LOCATED; exact aphorism NOT LOCATED.
+- §14: व्यवहारिक प्रयोग और परिणाम देखने की पद्धति LOCATED; exact seven-item checklist NOT LOCATED.
+- §16: निरीक्षण/संवाद/प्रकृति प्रस्ताव के घटक LOCATED; exact four-line proposal NOT LOCATED.
+- §17: संवाद नियमों के घटक LOCATED; exact eight-rule list NOT LOCATED.
+- §19: related poems and motifs LOCATED; exact poem and composition order NOT ESTABLISHED.
+
+### अगला कार्य
+अब छह clusters पर और व्यापक phrase search दोहराने के बजाय पहले प्रत्येक के भीतर वाक्यों को छोटे claim units में बाँटना चाहिए। फिर Core, Volume 01/02/06, METHOD-AND-CLAIMS, पाँच 28 Sep variants और 24 Sep public manifesto के साथ **exact / near / thematic / no match** labels देना है। केवल exact/near matches को quotation-level source link से जोड़ें; thematic matches को पूर्व स्रोत न कहें। उसके बाद sections 1–6 और 8–12, 15, 18, 20 के wording-level audit की ओर बढ़ें।
+
+**स्थिति:** छह-section targeted audit दर्ज; branch file re-fetched और SHA से सत्यापित किया जाना है। कोई मूल source edit नहीं; कोई private testimony प्रकाशित नहीं; कोई main-branch merge नहीं।
