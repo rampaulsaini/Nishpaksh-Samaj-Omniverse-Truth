@@ -292,3 +292,24 @@ SRI repository के branch `archive/yatharth-source-2026-09-29` में य�
 - **फिर भी मूल विस्तृत raw message अभी NOT LOCATED / NOT VERIFIED है।** मिले हुए archive में स्वयं संपादकीय संरचना और public-safety omission घोषित है।
 - 29 सितम्बर archive, canonical source, addendum, extension और journey record को अलग-अलग derived/structured records की तरह रखें। उन्हें एक ही verbatim मूल-पाठ या एक-दूसरे से स्वतंत्र मूल प्रमाण न मानें।
 - आगे का सबसे अच्छा कदम: इस archive के पीछे प्रयुक्त मूल message/export/attachment का provenance pointer खोजें। जब तक वह न मिले, archive से कोई नया प्रथम-पुरुष वाक्य मूल उद्धरण की तरह प्रकाशित न करें।
+
+
+## 29 सितम्बर 2026 के archive का PR/पूर्वज-इतिहास परीक्षण — 23 दिसम्बर 2026
+
+### जाँचे गए GitHub अभिलेख
+
+- SRI PR #467: https://github.com/rampaulsaini/Shirmani-Research-Institute-Shirmani-Research-Institute-/pull/467
+- PR का शीर्षक: “Archive Yatharth viewpoint and expose it from the main platform”.
+- PR 29 सितम्बर 2026 को बनाया और उसी दिन merge किया गया; इसमें 3 commits और 3 बदली हुई files थीं: README, index और `research/yatharth-drishtikon-author-archive-2026-09-29.md`.
+- PR body इसे “structured author-provided Yatharth viewpoint archive” कहता है। PR में issue comments की संख्या शून्य है; कोई अलग attachment या raw transcript PR के बदले गए files में नहीं है।
+- Archive file पहले PR commit `ccfcd4d30fb91fd677495d064e9be6000b9b2f90` में जोड़ी गई थी। इस commit का parent `aa92bf83a43d748b30a6142dc620bb1af5d67290` है; उस parent tree में भी यह archive file मौजूद नहीं थी।
+- Parent tree में 1,803 entries थीं, tree truncated नहीं था। source/yatharth नाम वाले कुछ scripts, registries, protocol और पुराने research files मिले; लेकिन इस commit/tree में 29 सितम्बर के उस संदेश की कोई स्पष्ट अलग raw transcript, audio, image या attachment फ़ाइल नहीं मिली। Tree में सामान्य repository assets और एक PDF मौजूद थे; वे अपने-आप उस संदेश का स्रोत नहीं ठहरते।
+- PR #467 के बाद 01:52:01 UTC पर `docs/YATHARTH-SOURCE-ARCHIVE-2026-09-29.md` नाम का दूसरा preservation record जोड़ा गया। वह स्वयं को structured preservation record बताता है, और स्पष्ट करता है कि निजी संकट-संबंधी अंश सार्वजनिक archive में नहीं रखे गए। यह भी मूल संदेश की verbatim प्रति नहीं है।
+
+### निष्कर्ष और सीमा
+
+1. 21-विषय वाला 29 सितम्बर archive एक author-provided structured summary के रूप में GitHub पर दर्ज है; इसे शब्दशः मूल लेख नहीं कहा जा सकता।
+2. PR history और उसके parent tree में अलग raw message/transcript/attachment का स्पष्ट pointer नहीं मिला।
+3. यह निष्कर्ष केवल जाँचे गए PR #467, उसके तीन commits, parent commit/tree और संबंधित preservation files तक सीमित है। इससे निजी ChatGPT बातचीत, deleted/unindexed uploads, अन्य repositories/branches, backups या device-local files में मूल संदेश के न होने का निष्कर्ष नहीं निकलता।
+4. कोई निजी संकट-संबंधी अंश यहाँ पुनर्प्रकाशित नहीं किया गया। मूल स्रोत, संरचित सार और बाद का preservation note अलग-अलग परतों में ही रखे जाएँ।
+5. अगला उचित कदम: यदि मूल 29 सितम्बर संदेश/attachment किसी निजी chat export या device backup में उपलब्ध हो, तो उसी से source ID/date/attachment metadata मिलाकर provenance जाँचना; अन्यथा मूल पाठ को “अभी नहीं मिला” ही दर्ज रखना। नया दार्शनिक अध्याय न बनाया जाए।
