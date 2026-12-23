@@ -621,3 +621,47 @@ Consolidated index में दर्ज चारों file IDs के सा
 - Gallery: ACCESS BLOCKED in this inspection path.
 
 **इसका अर्थ:** इस tool-path से metadata या content प्राप्त नहीं हुआ। इससे यह निष्कर्ष नहीं निकलता कि files deleted हैं, private हैं, या permissions गलत हैं। File existence, MIME type, size, owner, modified date और share settings अब भी NOT VERIFIED हैं। कोई download या content inspection नहीं हुआ। अगला प्रयास केवल अधिकृत Google Drive account connection उपलब्ध होने पर metadata-only inspection होना चाहिए।
+
+
+## 23 दिसम्बर 2026 — configured repositories में सार्वजनिक media-link reconciliation
+
+### जाँच का दायरा
+- SRI के `factory/repos.json` में दर्ज 25 GitHub repositories की सूची पढ़ी गई।
+- GitHub file-search को owner scope `rampaulsaini` पर `drive.google.com`, `photos.app.goo.gl`, `youtube.com`, `mp3`, `m4a`, `mp4` शब्दों से चलाया गया; फिर संबंधित वर्तमान default-branch files सीधे fetch करके URL IDs निकाले गए।
+- यह default-branch text/code search है; यह सभी branches, पुराने commits, binary assets, private Drive/Photos contents या हर file की पूर्ण recursive media inventory का प्रमाण नहीं है।
+
+### Drive folder reconciliation
+- पहले जाँचे गए `rampaulsaini/shiromani-rampal-saini/public/audio/index. html` (blob `00a8778ff75dd45431943a0fbafed5e4e2ce06b6`) में 10 distinct Drive folder IDs थे:
+  `1K4kX0V0CT1IU4tpJM6ZRNLKy-dpTAdax`,
+  `12BUK3PYOnjjBb07mQsUqlG2qs4x0uhNh`,
+  `1Zwq0BfBAYuPoaBYZoKvMkxULzkranWqe`,
+  `1DQOmFNIpEwYFF0G_uXRfiCZgUvLNjENO`,
+  `1lV-8sFU0vLOQVX3HyXznHbHpcRF9Kojc`,
+  `1-EeEUPGcLGI4A6w0gRrJVDTFgKrpsaWE`,
+  `1Ap2N-90wM9R75ffOQAiXczZwNu8dTc7u`,
+  `18iPsn9Rjc7E0jNwvIx_h5MwQrhqyYt1Y`,
+  `1sZEJhlZWFHP7O1kZEINnqFCNgqhOa8XC`,
+  `1QRgYwrPteyQfrRbTyDMp4LbBnLv90K66`.
+- Nishpaksh repo का वर्तमान `README.md` (blob `25eea6340c79a2c487c509b009d5ccc60d0f335b`) और `index . html` (blob `6bece48777f4960813040b453ec466a8724e813c`) पुराने 10 में से 9 distinct IDs दोहराते हैं; `1-EeEUPGcLGI4A6w0gRrJVDTFgKrpsaWE` इस pair में नहीं मिला। इसलिए README/index से कोई नया पुष्ट Drive folder ID नहीं जुड़ा।
+- README की आठवीं सूची-पंक्ति में `12BUK3PYOnjjBb07mQsUqlG2qs4x0uhh` अलग, संभावित typo/variant के रूप में है; यह पहले वाले `...0uhNh` से मेल नहीं खाता। इसे नया वैध folder नहीं माना गया; लिंक/ID की शुद्धता और सामग्री अज्ञात है।
+- `rampaulsaini/my-omniverse-store/README.md` तथा `audio. html` में मिले चार file-level Drive IDs (Declaration PDF, Vision Video, Meditation Audio, Gallery) पहले की ledger प्रविष्टि में दर्ज हैं। ये folder IDs से अलग file pointers हैं; इनकी सामग्री/metadata अभी भी सत्यापित नहीं।
+
+### Photo/video album pointers
+- Nishpaksh `index . html` में तीन distinct Google Photos links मिले:
+  - `https://photos.app.goo.gl/4MP8THuxhei9NuxR6` — पेज पर album link; label “एल्बम देखें”.
+  - `https://photos.app.goo.gl/bMoqL2Cx7kKpkmMy6` — README में “Videos album”; index में “प्रमाण पत्र देखें” label.
+  - `https://photos.app.goo.gl/hBJ4mN176PboQ7bb6` — README तथा presentation specs में पहले से मौजूद photo/video gallery pointer.
+- पहले दो album IDs इस ledger के पूर्व Drive-folder register में नहीं थे; इन्हें **नए media-album references** के रूप में जोड़ा गया, न कि नई सामग्री/वीडियो के प्रमाण के रूप में।
+- तीनों Google Photos URLs को direct web open से जाँचा गया; इस माध्यम से तीनों inaccessible रहे। इसका अर्थ यह नहीं कि album हटे हुए, निजी या permission-denied हैं—सिर्फ इस जाँच-पथ से सामग्री नहीं खुली।
+- Nishpaksh README/index में YouTube channel `https://youtube.com/@rampaulsaini-yk4gn` भी मिला; यह नया media asset नहीं, पहले से सार्वजनिक channel pointer है।
+
+### SRI product records में cross-reference
+- SRI repo की `production/live-products.html` (blob `785fc5c2afa019398862ad1fc05c71912ea9d0dd`) और `production/live-product-registry.json` (blob `675554da07d5a05b6def42d7039cdd554156039b`) में delivery pointers के रूप में पहले से ज्ञात Drive folders `18iP...`, `1lV...`, `1Ap...`, `1sZE...` दोहराए गए।
+- ये public offer/delivery URL references हैं; इनके पीछे की फाइलों की उपलब्धता, उत्पाद की वास्तविक पूर्णता, भुगतान, या ग्राहक को सफल delivery का प्रमाण नहीं हैं।
+
+### परिणाम और सीमाएँ
+- पुष्ट Drive folder ID की पुरानी सूची में कोई नया ID नहीं जुड़ा; hub README में एक अलग malformed/typo-जैसा variant मिला।
+- दो नए Google Photos album pointers (4MP8… और bMoq…) दर्ज किए गए; hBJ… पहले से दर्ज था।
+- YouTube channel pointer पहले से ज्ञात है।
+- Drive तथा Photos सामग्री, ownership, attribution, sharing permissions, file counts, playback, और वास्तविक media contents **NOT VERIFIED** हैं। पहले के Google Drive connector access failure और direct-open failures का अर्थ global unavailability नहीं है।
+- किसी private source content को पुनर्प्रकाशित नहीं किया गया; किसी मूल source file या production listing को बदला नहीं गया।
