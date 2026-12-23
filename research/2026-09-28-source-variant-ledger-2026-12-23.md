@@ -479,3 +479,18 @@ SRI commit `1b1872a506ed3376e914f6365b19b528ef6cd451` से:
 - अगला सुरक्षित चरण: 39 M4A और WAV के blob SHAs को पहले से दर्ज metadata report की पूरी सूची से मिलाना; उसके बाद, यदि अलग external Drive access/connector उपलब्ध और अधिकृत हो, केवल folder-level metadata/access inventory करना। किसी private audio का playback/transcription या पुनर्प्रकाशन अलग स्पष्ट अनुमति के बिना नहीं होगा।
 
 **स्थिति:** repository-resident audio assets LOCATED; external audio folder links LOCATED; linked Drive contents NOT INSPECTED; authorship/content/rights NOT VERIFIED; ChatGPT conversation/attachment import route अभी भी NOT LOCATED।
+## 23 दिसम्बर 2026 — repository audio assets और metadata report का SHA-by-SHA मिलान
+
+पिछले चरण में Nishpaksh repository के 27 सितम्बर snapshot head af92741d49f5ef4cd8975775adff3acc1b19e8c3 से 39 M4A और 1 WAV की सूची निकाली गई थी। अब इन्हें उसी repository के branch research/first-audio-metadata-2026-12-23 पर मौजूद HISTORICAL-AUDIO-001-METADATA-INSPECTION-2026-12-23.md (report blob SHA b251f75bbcb5a2ee48170409f1909f7166399bb7) में दर्ज Git blob SHA से मिलाया गया।
+
+- Snapshot tree में audio assets: 39 M4A + 1 WAV = 40 files.
+- Metadata report में कुल 42 unique Git blob SHA हैं: 39 M4A + 1 WAV + 2 PNG candidates.
+- Snapshot tree के सभी 40 audio assets का Git blob SHA metadata report में मिला: 40/40 MATCH; कोई unmatched audio SHA नहीं।
+- दोनों PNG candidates metadata report में मौजूद हैं, पर इस चरण के audio-only snapshot path listing में वे अलग visual candidates हैं; image content का नया निरीक्षण नहीं किया गया।
+- SHA यहाँ Git blob object identifiers हैं, SHA-256 digest नहीं। यह मिलान समान Git object identity दिखाता है; audio content की semantic verification, speaker, authorship, recording date, rights या canonical status नहीं।
+
+### निष्कर्ष
+
+27 सितम्बर snapshot के Nishpaksh repository में मौजूद 39 M4A और 1 WAV वही Git objects हैं जिनकी metadata-only जाँच 23 दिसम्बर की audio metadata report में दर्ज है। अतः ये 40 audio files नई अलग collection नहीं हैं; पहले से सूचीबद्ध और metadata-inspected repository assets का वही set है। Audio playback/transcription अभी भी नहीं हुआ।
+
+**स्थिति:** 40/40 repository audio object identities MATCHED; metadata-only inspection complete as previously reported; spoken content NOT INSPECTED; speaker/authorship/rights NOT VERIFIED.
