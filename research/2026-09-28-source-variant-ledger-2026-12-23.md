@@ -256,3 +256,39 @@ S28 के केवल लेखक-कथन खंड (पंक्तिय�
 ### अगला आवश्यक स्रोत
 
 अगली प्राथमिकता 29 सितम्बर के कथित “विस्तृत लेखक-पाठ” का मूल raw capture, chat export या attachment-level source ढूँढना है। उपलब्ध न होने पर उसे **NOT LOCATED / NOT VERIFIED** दर्ज किया जाए; A29/X29 को अनुपलब्ध मूल का विकल्प या verbatim transcript घोषित न किया जाए। निजी/संवेदनशील मूल पाठ को सार्वजनिक करने से पहले अलग privacy review आवश्यक है।
+
+
+## 29 सितम्बर का अतिरिक्त preservation record — मूल संदेश नहीं, संरचित सार
+
+### नया मिला अभिलेख
+
+SRI repository के branch `archive/yatharth-source-2026-09-29` में यह अतिरिक्त फ़ाइल मिली:
+
+- Path: `docs/YATHARTH-SOURCE-ARCHIVE-2026-09-29.md`
+- Blob SHA: `92a06a6d526a35f79f8bd6008de1ad37260ece03`
+- Branch head: `16a77656eeac4abe98923b4e4d560261ab1ae5c6`
+- Commit: `16a77656eeac4abe98923b4e4d560261ab1ae5c6`
+- Commit date: `2026-09-29T01:52:01Z`
+- Commit message: `Preserve Yatharth source history with public-safety redaction`
+- Parent commit: `b73b3535d25caa43f85213ec745f3341fa2f5edd`
+- File first added in that commit; 29 additions, 0 deletions.
+- Pinpoint: https://github.com/rampaulsaini/Shirmani-Research-Institute-Shirmani-Research-Institute-/blob/archive/yatharth-source-2026-09-29/docs/YATHARTH-SOURCE-ARCHIVE-2026-09-29.md
+
+### इस फ़ाइल से क्या सत्यापित होता है
+
+1. यह स्वयं को “विस्तृत आत्म-चिंतन ... संबंधी स्रोत-विचारों का संरचित preservation record” कहती है। अतः यह संरचित अभिलेख है; इसे verbatim original message या raw transcript नहीं कहा जा सकता।
+2. इसमें लेखक के विचारों की विषयगत धुरी, ऐतिहासिक संदर्भ, गुरु-प्रेम के अनुभव की पृष्ठभूमि, और शोध-संबंधी सावधानियाँ संक्षेपित हैं।
+3. इसमें साफ लिखा है कि मूल संदेश के कुछ अत्यंत निजी संकट-संबंधी अंश सार्वजनिक archive में पुनर्प्रकाशित नहीं किए गए। इस रिपोर्ट में उन निजी अंशों को उद्धृत या दोहराया नहीं गया है।
+4. यह दस्तावेज़ स्वयं अपने को सत्यापित वैज्ञानिक निष्कर्ष का प्रमाण नहीं मानता; empirical claims को स्वतंत्र प्रमाण और पुनरुत्पाद्य साक्ष्य से अलग जाँचने को कहता है।
+5. Git commit से इतना पता चलता है कि यह 29 सितम्बर 2026 को सार्वजनिक repository में जोड़ा गया। इससे मूल निजी संदेश की सटीक रचना-तिथि, मूल स्थान, पूर्णता, लेखकत्व या verbatim fidelity अपने आप सिद्ध नहीं होती।
+
+### Parent-history जाँच
+
+इस archive file को जोड़ने वाला commit केवल यही एक फ़ाइल जोड़ता है। उसके parent commit की recursive tree जाँच में कोई अलग 29 सितम्बर raw chat export, attachment, transcript या स्पष्ट verbatim author-source file नहीं मिली। Parent commit स्वयं पहले से 29 सितम्बर के विषय-संग्रह/author archive से संबंधित था। यह जाँच उस commit-tree तक सीमित है; अन्य branches, private chats, external backups या unindexed attachments के बारे में पूर्ण दावा नहीं है।
+
+### lineage स्थिति में संशोधन
+
+- **अब यह कहना सही नहीं होगा कि 29 सितम्बर का कोई preservation record नहीं मिला।** एक स्पष्ट संरचित preservation record मिल गया है।
+- **फिर भी मूल विस्तृत raw message अभी NOT LOCATED / NOT VERIFIED है।** मिले हुए archive में स्वयं संपादकीय संरचना और public-safety omission घोषित है।
+- 29 सितम्बर archive, canonical source, addendum, extension और journey record को अलग-अलग derived/structured records की तरह रखें। उन्हें एक ही verbatim मूल-पाठ या एक-दूसरे से स्वतंत्र मूल प्रमाण न मानें।
+- आगे का सबसे अच्छा कदम: इस archive के पीछे प्रयुक्त मूल message/export/attachment का provenance pointer खोजें। जब तक वह न मिले, archive से कोई नया प्रथम-पुरुष वाक्य मूल उद्धरण की तरह प्रकाशित न करें।
