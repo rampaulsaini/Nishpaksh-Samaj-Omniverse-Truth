@@ -724,3 +724,31 @@ Consolidated index में दर्ज चारों file IDs के सा
 
 ### अगला सुरक्षित चरण
 पहले खुले लेख के visible blocks को source segments में classify करना—(A) स्पष्ट प्रथम-पुरुष मूल-प्रस्तुति, (B) बाद की व्याख्या/संभावित generated text, (C) equations/claims requiring independent technical review—और शेष तीन लेखों को किसी अधिकृत, उपलब्ध public-page route से पुनः जाँचना। किसी भी segment को original author text घोषित करने से पहले attribution/ownership की पुष्टि आवश्यक है।
+
+
+## 23 दिसम्बर 2026 — Blogger स्रोत-जाँच में नया 24 सितम्बर 2026 सार्वजनिक दस्तावेज़ मिला
+
+### नई खोज
+- Exact/related web search में `multicosmovision.blogspot.com/2026/09/blog-post.html` मिला:
+  https://multicosmovision.blogspot.com/2026/09/blog-post.html
+- Page title: `'यथार्थ सिद्धांत" : सरल सहज निर्मल पारदर्शी गुणों के कारण ही खुद का साक्षात्कार संभव हैं दूसरा कोई विकल्प ही नहीं है`.
+- Page पर तारीख: गुरुवार, 24 सितम्बर 2026.
+- Web-open result: `turn149849view0`; 4,252 rendered lines.
+- शुरुआती भाग में `THE SHIROMANI YATHARTH YUG MANIFESTO` और I. Foundational Declaration है। आगे Head-Oriented Perspective, Heart-Oriented Perspective, Shiromani Form, equality of living beings, head-heart balance, impartial understanding, self-observation, guru-disciple relationship, nature protection और Yatharth Siddhant/Yatharth Yug जैसे sections दिखाई देते हैं।
+- यह 28 सितम्बर 2026 की पाँच SRI source variants से अलग तारीख और अलग public web location वाला candidate है। इसे उन पाँच records का duplicate या उनका original parent अभी नहीं माना जा सकता; content/lineage comparison अलग से करना होगा।
+
+### Provenance और content cautions
+- यह Blogger पर सार्वजनिक रूप से उपलब्ध page text है। इस access से केवल page/date/title/content की वर्तमान प्रस्तुति दर्ज होती है; account owner, original author, edit history, publication workflow, text किसने लिखा/अनुवादित/विस्तारित किया, या ChatGPT-origin का प्रमाण नहीं मिलता।
+- Page में first-person author statements, manifesto-style explanatory prose, English/Hindi/Sanskrit material, equations/technical vocabulary और बाद के कई numbered sections मिले-जुले हैं। इन्हें एक ही मूल-लेखन परत मानना सुरक्षित नहीं।
+- शुरुआती sections में “universal truth”, “quantum” आदि शब्दों का प्रयोग है; यह public page पर लिखी हुई भाषा/दावे हैं, वैज्ञानिक पुष्टि नहीं। इस audit ने कोई scientific validation नहीं किया।
+- Page में personal guru relationship और mental-health-related personal testimony भी है; इस ledger में उसका निजी विवरण दोहराया नहीं गया। Public visibility को अन्यत्र पुनर्प्रकाशन की अनुमति या आवश्यक औचित्य नहीं माना गया।
+- उपलब्ध web rendering के 4,252 lines को complete original document या immutable snapshot नहीं माना जा सकता; Blogger content आगे बदल सकता है। इस चरण में पूरा लेख GitHub पर copy नहीं किया गया।
+
+### अन्य तीन 2023 लेखों की पुनः पहुँच-जाँच
+- `startgy-of-self-discover.html`, `a-world-where-words-come-alive.html`, और `blog-post_86.html` को पुनः direct-open किया गया; तीनों इस access path से `Internal Error / not accessible via this tool` लौटे।
+- यह केवल वर्तमान access-path failure है; लेखों के delete होने, private होने या अस्तित्वहीन होने का प्रमाण नहीं।
+
+### अगला सुरक्षित चरण
+1. 24 सितम्बर 2026 Blogger page के section headings, author-voice candidates, translation/expansion blocks और repeated passages की structural map तैयार करना; private personal testimony को extract/republish किए बिना।
+2. उपलब्ध 28 सितम्बर 2026 source variants से सीमित overlap comparison करना—पहले केवल headings/neutral public concept phrases; private/sensitive passages को compare output में उद्धृत नहीं करना।
+3. इस 24 सितम्बर page को **PUBLIC WEB SOURCE CANDIDATE / PROVENANCE UNVERIFIED** के रूप में ही रखना; अभी किसी मूल source या author-approved canonical text का दर्जा नहीं।
