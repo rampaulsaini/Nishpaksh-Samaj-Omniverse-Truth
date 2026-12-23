@@ -1231,3 +1231,44 @@ The highest-value remaining source task is not to re-search the same phrases. It
 Chronology may show when each repository copy appeared; it still cannot by itself establish original authorship or off-platform source origin.
 
 **स्थिति:** Sentence/claim-unit audit and remaining-section wording triage recorded. Research branch only; original files untouched; no merge; no external publication.
+
+
+## 23 दिसम्बर 2026 — Git commit chronology: मूल framework, विस्तृत Hindi text और volumes
+
+### प्रत्यक्ष रूप से fetch किए गए commit records
+
+| क्रम | फाइल/कार्य | commit | GitHub record का समय (UTC) | संदेश |
+|---|---|---|---|---|
+| 1 | `YATHARTH-SIDDHANT-YATHARTH-YUG.md` | `3c9aa3b46c0c70feeb7b11eea78761ee25707d13` | 2026-09-19 10:32:25Z | Add Nishpaksh Samajh, Yatharth Siddhant and Yatharth Yug framework |
+| 2 | `docs/YATHARTH-YUG-COMPLETE-HINDI.md` | `25772fb22d490c7c76662ba1507ba3a0779ef886` | 2026-09-19 10:35:19Z | Add complete Yatharth Yug philosophical documentation |
+| 3 | `docs/YATHARTH-YUG-COMPLETE-ENGLISH.md` | `e07f3cf0ac5e4459b4d9c468940162d5a50ee03e` | 2026-09-19 10:35:22Z | Add complete Yatharth Yug philosophical documentation |
+| 4 | `docs/METHOD-AND-CLAIMS.md` | `1310f0a55ab249c462500219128561e404d3e5cd` | 2026-09-19 10:35:24Z | Add complete Yatharth Yug philosophical documentation |
+| 5 | `docs/GLOSSARY-HINDI.md` | `1d7b0760ca2a289cd5b73bd71c6b65e4be59c913` | 2026-09-19 10:35:28Z | Add complete Yatharth Yug philosophical documentation |
+| 6 | `book/VOLUME-02-EXPERIENCE-AND-CONSCIOUSNESS.md` | `134e1f2d390e775480df14d178ce291dd081a6b4` | 2026-09-19 10:42:31Z | Add VOLUME-02-EXPERIENCE-AND-CONSCIOUSNESS to 100-volume digital book |
+| 7 | `book/VOLUME-03-KNOWLEDGE-AND-EVIDENCE.md` | `d8c38ad6d1b7c177ae015e1e9c96b2487b5352d1` | 2026-09-19 10:42:33Z | Add VOLUME-03-KNOWLEDGE-AND-EVIDENCE to 100-volume digital book |
+| 8 | `book/VOLUME-04-SOCIETY-AND-FREEDOM.md` | `8946af5814dc6f94ff5eba77920c2968feeb6f8a` | 2026-09-19 10:42:35Z | Add VOLUME-04-SOCIETY-AND-FREEDOM to 100-volume digital book |
+| 9 | `book/VOLUME-05-NATURE-AND-EARTH.md` | `75bbc449c871ad253b06705c355a16e7900fc03a` | 2026-09-19 11:22:28Z | Add book/VOLUME-05-NATURE-AND-EARTH.md |
+| 10 | `book/VOLUME-06-LIFE-AND-PRACTICE.md` | `c11bed39bb187e6f01aee913ea7d449289f75e0f` | 2026-09-19 11:22:31Z | Add book/VOLUME-06-LIFE-AND-PRACTICE.md |
+
+### मुख्य निष्कर्ष
+1. GitHub record में 13-section Core framework पहले आया; विस्तृत Hindi text उसके 2 मिनट 54 सेकंड बाद दर्ज हुआ।
+2. English version, Method-and-Claims और Hindi glossary उसी क्रमिक documentation batch में अगले 9 सेकंड के भीतर दर्ज हुए।
+3. Volume 02–06 उसी दिन बाद में जोड़े गए; Volume 02 और 03 के बीच 2 सेकंड, Volume 03 और 04 के बीच 2 सेकंड, फिर Volume 05/06 लगभग 3 सेकंड के अंतर से दर्ज हैं।
+4. इससे repository में दर्ज लेखन/फाइल-निर्माण का क्रम मिलता है। इतने छोटे अंतर और एक ही commit-message pattern के कारण इसे स्वतंत्र रूप से अलग-अलग लेखन-सत्रों या विचारों की जन्म-तिथि न मानें।
+5. Commit metadata में author और committer login `rampaulsaini` है। यह GitHub account attribution है; यह अकेले कानूनी लेखकत्व, off-platform creation, या किसी पुराने स्रोत से संबंध को प्रमाणित नहीं करता।
+
+### अभी अनसुलझे बिंदु
+- `book/VOLUME-01-FOUNDATIONS.md` का प्रथम-निर्माण commit इस सीमित commit-search pass में नहीं मिला। उसकी वर्तमान सामग्री/ब्लॉब ज्ञात है, लेकिन उसे 19 सितम्बर के इस क्रम में बिना commit प्रमाण के नहीं रखा गया।
+- मूल 13-section file और विस्तृत Hindi file के बीच का commit क्रम स्पष्ट है; लेकिन पहले विचार/प्रारूप का निजी या बाहरी स्रोत अभी भी NOT LOCATED / NOT VERIFIED है।
+- PR history का पूर्ण audit इस pass में नहीं हुआ। इसलिए किसी PR को creation origin या review approval का प्रमाण नहीं माना गया।
+- 24 सितम्बर Blogger manifesto और 28 सितम्बर archive variants की chronology अलग platform पर है; उन्हें इस Git commit sequence में शामिल नहीं किया गया।
+
+### Commit pinpoint links
+- [Core framework — 19 Sep 10:32:25Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/3c9aa3b46c0c70feeb7b11eea78761ee25707d13)
+- [Complete Hindi — 19 Sep 10:35:19Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/25772fb22d490c7c76662ba1507ba3a0779ef886)
+- [Complete English — 19 Sep 10:35:22Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/e07f3cf0ac5e4459b4d9c468940162d5a50ee03e)
+- [Method and Claims — 19 Sep 10:35:24Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/1310f0a55ab249c462500219128561e404d3e5cd)
+- [Volume 02 — 19 Sep 10:42:31Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/134e1f2d390e775480df14d178ce291dd081a6b4)
+- [Volume 06 — 19 Sep 11:22:31Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/c11bed39bb187e6f01aee913ea7d449289f75e0f)
+
+**स्थिति:** यह commit chronology research ledger में दर्ज है। कोई source file बदली नहीं गई; कोई merge नहीं किया गया; GitHub account metadata से आगे लेखकत्व/मौलिकता का दावा नहीं।
