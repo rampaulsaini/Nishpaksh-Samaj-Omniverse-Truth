@@ -410,3 +410,50 @@ Protocol कहता है कि हर imported source के साथ sour
 इस जाँचे गए 27 सितम्बर snapshot में preservation policy मौजूद थी और repository-file स्तर पर source paths/hashes/collection times दर्ज करने की व्यवस्था थी। लेकिन inspected source-unit/index/contract records में निजी ChatGPT message या attachment को खोजने का usable reference नहीं मिला। 1,000 source-contract records तो सभी UNAVAILABLE/unknown locator थे। इसलिए 28–29 सितम्बर के मूल निजी संदेश का स्थान इस जाँच से नहीं मिला; स्थिति अभी भी **NOT LOCATED / NOT VERIFIED** है।
 
 यह निष्कर्ष केवल ऊपर सूचीबद्ध commit और फाइलों तक सीमित है। इससे यह सिद्ध नहीं होता कि अन्य branches, repositories, private ChatGPT history, deleted/unindexed uploads, cloud drives, local devices या backups में स्रोत नहीं है। किसी निजी मूल-पाठ को यहाँ पुनर्प्रकाशित नहीं किया गया; मूल archive files अपरिवर्तित हैं।
+
+
+## 27 सितम्बर snapshot: source collector और import-path की जाँच — 23 दिसम्बर 2026
+
+### जाँची गई फाइलें
+
+SRI commit `1b1872a506ed3376e914f6365b19b528ef6cd451` से:
+
+- `factory/build_factory.py` — blob `960b96ea9a4df8cf3db28cb4e83e49f6e673c38c`
+- `factory/repos.json` — blob `b194f7e41d54fb9924e9e77f5e83cd567a563fd2`
+- `factory/source-registry.json` — blob `e3eb82550300a954623d45f422d08d7923da1d88`
+- `agents/source_agent.py` — blob `b3b54c47a869c3e31fab19fa993a4cd893806e34`
+- `agents/provenance_agent.py` — blob `cdb16419d0ad1e206598047566e9b0eaf24c9b6a`
+- `schemas/source-record.schema.json` — blob `4da629c8722ac24497fe24958d60c18a465b7107`
+- `.github/workflows/agent-factory.yml` — blob `eb07a6a5e0e2d42b88334fb1c1ca8ccc920dc3a8`
+- `generated/manifest.json` — blob `5d236591941ad7f8114da610357a4b51de1ef654`
+- `generated/source-change-report.json` — blob `8413060e89683752483e17e39aa8ae42502b5900`
+- `generated/agent-run/provenance-index.jsonl` — blob `743b93dad8e68a0a77a0e2c00e3caee396e2e033`
+
+### Collector का वास्तविक input और व्यवहार
+
+`factory/repos.json` में 25 configured repositories हैं। `factory/build_factory.py`:
+1. configured GitHub repositories को shallow clone/fetch करता है;
+2. hub repository को source clone से skip करता है;
+3. cloned repositories के भीतर केवल `.md`, `.txt`, `.html`, `.htm`, `.json`, `.yml`, `.yaml` files पढ़ता है;
+4. text से HTML tags, script/style blocks और URL strings हटाता है;
+5. text को छोटे units में बाँटकर repository, branch, path, hash और collection timestamp के साथ लिखता है।
+
+इस code में ChatGPT conversation export, conversation/message ID, attachment download, audio/image binary ingestion, cloud-drive connector या social-media content fetch करने का कोई चरण नहीं मिला। URL strings को साफ़ करते समय हटाया जाता है; इसलिए collector में link मिलना भी मूल linked content का import नहीं बनता।
+
+`agents/source_agent.py` भी local repository tree की text-file inventory करता है। `agents/provenance_agent.py` का record source string और text hash रखता है, पर conversation/message/attachment identity नहीं। Source schema में generic `locator` और repository/path/commit provenance fields हैं; dedicated chat-message या attachment reference fields नहीं हैं।
+
+### External-link policy और workflow
+
+`factory/source-registry.json` स्पष्ट रूप से `external_drive_or_social_link: link-only-until-connected` बताता है। जाँचे गए workflow `.github/workflows/agent-factory.yml` में `factory/build_factory.py --bootstrap-only` चलाकर source corpus बनाया जाता है; यह workflow configured repository collector को चलाता है, निजी ChatGPT export import नहीं करता।
+
+### 22 सितम्बर के generated manifest का snapshot evidence
+
+`generated/manifest.json` में 25 configured repositories की स्थिति है। 23 repository entries में clone उपलब्ध बताया गया, एक unavailable repository के लिए unauthenticated clone का GitHub username prompt error दर्ज है, और hub repository जानबूझकर skip है। यह manifest repository clone inventory है, personal chat/attachment inventory नहीं।
+
+`generated/source-change-report.json` में उसी snapshot पर 23 repositories unchanged और एक unavailable दर्ज है; यह भी repository-state comparison है, user conversation capture log नहीं।
+
+### निष्कर्ष
+
+जाँचे गए source-collection design में GitHub repository files का import path स्पष्ट है; निजी ChatGPT messages और attachments के लिए कोई collector/import pathway नहीं मिला। External drives/social links केवल link-level पर रखे जाने थे जब तक अलग integration न जुड़ता। अतः इस snapshot के आधार पर 28–29 सितम्बर के मूल निजी संदेश या attachments को इस factory ने import किया था—ऐसा कहना समर्थित नहीं है।
+
+स्थिति: **NOT LOCATED / NOT VERIFIED**। यह केवल निर्दिष्ट 27 सितम्बर Git tree, 22 सितम्बर generated outputs और ऊपर सूचीबद्ध code/workflow तक सीमित है। इससे यह सिद्ध नहीं होता कि अन्य services, private exports, local devices, backups या unexamined repositories में सामग्री नहीं है। कोई निजी मूल-पाठ प्रकाशित नहीं किया गया और कोई मूल स्रोत फाइल बदली नहीं गई।
