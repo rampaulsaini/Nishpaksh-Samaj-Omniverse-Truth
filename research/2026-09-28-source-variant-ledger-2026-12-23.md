@@ -665,3 +665,5 @@ Consolidated index में दर्ज चारों file IDs के सा
 - YouTube channel pointer पहले से ज्ञात है।
 - Drive तथा Photos सामग्री, ownership, attribution, sharing permissions, file counts, playback, और वास्तविक media contents **NOT VERIFIED** हैं। पहले के Google Drive connector access failure और direct-open failures का अर्थ global unavailability नहीं है।
 - किसी private source content को पुनर्प्रकाशित नहीं किया गया; किसी मूल source file या production listing को बदला नहीं गया।
+
+- Registry में दर्ज अलग owner वाले 25वें repository `NVIDIA-Omniverse/kit-app-template` पर भी `drive.google.com`, `photos.app.goo.gl`, `youtube.com`, `mp3`, `m4a`, `mp4` queries चलाई गईं; कोई matching file-search result नहीं मिला। यह केवल default-branch text-search का negative result है, binary या historical content का नहीं।
