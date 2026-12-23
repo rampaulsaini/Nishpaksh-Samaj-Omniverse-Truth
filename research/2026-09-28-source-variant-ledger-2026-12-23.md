@@ -1015,3 +1015,58 @@ Consolidated index में दर्ज चारों file IDs के सा
 - **NOT ESTABLISHED:** मूल upstream message/export की पूर्णता; 24 और 28 सितम्बर दस्तावेज़ों की parent-child दिशा; हर expanded paragraph का लेखक/अनुवादक; सिद्धांत की empirical effectiveness या scientific status.
 - अगला कार्य: वर्तमान core document के 13 numbered sections और विस्तृत Hindi framework के corresponding sections का crosswalk बनाना; प्रत्येक section को पाँच स्तरों में tag करना और केवल जहाँ source trace मौजूद हो वहाँ 28 सितम्बर/24 सितम्बर source IDs से जोड़ना। नया दार्शनिक अध्याय अभी नहीं बनाना।
 - कोई मूल author-source file edit नहीं की गई; कोई निजी सामग्री प्रकाशित नहीं की गई; कोई canonical claim beyond current repo status नहीं जोड़ा गया; main branch merge नहीं किया गया।
+
+
+## 23 दिसम्बर 2026 — 13-section core और 20-section Hindi framework का crosswalk
+
+### जाँचे गए versions
+- Core: `YATHARTH-SIDDHANT-YATHARTH-YUG.md`, blob `7611556ebcbc5741e1b6d25de83a706546bc6a1b`, 13 numbered sections.
+- Hindi expanded: `docs/YATHARTH-YUG-COMPLETE-HINDI.md`, blob `95ee4f31b293f1f5fe953ba87f5e41e079653876`, 20 numbered sections.
+- Public manifesto candidate: 24 सितम्बर 2026 Blogger page; live page date visible, but earlier date discrepancy and provenance caveat remain. This page is a comparison source, not proof of the original authoring chain.
+
+### Crosswalk table
+| Core section | Core subject | Hindi expanded sections | Five-layer classification | Crosswalk note |
+|---|---|---|---|---|
+| 1 | निष्पक्ष समझ | 1, 7, 17 | L2 definition; L3 method; L4 application; L5 evidence boundary | विस्तृत Hindi में self-observation questions और daily practice जोड़े गए हैं। |
+| 2 | शमीकरण | 2, 14, 18 | L2 definition; L3 five-step method; L4 application | पाँच चरण expanded Hindi में स्पष्ट हैं; यह current method description है, 28 Sep source में हूबहू होने का प्रमाण नहीं। |
+| 3 | यथार्थ सिद्धांत | 3, 11, 12, 13 | L2 definition; L3 claim-test protocol; L5 evidence boundary | दावा-प्रकार, प्रमाण, counter-question, alternative explanation और revision को अलग किया गया है। |
+| 4 | हृदय और मस्तक दृष्टिकोण | 4, 11, 13 | L2 interpretive definitions; L4 balance/application; L5 science boundary | हिन्दी expanded स्पष्ट करता है कि यह परियोजना की व्याख्यात्मक भाषा है, शरीर-विज्ञान का दावा नहीं। |
+| 5 | शिरोमणि स्वरूप | 5, 6 | L2 concept definition; L1 phrase/source only where archived wording is traceable; L5 claim boundary | इसे बाहरी पदवी या independently verified achievement नहीं कहा गया। |
+| 6 | संपूर्ण संतुष्टि | 6, 7, 14 | L2 proposed experiential concept; L4 reflection exercise; L5 evidence boundary | आंतरिक अवस्था की दार्शनिक भाषा; guaranteed permanent outcome या clinical result नहीं। |
+| 7 | उपलब्धि यथार्थ युग | 15, 16 | L2 proposed social ideal; L4 societal application; L5 historical-claim boundary | expanded Hindi स्पष्ट करता है कि यह प्रमाणित ऐतिहासिक काल-परिवर्तन नहीं। |
+| 8 | गुरु, परंपरा और स्वतंत्र समझ | 9, 17 | L2 principle; L3 impartial examination; L4 dialogue practice; L5 allegation/evidence boundary | व्यक्ति/संस्था के बारे में आरोप को प्रमाणित तथ्य से अलग रखने का नियम। |
+| 9 | प्रकृति और पृथ्वी | 10, 14, 16 | L2 ethical proposition; L4 practical responsibility; L5 outcome evidence boundary | संरक्षण को व्यवहारिक जिम्मेदारी के रूप में रखा गया; परिणाम मापने के लिए अलग डेटा चाहिए। |
+| 10 | प्रेम और इश्क | 8, 14, 16 | L2 interpretive concept; L4 relational practice; L5 scope boundary | व्यापक संबंध/करुणा की भाषा; empirical claim के रूप में नहीं। |
+| 11 | परीक्षण का सिद्धांत | 11, 12, 17, 20 | L3 method; L5 falsifiability and evidence limits | सबसे सीधा methodological crosswalk; claim→reason→evidence→counter-question→retest→revision। |
+| 12 | मूल सूत्र | 18 | L2 synthesis; L3 sequence; L4 conduct; L5 self-correction condition | Core का संक्षिप्त सूत्र expanded Hindi में कई operational lines में विस्तृत है। |
+| 13 | संक्षिप्त घोषणा | 19, 20 | L1 authorial declaration only as attributed text; L2 summary; L4 invitation; L5 status disclaimer | काव्यात्मक/घोषणात्मक भाषा को स्वतंत्र तथ्य या प्रमाण नहीं माना जाएगा। |
+
+### 24 सितम्बर सार्वजनिक manifesto candidate से सीमित cross-reference
+- Section I, lines 6–24: foundational declaration / first-person authorial statement candidate; exact origin and editing history unverified.
+- Sections II–V, lines 26–172: head/heart perspectives, Shiromani Form, living beings, balance — core sections 4, 5, 9 से विषयगत संबंध।
+- Sections VII–X, lines 205–332: impartial understanding, self-realization, satisfaction, one-moment principle — core sections 1, 5, 6 से विषयगत संबंध।
+- Sections XVII–XX, lines 510–619: nature, human responsibility, past, “alive forever” — core sections 6, 9 और 7 के व्यापक विषयों से संबंध।
+- Section XXI, lines 622–633: Yatharth Siddhant की सात-चरणीय sequence स्पष्ट रूप से लिखी है। इसे **24 सितम्बर page पर मौजूद sequence** कहा जा सकता है; अभी इसे earliest/original sequence नहीं कहा जा सकता।
+- Section XXII, lines 636–659: Yatharth Yug को new perspective/ideal movement के रूप में प्रस्तुत करता है; historical era change का independent proof नहीं।
+- Section XXIII, lines 662–685: education/learning; core section 13 और expanded Hindi section 16 से विषयगत संबंध।
+- Section XXIV, lines 688–701: page text visibly malformed/truncated; इस भाग को complete source text मानकर पुनर्निर्मित नहीं किया गया।
+- Page में निजी testimony वाले हिस्से crosswalk में उद्धृत या दोहराए नहीं गए।
+
+### Layer key
+- **L1 — मूल कथन:** exact author-source wording; source, date, version and provenance status के साथ। केवल attribution label से authorship independently verified नहीं होता।
+- **L2 — परिभाषा:** current framework की project-specific definition; इसे पुराने source में retroactively नहीं डालना।
+- **L3 — पद्धति:** प्रस्तावित निरीक्षण/दावा-परीक्षण प्रक्रिया; empirical effectiveness अलग से जाँची जाएगी।
+- **L4 — व्यवहार:** अभ्यास, संवाद, निर्णय और प्रकृति-संबंधी उदाहरण; उदाहरण परिणाम का प्रमाण नहीं।
+- **L5 — प्रमाण-सीमा:** uncertainty, counterevidence, falsifiability, external/scientific validation की आवश्यकताएँ।
+
+### Crosswalk से निकले निष्कर्ष
+1. 13 core sections और 20 Hindi expanded sections विषयगत रूप से परस्पर जुड़े हैं; expanded Hindi में अतिरिक्त operational detail, dialogue code, practice questions और claim/evidence boundaries जोड़ी गई हैं।
+2. Hindi expanded document को core का शब्दशः अनुवाद नहीं कहना चाहिए; यह विस्तारित/पुनर्संगठित companion है।
+3. पाँच-स्तरीय tags संपादकीय classification हैं, author-source के मूल labels नहीं।
+4. 24 सितम्बर page में सात-चरणीय Yatharth Siddhant sequence प्रत्यक्ष रूप से दर्ज है; उपलब्ध प्रमाण से उसकी earliest date, original wording lineage या 28 सितम्बर archive के साथ direction तय नहीं होती।
+5. Core/Hindi documents की वर्तमान संरचना से किसी नए दर्शन-अध्याय की आवश्यकता सिद्ध नहीं होती; पहले source lineage और section-level wording audit पूरा होना चाहिए।
+
+### अगला कार्य
+अगली pass में 20 Hindi sections के प्रत्येक मुख्य paragraph को sentence-level source map में बाँटना: (a) core में पहले से मौजूद विचार, (b) 24 सितम्बर public page पर matching passage, (c) 28 सितम्बर archive family में exact/near wording, (d) expanded Hindi में नया explanatory/operational addition, (e) source not located. Exact quotation केवल आवश्यक छोटे अंशों तक; निजी सामग्री और unverified claims को सार्वजनिक रूप में न दोहराएँ।
+
+**स्थिति:** Crosswalk completed and recorded on research branch. No original source file edited; no main-branch merge; no public publishing or external communication performed.
