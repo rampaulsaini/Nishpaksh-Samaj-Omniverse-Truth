@@ -171,3 +171,21 @@ Four additional repository-root M4A files were fetched from `main` and inspected
 **Boundary:** no playback, speech recognition, transcription, OCR, speaker identification, authorship verification, or content interpretation was performed. Metadata does not establish recording date, speaker, subject, ownership, rights, or philosophical relevance. Git blob SHA is an object identifier, not a SHA-256 checksum.
 
 **Cumulative progress:** 30 of 39 M4A candidates have metadata-only inspection recorded in this report; 9 M4A candidates remain, followed by the 1 WAV and 2 PNG candidates in the inventory.
+
+
+## Batch 8 — M4A candidates 31–34 (2026-12-23)
+
+Four additional repository-root M4A files were fetched from `main` and inspected only for container/stream metadata. For each file, the fetched byte count and Git blob SHA exactly match the historical source candidate inventory.
+
+| # | File | Bytes | Git blob SHA | Duration (s) | Codec | Channels | Sample rate |
+|---:|---|---:|---|---:|---|---:|---:|
+| 31 | `Video_20251004102509550_by_Filmix_04102025.m4a` | 2,080,718 | `2a7c420014181fb2c7e05fef01ffcb181aed358a` | 59.286 | `mp4a` | 2 | 48,000 Hz |
+| 32 | `Video_20251004102719637_by_Filmix_04102025.m4a` | 2,051,148 | `2ab6e238ade217dd73d9ceca4b59a083b3ef9fd1` | 59.286 | `mp4a` | 2 | 48,000 Hz |
+| 33 | `Video_20251004102924449_by_Filmix_04102025.m4a` | 2,044,915 | `2e1d5c895ac348f916610379bdaadf0c4ce485f5` | 59.286 | `mp4a` | 2 | 48,000 Hz |
+| 34 | `Video_20251004103129788_by_Filmix_04102025.m4a` | 2,116,499 | `754fa191c5ad17866b2b99b9a507733713945f4a` | 59.286 | `mp4a` | 2 | 48,000 Hz |
+
+**Method:** decoded the GitHub base64 file payload in memory; checked exact byte count and Git blob SHA against the inventory; parsed ISO-BMFF `moov/mvhd` and `stsd` fields for duration, codec identifier, channel count and sample rate. Original files were not changed.
+
+**Boundary:** no playback, speech recognition, transcription, OCR, speaker identification, authorship verification, or content interpretation was performed. Metadata does not establish recording date, speaker, subject, ownership, rights, or philosophical relevance. Git blob SHA is an object identifier, not a SHA-256 checksum.
+
+**Cumulative progress:** 34 of 39 M4A candidates have metadata-only inspection recorded in this report; 5 M4A candidates remain, followed by the 1 WAV and 2 PNG candidates in the inventory.
