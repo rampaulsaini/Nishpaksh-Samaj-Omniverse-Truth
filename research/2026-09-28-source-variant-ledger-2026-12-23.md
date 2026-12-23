@@ -1272,3 +1272,77 @@ Chronology may show when each repository copy appeared; it still cannot by itsel
 - [Volume 06 — 19 Sep 11:22:31Z](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/c11bed39bb187e6f01aee913ea7d449289f75e0f)
 
 **स्थिति:** यह commit chronology research ledger में दर्ज है। कोई source file बदली नहीं गई; कोई merge नहीं किया गया; GitHub account metadata से आगे लेखकत्व/मौलिकता का दावा नहीं।
+
+
+## 23 दिसम्बर 2026 — Volume 01 commit history और PR association audit (पहले निष्कर्ष का सुधार)
+
+### Volume 01 का exact first/only path-history record मिला
+GitHub REST path-specific commit history:
+`GET /repos/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commits?path=book/VOLUME-01-FOUNDATIONS.md&per_page=100`
+
+इस endpoint ने केवल एक commit लौटाया; page 2 खाली था।
+
+- File: `book/VOLUME-01-FOUNDATIONS.md`
+- Commit: `a964484758a73dd05877f6d64bbf47f055d7a6b9`
+- Git author/committer timestamp: `2026-09-19T10:39:54Z`
+- Commit message: `Build 100000-page Yatharth Yug digital book architecture`
+- Commit author/committer login: `rampaulsaini`
+- Commit verification: `verified=false`, reason `unsigned`
+- Parent commit: `c6438ab16522c37a32f7acb30dd313f0bae672ae`
+- [Exact commit](https://github.com/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commit/a964484758a73dd05877f6d64bbf47f055d7a6b9)
+- [Path commit history API](https://api.github.com/repos/rampaulsaini/Nishpaksh-Samaj-Omniverse-Truth/commits?path=book%2FVOLUME-01-FOUNDATIONS.md%26per_page=100)
+
+**Correction:** पिछली chronology note में Volume 01 की first commit date NOT VERIFIED कही गई थी। अब उपलब्ध path-specific GitHub history से उसका repository record 19 सितम्बर 2026, 10:39:54Z स्थापित है। उस पुराने कथन को इस correction से supersede किया जाए।
+
+### Corrected 19 September sequence (UTC)
+
+| समय | दस्तावेज़ | commit |
+|---|---|---|
+| 10:32:25 | Core `YATHARTH-SIDDHANT-YATHARTH-YUG.md` | `3c9aa3b46c0c70feeb7b11eea78761ee25707d13` |
+| 10:35:19 | Complete Hindi | `25772fb22d490c7c76662ba1507ba3a0779ef886` |
+| 10:35:22 | Complete English | `e07f3cf0ac5e4459b4d9c468940162d5a50ee03e` |
+| 10:35:24 | Method and Claims | `1310f0a55ab249c462500219128561e404d3e5cd` |
+| 10:35:28 | Hindi Glossary | `1d7b0760ca2a289cd5b73bd71c6b65e4be59c913` |
+| 10:39:54 | Volume 01 Foundations | `a964484758a73dd05877f6d64bbf47f055d7a6b9` |
+| 10:42:31 | Volume 02 | `134e1f2d390e775480df14d178ce291dd081a6b4` |
+| 10:42:33 | Volume 03 | `d8c38ad6d1b7c177ae015e1e9c96b2487b5352d1` |
+| 10:42:35 | Volume 04 | `8946af5814dc6f94ff5eba77920c2968feeb6f8a` |
+| 11:22:28 | Volume 05 | `75bbc449c871ad253b06705c355a16e7900fc03a` |
+| 11:22:31 | Volume 06 | `c11bed39bb187e6f01aee913ea7d449289f75e0f` |
+
+यह commit order है, विचार-उत्पत्ति का क्रम नहीं। Commit sequence में seconds/minutes का अंतर होने से स्वतंत्र drafting sessions साबित नहीं होते।
+
+### PR audit: repository के सभी 10 PRs
+Repository `GET /pulls?state=all&per_page=100` ने 10 PRs लौटाए:
+- PR #1, “Interconnect repository with Omniverse Automission”, 23 Sep 2026 को बनाया गया; विषय repository intake workflow है, 19 Sep के source-document creation का PR नहीं।
+- PR #2–#10, सभी 23 Dec 2026 को बने research/audit PRs हैं।
+- Snapshot में सभी 10 PRs `state=open`, `merged_at=null` थे। PR #2–#10 source-register/variant/media/ledger research हैं; मूल 19 Sep framework/volumes के creation PR नहीं।
+- Commit-to-PR association endpoint पर पाँच मुख्य commits (Core, Complete Hindi, Volume 01, Volume 02, Volume 06) में से प्रत्येक के लिए associated PR list खाली लौटी।
+- PR API के कुछ `merge_commit_sha` fields non-null होने पर भी `state=open` और `merged_at=null` लौटे; इसलिए उन्हें merge का प्रमाण नहीं माना। निर्णायक status field snapshot में OPEN था।
+- PR #10 current research ledger का PR है, अभी open; main merge नहीं हुआ।
+
+### Volume 01 content snapshot से source-structure संकेत
+उस 303-line file के commit diff में 20 अध्याय हैं:
+1. निष्कर्ष से पहले निरीक्षण
+2. शमीकरण की दिशा
+3. यथार्थ सिद्धांत की कसौटी
+4–6. हृदय, मस्तक और उनका शमीकरण
+7. शिरोमणि स्वरूप
+8. संपूर्ण संतुष्टि
+9. स्वतंत्र समझ
+10. प्रकृति और उत्तरदायित्व
+11. इश्क
+12–13. अनुभव की सीमा और प्रमाण
+14–19. असहमति, गुरु/परंपरा, भय, इच्छा, पहचान और भाषा
+20. उपलब्धि यथार्थ युग
+
+इससे Volume 01 का 19 Sep commit समय और उसका 20-अध्याय वाला content दोनों दर्ज होते हैं। यह साबित नहीं करता कि इसके सभी विचार पहली बार इसी commit में बने।
+
+### स्रोत-क्रम की संशोधित repository-only reading
+- Core framework → 2m54s बाद Complete Hindi → 4m35s बाद Volume 01 → 2m37s बाद Volume 02।
+- यह file-add order है। Core और Hindi के बीच सामग्री का पूरा line-by-line diff, पूर्व निजी drafts, और off-platform provenance अलग प्रश्न हैं।
+- Volume 01 commit unsigned है; account attribution को cryptographic signature verification न समझें।
+- 24 Sep 2026 Blogger manifesto एक अलग public page candidate है; Git commit order से उसका authorship/derivation relation तय नहीं होता।
+- 28 Sep archive variants भी अलग source family हैं; उनके साथ chronology को एक ही chain न मानें।
+
+**स्थिति:** Volume 01 path history और PR association audit पूरा। पहले “Volume 01 first commit NOT VERIFIED” कथन को सुधारा गया। Main/source files read-only; केवल research ledger branch में यह correction जोड़ी गई; कोई merge नहीं।
