@@ -524,3 +524,24 @@ SRI commit `1b1872a506ed3376e914f6365b19b528ef6cd451` से:
 Drive connector/authorized folder access उपलब्ध होने पर पहले केवल folder-level metadata inventory लें: item name, MIME type, size, modified time, file ID, parent folder, checksum (जहाँ उपलब्ध) और sharing/access status। फिर GitHub के 40 matched audio objects के विरुद्ध duplicate detection करें। Playback, transcription, OCR, speaker attribution या public reuse को अलग चरण और स्पष्ट अनुमति के बिना न करें।
 
 **स्थिति:** 10 distinct Drive links LOCATED; index labels/counts captured as unverified page claims; folder contents NOT ACCESSIBLE THROUGH CURRENT TOOL; Drive file inventory NOT VERIFIED; no downloads or mutations performed.
+## 23 दिसम्बर 2026 — my-omniverse-store के audio index और mislabeled asset की जाँच
+
+27 सितम्बर snapshot registry में publication/media/distribution role वाले rampaulsaini/my-omniverse-store repository के 22 सितम्बर 2026 snapshot head 55f334852e5b440c0780865f1d27e426937f979e की जाँच की गई।
+
+### मिले हुए files
+
+1. audio. html — blob SHA bc789726ff1336477e2ba1cc7f72409e502ce088; इसमें Yatharth Audio Library section, दो illustrative audiobook player entries और external Drive links हैं। JavaScript array में // ...add all 100 here placeholder है; इसलिए यह 100 complete audiobooks की verified catalogue नहीं है।
+2. test -audio.html — blob SHA f2a3f1155129937a5b8615071af46df0f04d59cf; यह assets/audio.mp3 के लिए एक browser audio test page है।
+3. assets/audio.mp3 — tree size 2,675 bytes; Git blob SHA 17165a9863027762eafd7992352ffcb495ae8782. GitHub base64 response का prefix PHNlY3Rpb24... Base64 में HTML opening tag <section से मेल खाता है, MP3 audio frame/header नहीं। इसलिए filename/extension और content में mismatch है; इसे वास्तविक playable MP3 घोषित नहीं किया जा सकता।
+
+### External link cross-check
+
+- README.md (blob SHA 0d04600430759ca1628b20920a6fa27f91998d6a) में चार distinct Drive folder IDs हैं: MP3/audio, certificates, shorts/clips और अतिरिक्त MP3 collection।
+- इन चारों folder IDs का public/audio/index. html वाले पहले जाँचे गए 10-folder index में भी exact match मिला। अतः ये चार अतिरिक्त folders नहीं हैं; यह दूसरे repository में उन्हीं चार folders के repeated references हैं।
+- audio. html में चार distinct Google Drive file IDs भी मिले, जिनके labels Declaration (PDF), Vision Video, Meditation Audio और Gallery हैं। ये पहले के 10 folder IDs से अलग file-level references हैं। उनके contents, metadata, ownership या access permissions नहीं जाँचे गए।
+
+### निष्कर्ष
+
+यह repository एक और अलग audio collection प्रमाणित नहीं करती। यह पहले से सूचीबद्ध Drive folders के repeated links, चार file-level external references, एक illustrative audio-player index और एक mislabeled local asset दिखाती है। 100 audiobooks का संकेत code placeholder/labels है, complete file inventory नहीं।
+
+**स्थिति:** audio index LOCATED; four folder links RECONFIRMED (not new); four Drive file links LOCATED but contents NOT INSPECTED; assets/audio.mp3 content-extension mismatch FOUND; playable audio NOT VERIFIED; ownership/authorship/rights NOT VERIFIED.
