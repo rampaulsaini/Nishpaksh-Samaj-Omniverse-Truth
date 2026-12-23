@@ -698,3 +698,29 @@ Consolidated index में दर्ज चारों file IDs के सा
 - इस चरण में कोई login, post, follow, subscribe, publish, message, download या account change नहीं किया गया।
 - URLs और उनके labels **LOCATED** हैं; account control/ownership, current availability, actual posts/videos, media metadata, copyright/usage rights, reach/monetization और connected API permissions **NOT VERIFIED** हैं।
 - Social platform homepages और specific owner-submitted links को अलग record classes में रखना होगा; generic 16-platform directory को 16 verified accounts नहीं माना जाएगा।
+
+
+## 23 दिसम्बर 2026 — चार public Blogger लेखों का access और provenance प्रारम्भिक परीक्षण
+
+### सूची में मिले चार लेख
+1. `multicosmovision.blogspot.com/2025/01/proved-by-quantum-multi-languages.html`
+2. `beyondscienseandspirtu.blogspot.com/2023/07/startgy-of-self-discover.html`
+3. `beyondscienseandspirtu.blogspot.com/2023/07/a-world-where-words-come-alive.html`
+4. `multicosmovision.blogspot.com/2023/07/blog-post_86.html`
+
+### Access परिणाम
+- पहला लेख खुला: `https://multicosmovision.blogspot.com/2025/01/proved-by-quantum-multi-languages.html`
+  - पेज पर तारीख मंगलवार, 28 जनवरी 2025 और शीर्षक में “यथार्थ युग” तथा quantum/multi-language दावे हैं।
+  - पेज का शुरुआती लंबा प्रथम-पुरुष अनुच्छेद और उसके बाद का विस्तृत व्याख्यात्मक/प्रशंसात्मक पाठ अलग-अलग text blocks के रूप में दिखता है। उपलब्ध पेज अकेले यह प्रमाणित नहीं करता कि बाद के सभी व्याख्यात्मक अनुच्छेद मूल लेखक ने लिखे थे; इसलिए उन्हें मूल लेखक-वाणी में मिलाना उचित नहीं।
+  - पेज में quantum mechanics की शब्दावली और आत्म-अनुभव को वैज्ञानिक प्रमाण की तरह जोड़ने वाले कथन हैं। इस archival record में वे **लेख में मौजूद दावे** हैं, स्वतंत्र वैज्ञानिक सत्यापन नहीं। कोई वैज्ञानिक निष्कर्ष या प्रमाण-मान्यता नहीं दी गई।
+- शेष तीन Blogger URLs direct-open पर `Internal Error / not accessible via this tool` लौटे। उनके page text, publication dates, authorship और content इस प्रयास में प्राप्त नहीं हुए। यह access-path failure है, लेखों के हटे होने का प्रमाण नहीं।
+
+### स्रोत-वर्गीकरण और सावधानी
+- चारों URLs पहले SRI `config/social-accounts.json` में public blog references के रूप में सूचीबद्ध थे; config status `NOT_CONNECTED` था।
+- खुला हुआ 2025 लेख एक **public web source candidate** है; उसे किसी पुराने ChatGPT message, audio transcript, या 28 Sep 2026 primary source archive का विकल्प नहीं माना जाएगा।
+- पेज में author-originated text, possible generated/assistant-like expansion, formatting, equations और repeated content को अलग-अलग segment करके ही आगे source ledger बनाया जा सकता है। अभी कोई पूरा लेख verbatim GitHub पर copy नहीं किया गया।
+- शेष तीन लेख: ACCESS BLOCKED in this inspection path; content NOT INSPECTED.
+- कोई login, edit, comment, publication, download या account action नहीं किया गया।
+
+### अगला सुरक्षित चरण
+पहले खुले लेख के visible blocks को source segments में classify करना—(A) स्पष्ट प्रथम-पुरुष मूल-प्रस्तुति, (B) बाद की व्याख्या/संभावित generated text, (C) equations/claims requiring independent technical review—और शेष तीन लेखों को किसी अधिकृत, उपलब्ध public-page route से पुनः जाँचना। किसी भी segment को original author text घोषित करने से पहले attribution/ownership की पुष्टि आवश्यक है।
