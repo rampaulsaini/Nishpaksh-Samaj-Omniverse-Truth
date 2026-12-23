@@ -313,3 +313,23 @@ SRI repository के branch `archive/yatharth-source-2026-09-29` में य�
 3. यह निष्कर्ष केवल जाँचे गए PR #467, उसके तीन commits, parent commit/tree और संबंधित preservation files तक सीमित है। इससे निजी ChatGPT बातचीत, deleted/unindexed uploads, अन्य repositories/branches, backups या device-local files में मूल संदेश के न होने का निष्कर्ष नहीं निकलता।
 4. कोई निजी संकट-संबंधी अंश यहाँ पुनर्प्रकाशित नहीं किया गया। मूल स्रोत, संरचित सार और बाद का preservation note अलग-अलग परतों में ही रखे जाएँ।
 5. अगला उचित कदम: यदि मूल 29 सितम्बर संदेश/attachment किसी निजी chat export या device backup में उपलब्ध हो, तो उसी से source ID/date/attachment metadata मिलाकर provenance जाँचना; अन्यथा मूल पाठ को “अभी नहीं मिला” ही दर्ज रखना। नया दार्शनिक अध्याय न बनाया जाए।
+
+
+## 29 सितम्बर 2026 के Yatharth archive के PR/commit provenance की अतिरिक्त जाँच — 23 दिसम्बर 2026
+
+### जाँचे गए अभिलेख
+- SRI PR #467: https://github.com/rampaulsaini/Shirmani-Research-Institute-Shirmani-Research-Institute-/pull/467
+- PR स्थिति: closed और merged; created 2026-09-29T01:29:39Z, merged 2026-09-29T01:29:48Z; GitHub issue metadata में comments = 0.
+- PR body कहता है कि यह “structured author-provided Yatharth viewpoint archive” जोड़ता है और मूल user message के निजी crisis/death-related passage को public archive में जानबूझकर शामिल नहीं किया गया।
+- PR के तीन changed files: README.md (navigation/link), index.html (main-platform navigation), और `research/yatharth-drishtikon-author-archive-2026-09-29.md` (94-line structured archive). PR file list में कोई audio, image, document attachment, raw chat export या अलग verbatim transcript नहीं है।
+- PR commits: `ccfcd4d30fb91fd677495d064e9be6000b9b2f90` (archive text), `678a717763bfc70639522426c862c6935b4f3835` (public navigation), `61985aa9576c9a4d604e6107d4a1b38de6d0fcdc` (README navigation).
+- 29 सितम्बर का preservation-note commit `16a77656eeac4abe98923b4e4d560261ab1ae5c6` ने अलग 29-line `docs/YATHARTH-SOURCE-ARCHIVE-2026-09-29.md` जोड़ा। उस note में स्वयं इसे structured preservation record कहा गया है, raw original message नहीं।
+- दोनों archive texts में निजी संकट-संबंधी सामग्री को सार्वजनिक रूप से छोड़ने की स्पष्ट सूचना है। यहाँ उस निजी सामग्री का पुनरुत्पादन नहीं किया गया है।
+
+### निष्कर्ष और सीमा
+1. PR #467 से यह प्रमाणित होता है कि 29 सितम्बर को सार्वजनिक मंच पर जोड़ा गया 21-विषय/94-line archive संरचित सार था; PR के बदले गए फ़ाइलों में मूल संदेश की शब्दशः प्रतिलिपि या attachment शामिल नहीं था।
+2. उपलब्ध PR metadata और file list में मूल संदेश का कोई source URL, message ID या attachment pointer नहीं मिला।
+3. यह निष्कर्ष केवल PR #467, उसके तीन commits, संबंधित preservation note और जाँची गई फ़ाइलों तक सीमित है। इससे निजी ChatGPT बातचीत, deleted/unindexed uploads, अन्य repositories/branches, backups या device-local files में मूल संदेश के न होने का निष्कर्ष नहीं निकलता।
+4. इसलिए 29 सितम्बर के मूल संदेश/पूर्ण शब्दशः transcript की स्थिति अभी भी **NOT LOCATED / NOT VERIFIED** है। संरचित archive को मूल पाठ का विकल्प या verbatim source नहीं कहा जाएगा।
+5. आगे का सुरक्षित मार्ग: यदि मूल chat export या attachment किसी निजी स्रोत में उपलब्ध हो, तो उसी से source ID/date/attachment metadata मिलाकर provenance जाँचना; अन्यथा मूल पाठ को “अभी नहीं मिला” ही दर्ज रखना। कोई नया दार्शनिक अध्याय नहीं बनाया गया।
+
