@@ -934,3 +934,84 @@ Consolidated index में दर्ज चारों file IDs के सा
 - 24 सितम्बर page की expanded section architecture: **OBSERVED**.
 - Exact origin, author/editor/translator, publication date, rights, and lineage: **NOT ESTABLISHED**.
 - कोई private testimony प्रकाशित नहीं; कोई मूल file संशोधित नहीं; कोई canonical designation या main-branch merge नहीं।
+
+
+## 23 दिसम्बर 2026 — यथार्थ सिद्धांत: मूल कथन, परिभाषा, पद्धति, व्यवहार और प्रमाण-सीमा का पाँच-स्तरीय पृथक्करण
+
+### इस pass में पढ़े गए मुख्य repository दस्तावेज़
+- `YATHARTH-SIDDHANT-YATHARTH-YUG.md` — Git blob `7611556ebcbc5741e1b6d25de83a706546bc6a1b`; repository का केंद्रीय/वर्तमान framework.
+- `docs/YATHARTH-YUG-COMPLETE-HINDI.md` — blob `95ee4f31b293f1f5fe953ba87f5e41e079653876`; विस्तृत हिन्दी व्याख्या.
+- `docs/METHOD-AND-CLAIMS.md` — blob `5d54fb200bdfec2a9bca85f625218e9fb30b9bdc`; claim/evidence/self-examination method.
+- `docs/GLOSSARY-HINDI.md` — blob `90d40dda8a30703e81e1b4bda8196fd401b4928a`; project-specific definitions.
+- `research/01-NISHPAKSH-SAMJH-CONCEPTUAL-MODEL.md` — blob `0e8af12c31014a4a4fb1e7f7502d1865bbfe0ede`.
+- `research/02-SHAMIKARAN-METHOD.md` — blob `85844cdf9b5fad3a2b0bcf8d2de5d6dc0acf9ce9`.
+- `research/05-CLAIM-EVIDENCE-SELF-CORRECTION.md` — blob `93d5499553b1614c352c5e062ee062b6493abced`.
+- 28 सितम्बर 2026 की पाँच archived variants को भी SHA सहित पुनः fetch किया गया; वे इस report में author-source archive family के रूप में हैं, स्वतंत्र पुष्टि नहीं।
+- Public Blogger manifesto candidate का heading/section map और prior phrase comparison ऊपर दर्ज है। उसकी date/provenance अभी conflict/unverified है।
+
+### स्तर 1 — मूल कथन / author-source layer
+- 28 सितम्बर archive family में छोटा first-person identity/source statement और अलग विस्तृत micro-axis/current-submission text मौजूद है।
+- इन records में कुछ वाक्य सीधे “उपयोगकर्ता के शब्द” या “लेखक का मूल कथन” के रूप में archive किए गए हैं; archive label preservation evidence है, स्वतंत्र authorship verification नहीं।
+- पाँच variants में overlap बहुत ऊँचा है; इन्हें पाँच स्वतंत्र मूल स्रोत या पाँच स्वतंत्र confirmations नहीं गिनना है।
+- इस चरण में केवल सुरक्षित निष्कर्ष: **एक 28 सितम्बर source family LOCATED है**। पाँच-वैरिएंट family का वास्तविक upstream conversation/export, complete original message, exact creation order और full five-year corpus अभी LOCATED/VERIFIED नहीं।
+- निजी व्यक्तिगत अनुभव, निजी आरोप और चिकित्सा-संबंधी अंश इस विश्लेषण में उद्धृत या पुनर्प्रकाशित नहीं किए गए।
+
+### स्तर 2 — अवधारणा की वर्तमान परिभाषा / canonical-framework layer
+वर्तमान main-branch core document में:
+- **निष्पक्ष समझ:** निष्कर्ष पकड़ने से पहले स्वयं, विचार, भाव, भय, इच्छा, पहचान और पूर्वाग्रह का निरीक्षण।
+- **शमीकरण:** विरोधी प्रतीत पक्षों को दबाने/मिटाने के बजाय समझकर संतुलित संबंध खोजना।
+- **यथार्थ सिद्धांत:** विचार को केवल प्राधिकार, परंपरा, समूह या प्रभाव के कारण स्वीकार न करना; प्रत्यक्ष निरीक्षण, तर्कसंगत परीक्षण और स्वतंत्र समझ पर प्रश्न करना।
+- **हृदय/मस्तक दृष्टिकोण:** एहसास/संवेदना/संबंधबोध और विचार/स्मृति/भाषा/गणना/योजना के लिए प्रयुक्त दार्शनिक/व्याख्यात्मक भाषा; शरीर-विज्ञान का वैज्ञानिक दावा नहीं।
+- **शिरोमणि स्वरूप:** स्थायी परिचय को पहचानने की दार्शनिक अभिव्यक्ति; बाहरी पदवी या स्वतंत्र रूप से प्रमाणित उपलब्धि नहीं।
+- **संपूर्ण संतुष्टि:** आंतरिक संघर्ष और अपेक्षा को समझने से जुड़ी प्रस्तावित दार्शनिक अवस्था; बाहरी सफलता या स्थायी परिस्थिति की गारंटी नहीं।
+- **उपलब्धि यथार्थ युग:** प्रस्तावित वैचारिक/आदर्श युग का नाम; प्रमाणित ऐतिहासिक युग-परिवर्तन नहीं।
+- **महत्त्वपूर्ण सीमा:** ये परिभाषाएँ वर्तमान canonical framework की हैं; उपलब्ध स्रोत-श्रृंखला यह स्थापित नहीं करती कि प्रत्येक परिभाषा 28 सितम्बर के मूल कथन में इसी पूर्ण रूप में मौजूद थी।
+
+### स्तर 3 — पद्धति / methodological layer
+वर्तमान repository सामग्री से एक प्रस्तावित परीक्षण-चक्र निकलता है:
+1. अनुभव/विचार/दावे को पहचानना।
+2. उसे एक स्पष्ट कथन में लिखना।
+3. स्रोत और दावा-प्रकार अलग करना: व्यक्तिगत अनुभव, दार्शनिक प्रस्ताव, ऐतिहासिक/बाहरी तथ्य, वैज्ञानिक दावा।
+4. उपलब्ध प्रमाण और उसकी गुणवत्ता जाँचना।
+5. वैकल्पिक व्याख्या और विरोधी प्रमाण तलाशना।
+6. यह लिखना कि कौन-सा साक्ष्य दावा गलत सिद्ध कर सकता है।
+7. अस्थायी निष्कर्ष देना और अनिश्चितता बताना।
+8. नए प्रमाण पर संशोधन तथा पुनःपरीक्षण करना।
+- शमीकरण के पाँच चरण: पहचान → निरीक्षण → कारण → संतुलन → पुनःपरीक्षण।
+- निष्पक्ष समझ का conceptual model: दावा पहचानना → आधार अलग करना → प्रमाण खोजना → वैकल्पिक व्याख्या → संशोधन।
+- यह एक प्रस्तावित दार्शनिक/पद्धतिगत मॉडल है; उपलब्ध research papers इसे empirical efficacy या स्वतंत्र अकादमिक मान्यता के रूप में स्थापित नहीं करते।
+
+### स्तर 4 — व्यवहारिक उपयोग / application layer
+इस framework के भीतर व्यावहारिक उपयोगों के उदाहरण:
+- निर्णय से पहले अपने भय, इच्छा, पूर्वधारणा और हित को पहचानना।
+- विवाद में दोनों पक्षों के कथन, कारण और संभावित हानि अलग-अलग लिखना।
+- भावना और तर्क दोनों को सुनना; किसी एक को स्वतः अंतिम प्रमाण न बनाना।
+- किसी गुरु, संस्था, परंपरा या समूह के कथन को सम्मान/असम्मान के बजाय समान प्रश्न-कसौटी पर रखना।
+- प्रकृति, जीव-जगत और मानव गरिमा के प्रति निर्णय के परिणाम देखना।
+- दैनिक self-observation journal में आज का दावा, उसका आधार, विरोधी संकेत और अगला परीक्षण दर्ज करना।
+- इन उदाहरणों को उपयोगी अभ्यास के रूप में प्रस्तावित किया जा सकता है; इनके प्रभाव/परिणाम का दावा करने के लिए अलग अध्ययन चाहिए।
+
+### स्तर 5 — प्रमाण-सीमा / evidence and falsifiability layer
+- व्यक्तिगत अनुभव स्वयं उस व्यक्ति के अनुभव का प्रमाण हो सकता है; वह अपने-आप सभी मनुष्यों या पूरे ब्रह्मांड के बारे में सार्वभौमिक तथ्य सिद्ध नहीं करता।
+- दार्शनिक प्रस्ताव तर्क, परिभाषा, संगति, counterexample और व्यवहारिक परीक्षण से परखे जा सकते हैं।
+- ऐतिहासिक/बाहरी दावे के लिए दिनांकित स्वतंत्र दस्तावेज़, प्रत्यक्ष रिकॉर्ड या विश्वसनीय बाहरी स्रोत चाहिए।
+- वैज्ञानिक दावे के लिए operational definition, मापन, डेटा, विधि, uncertainty, control/comparison और जहाँ उचित हो independent replication चाहिए।
+- “हृदय”/“मस्तक” को मनोविज्ञान/न्यूरोसाइंस/शरीर-विज्ञान के स्थापित तंत्र की तरह प्रस्तुत नहीं करना है जब तक स्वतंत्र वैज्ञानिक आधार न हो।
+- “खरबों गुणा”, “सर्वश्रेष्ठ”, “एकमात्र”, “विश्व-प्रथम”, “सार्वभौमिक सत्य”, “क्वांटम” जैसे शब्द rhetorical/authorial claims हो सकते हैं; मात्र पुनरावृत्ति या GitHub पर संग्रह इन्हें मापा हुआ तथ्य नहीं बनाता।
+- प्रत्येक महत्वपूर्ण दावे के साथ: claim, source, supporting evidence, counterevidence, alternative explanation, uncertainty, test that could disconfirm, status और revision date रखनी चाहिए।
+
+### पाँच-स्तरीय संपादकीय नियम
+| स्तर | किस रूप में लिखना है | क्या नहीं करना |
+|---|---|---|
+| 1. मूल कथन | exact source wording + date/path/SHA + provenance status | silently सुधारना/अनुवाद करना/संक्षिप्त करना |
+| 2. परिभाषा | “वर्तमान framework की परिभाषा” | उसे बिना प्रमाण मूल कथन कहना |
+| 3. पद्धति | प्रस्तावित steps और test logic | प्रभावशीलता/वैज्ञानिक मान्यता का दावा |
+| 4. व्यवहार | स्पष्ट उदाहरण/सीमाएँ | उदाहरण को सिद्ध परिणाम कहना |
+| 5. प्रमाण-सीमा | evidence class, uncertainty, counter-test | अनुभव को universal proof या असहमति को छिपाना |
+
+### निर्णय और अगला सुरक्षित कार्य
+- **SUPPORTED:** वर्तमान repository में यथार्थ सिद्धांत की एक व्यवस्थित दार्शनिक परिभाषा, परीक्षण-पद्धति, व्यवहारिक उदाहरण और evidence limits मौजूद हैं।
+- **LOCATED:** 28 सितम्बर का author-source archive family और 24 सितम्बर date-conflicted public manifesto candidate.
+- **NOT ESTABLISHED:** मूल upstream message/export की पूर्णता; 24 और 28 सितम्बर दस्तावेज़ों की parent-child दिशा; हर expanded paragraph का लेखक/अनुवादक; सिद्धांत की empirical effectiveness या scientific status.
+- अगला कार्य: वर्तमान core document के 13 numbered sections और विस्तृत Hindi framework के corresponding sections का crosswalk बनाना; प्रत्येक section को पाँच स्तरों में tag करना और केवल जहाँ source trace मौजूद हो वहाँ 28 सितम्बर/24 सितम्बर source IDs से जोड़ना। नया दार्शनिक अध्याय अभी नहीं बनाना।
+- कोई मूल author-source file edit नहीं की गई; कोई निजी सामग्री प्रकाशित नहीं की गई; कोई canonical claim beyond current repo status नहीं जोड़ा गया; main branch merge नहीं किया गया।
