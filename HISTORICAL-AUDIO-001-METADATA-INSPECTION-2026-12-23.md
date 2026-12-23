@@ -71,3 +71,19 @@ The same in-memory base64 decode and ISO-BMFF metadata parsing procedure was app
 For each candidate, the decoded byte count matches the file size in the historical inventory and the Git blob SHA matches the inventory. This consistency verifies the retrieved objects against the inventory identity, not the media's spoken content, speaker, date, authorship or rights.
 
 **Batch result:** 4 of the 39 M4A candidates have now had container metadata inspected (the first candidate plus these three). Content verification remains NOT PERFORMED.
+
+
+## Sequential metadata checks — remaining WhatsApp-labelled 3 October candidates
+
+The same in-memory retrieval, base64 decoding, and ISO-BMFF metadata parsing procedure was applied to the next four inventory entries. No audio was played and no speech was transcribed.
+
+| Repository path | Git blob SHA | Decoded bytes | Duration | Codec identifier | Channels | Sample rate |
+|---|---|---:|---:|---|---:|---:|
+| `VID-20251003-WA0032_04102025.m4a` | `2da0ac7f0709cb5e6e84e8419ef6825046e172d7` | 2,111,343 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+| `VID-20251003-WA0033_04102025.m4a` | `328007133bf68978ac2d0ed388888b750dc6faff` | 2,081,218 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+| `VID-20251003-WA0034_04102025.m4a` | `0d804818c914c71e92adb791a09680235ac62380` | 2,038,061 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+| `VID-20251003-WA0035_04102025.m4a` | `f6fe6fe78ff3e110816f92f354eecadde86ed5d3` | 2,100,345 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+
+For all four candidates, the decoded byte count and Git blob SHA match the historical inventory. This is an object-identity/metadata consistency check only, not content or authorship verification.
+
+**Cumulative batch result:** 8 of 39 M4A candidates have had container metadata inspected. Spoken content remains NOT INSPECTED; transcript NOT CREATED.
