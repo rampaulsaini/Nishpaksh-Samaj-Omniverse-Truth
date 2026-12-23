@@ -56,3 +56,18 @@ This was a structural metadata inspection, not audio playback, speech recognitio
 A human-accessible playback/transcription path is still required. If available, prepare a timestamped verbatim draft with `[अस्पष्ट]` markers, preserve the original file unchanged, and keep transcript, normalized transcript, translation and interpretation as separate derivatives. Human review is required before attributing any words to an author or treating them as canonical.
 
 **Conclusion:** The candidate is a 60.566-second stereo MP4/AAC-family audio track at 48 kHz, with its repository size and Git blob identity matching the earlier inventory. Its content and provenance remain **NOT VERIFIED**.
+
+
+## Sequential metadata checks — adjacent 3 October candidates
+
+The same in-memory base64 decode and ISO-BMFF metadata parsing procedure was applied to the next three listed audio candidates. No audio was played and no speech was transcribed.
+
+| Repository path | Git blob SHA | Decoded bytes | Duration | Codec identifier | Channels | Sample rate |
+|---|---|---:|---:|---|---:|---:|
+| `VID-20251003-WA0028_04102025.m4a` | `cb242918c2c48326cc5a82ccc4005fe3c73baef8` | 2,132,344 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+| `VID-20251003-WA0029_04102025.m4a` | `26a48b83896820f80399c67aa6ca4c8d2ccb9462` | 2,120,771 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+| `VID-20251003-WA0031_04102025.m4a` | `132640fbeb713a3a52fbf8f7b41b7df30c750818` | 2,108,480 | 60.566 s | `mp4a` | 2 | 48,000 Hz |
+
+For each candidate, the decoded byte count matches the file size in the historical inventory and the Git blob SHA matches the inventory. This consistency verifies the retrieved objects against the inventory identity, not the media's spoken content, speaker, date, authorship or rights.
+
+**Batch result:** 4 of the 39 M4A candidates have now had container metadata inspected (the first candidate plus these three). Content verification remains NOT PERFORMED.
